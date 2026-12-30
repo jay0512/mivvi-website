@@ -1,0 +1,868 @@
+{
+  "featured": "i5-failed-i9",
+  "reels": [
+    {
+      "num": "01",
+      "slug": "chatgpt-confidence-trap",
+      "title": "Why ChatGPT can be so confidently wrong",
+      "hook": "It sounded 100% sure. It was 100% wrong.",
+      "description": "ChatGPT predicts believable words. Unless it searches the web, it isn't checking facts, so an answer can sound certain and still be wrong.",
+      "topic": "AI",
+      "seconds": 50,
+      "style": "Realistic footage with light animation",
+      "youtubeId": "g9T6yXOm3wY",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "Have you ever asked ChatGPT something, and it gave you an answer so confidently that you actually believed it… only to discover it was completely wrong?"
+        },
+        {
+          "t": "0:07",
+          "text": "Here's the interesting part. ChatGPT doesn't work exactly like a search engine. It's more like an incredibly advanced autocomplete."
+        },
+        {
+          "t": "0:19",
+          "text": "It uses patterns it learned to predict what words should come next. And sometimes, even when it doesn't have the right information, it can produce an answer that sounds completely believable."
+        },
+        {
+          "t": "0:34",
+          "text": "So remember, just because ChatGPT sounds confident doesn't mean it's correct. Especially when it comes to your health, money, or important decisions, always double-check."
+        },
+        {
+          "t": "0:46",
+          "text": "Understand AI. Use it wisely."
+        }
+      ],
+      "goodToKnow": "ChatGPT can also search the web or use other tools. This reel is about how the language model itself writes an answer.",
+      "sources": [],
+      "transcriptNote": "From the production script. The finished video may differ slightly."
+    },
+    {
+      "num": "02",
+      "slug": "bank-fraud-score",
+      "title": "Your bank checks every tap in less than a blink",
+      "hook": "Every time you tap your card, a computer decides if it's really you.",
+      "description": "Every card payment gets an AI fraud score before the money moves, in as little as 20 thousandths of a second.",
+      "topic": "Money",
+      "seconds": 50,
+      "style": "Animated",
+      "youtubeId": "TTMgc-_iq3Q",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "Every time you tap your card, a computer decides if it's really you."
+        },
+        {
+          "t": "0:04",
+          "text": "Faster than you can blink."
+        },
+        {
+          "t": "0:06",
+          "text": "Before your money moves, your card network scores the payment for fraud,"
+        },
+        {
+          "t": "0:10",
+          "text": "in as little as twenty thousandths of a second."
+        },
+        {
+          "t": "0:13",
+          "text": "A blink takes five times longer."
+        },
+        {
+          "t": "0:16",
+          "text": "The score comes from AI that knows your habits."
+        },
+        {
+          "t": "0:19",
+          "text": "Where you are."
+        },
+        {
+          "t": "0:20",
+          "text": "What you buy."
+        },
+        {
+          "t": "0:21",
+          "text": "How much."
+        },
+        {
+          "t": "0:22",
+          "text": "What time."
+        },
+        {
+          "t": "0:23",
+          "text": "Even your phone."
+        },
+        {
+          "t": "0:24",
+          "text": "Hundreds of signals, compared with billions of other payments."
+        },
+        {
+          "t": "0:29",
+          "text": "Looks like you?"
+        },
+        {
+          "t": "0:30",
+          "text": "Approved."
+        },
+        {
+          "t": "0:31",
+          "text": "Looks odd?"
+        },
+        {
+          "t": "0:32",
+          "text": "Declined, or a text asking if it was you."
+        },
+        {
+          "t": "0:35",
+          "text": "So when your card fails on a trip, it's not broken."
+        },
+        {
+          "t": "0:38",
+          "text": "It's just not sure it's you."
+        },
+        {
+          "t": "0:40",
+          "text": "Check your bank's own app, or call the number on your card."
+        },
+        {
+          "t": "0:44",
+          "text": "Understand AI"
+        },
+        {
+          "t": "0:46",
+          "text": "Use it wisely."
+        }
+      ],
+      "goodToKnow": "So when your card fails on a trip, it usually isn't broken. The system just isn't sure it's you.",
+      "sources": []
+    },
+    {
+      "num": "03",
+      "slug": "apple-pay-no-signal",
+      "title": "How Apple Pay works with no signal",
+      "hook": "No signal. No Wi-Fi. And the payment still goes through.",
+      "description": "Your phone talks only to the card reader. The reader does the internet part.",
+      "topic": "Money",
+      "seconds": 50,
+      "style": "Animated",
+      "youtubeId": "VZ9srmjnXuM",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "No signal."
+        },
+        {
+          "t": "0:01",
+          "text": "No Wi-Fi."
+        },
+        {
+          "t": "0:02",
+          "text": "You tap your phone, and the payment still goes through."
+        },
+        {
+          "t": "0:06",
+          "text": "Your phone never needed the internet."
+        },
+        {
+          "t": "0:09",
+          "text": "When you tap, your phone talks straight to the card reader,"
+        },
+        {
+          "t": "0:12",
+          "text": "up close, by radio."
+        },
+        {
+          "t": "0:13",
+          "text": "It hands over a stand-in card number,"
+        },
+        {
+          "t": "0:15",
+          "text": "never your real one."
+        },
+        {
+          "t": "0:17",
+          "text": "Plus a one-time code from a locked chip inside your phone."
+        },
+        {
+          "t": "0:21",
+          "text": "It changes every tap,"
+        },
+        {
+          "t": "0:23",
+          "text": "so a copied tap can't be used again."
+        },
+        {
+          "t": "0:26",
+          "text": "The reader does the internet part,"
+        },
+        {
+          "t": "0:28",
+          "text": "over the shop's own connection."
+        },
+        {
+          "t": "0:30",
+          "text": "Your bank still checks it for fraud, just like last time."
+        },
+        {
+          "t": "0:34",
+          "text": "And if the shop is offline too?"
+        },
+        {
+          "t": "0:36",
+          "text": "Some readers save the payment and send it later."
+        },
+        {
+          "t": "0:39",
+          "text": "And if it's declined, the shop loses the money."
+        },
+        {
+          "t": "0:44",
+          "text": "Understand tech."
+        },
+        {
+          "t": "0:45",
+          "text": "Use it wisely."
+        }
+      ],
+      "goodToKnow": "The card number your phone sends isn't your real one. That's why a shop that gets hacked can't get your actual card from a phone tap.",
+      "sources": []
+    },
+    {
+      "num": "04",
+      "slug": "microwave-door",
+      "title": "Why microwaves can't escape the door",
+      "hook": "You can see your food through the microwave door. But the microwaves can't get out.",
+      "description": "The holes in the door mesh are about 1 mm. The waves are about 12 cm. They don't fit. And half power is really on, off, on, off.",
+      "topic": "Home",
+      "seconds": 30,
+      "style": "Blueprint line art",
+      "youtubeId": "QUGSBrjd3Ew",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "You can see your food through the microwave door."
+        },
+        {
+          "t": "0:03",
+          "text": "But the microwaves can't get out."
+        },
+        {
+          "t": "0:05",
+          "text": "That door has a metal mesh, with holes about one millimeter wide."
+        },
+        {
+          "t": "0:09",
+          "text": "The waves inside are about twelve centimeters long."
+        },
+        {
+          "t": "0:12",
+          "text": "Way too big to fit."
+        },
+        {
+          "t": "0:13",
+          "text": "Light waves are tiny, so they slip right through."
+        },
+        {
+          "t": "0:16",
+          "text": "And half power?"
+        },
+        {
+          "t": "0:17",
+          "text": "Most microwaves don't cook gentler."
+        },
+        {
+          "t": "0:20",
+          "text": "They go full blast, then switch off, over and over."
+        },
+        {
+          "t": "0:23",
+          "text": "That's the hum you hear cutting in and out."
+        },
+        {
+          "t": "0:25",
+          "text": "Understand tech."
+        },
+        {
+          "t": "0:26",
+          "text": "Use it wisely."
+        }
+      ],
+      "goodToKnow": "Some newer microwaves, called inverter microwaves, really do run at a steady lower power. Listen at 50%: if the hum cuts in and out, yours isn't one.",
+      "sources": []
+    },
+    {
+      "num": "05",
+      "slug": "touchscreen-glove-sausage",
+      "title": "Your phone ignores a glove but not a sausage",
+      "hook": "Your phone ignores a wool glove. But it works with a sausage.",
+      "description": "A touchscreen doesn't feel you press. It notices when something salty and wet disturbs its tiny electric field.",
+      "topic": "Phones",
+      "seconds": 29,
+      "style": "Paper cut-out",
+      "youtubeId": "KGs6nAFOBI4",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "Your phone ignores a wool glove."
+        },
+        {
+          "t": "0:02",
+          "text": "But it works with a sausage."
+        },
+        {
+          "t": "0:04",
+          "text": "That's because the screen isn't feeling you press."
+        },
+        {
+          "t": "0:06",
+          "text": "Under the glass is a grid of wires, too thin to see, making a tiny electric field."
+        },
+        {
+          "t": "0:12",
+          "text": "Your finger is mostly salty water, so it carries electricity."
+        },
+        {
+          "t": "0:16",
+          "text": "It disturbs the field, and the phone finds that spot."
+        },
+        {
+          "t": "0:19",
+          "text": "Wool can't do that."
+        },
+        {
+          "t": "0:21",
+          "text": "But a sausage is salty and wet, just like you."
+        },
+        {
+          "t": "0:24",
+          "text": "Rain can do it too."
+        },
+        {
+          "t": "0:25",
+          "text": "To your phone, a raindrop can look just like a finger."
+        }
+      ],
+      "goodToKnow": "Touchscreen gloves work because they have thread in the fingertips that carries electricity.",
+      "sources": [
+        "ABC Science (Australia), 2017",
+        "Scienceline, 2012",
+        "Washington State University, Ask Dr. Universe, 2021",
+        "Now I Know",
+        "Popular Science",
+        "American Institute of Physics"
+      ]
+    },
+    {
+      "num": "06",
+      "slug": "electron-prison",
+      "title": "Your selfies are being held by prisoners",
+      "hook": "\"What are you in for?\" \"Holding a selfie.\"",
+      "description": "Your photos are stored as trapped electrons, in cells with no doors. They got in by slipping straight through a solid wall. That's quantum tunneling.",
+      "topic": "Phones",
+      "seconds": 32,
+      "style": "1930s retro cartoon",
+      "youtubeId": null,
+      "script": [
+        {
+          "t": "0:00",
+          "speaker": "New Guy",
+          "text": "What are you in for?"
+        },
+        {
+          "t": "0:01",
+          "speaker": "Old Timer",
+          "text": "Holding."
+        },
+        {
+          "t": "0:02",
+          "speaker": "New Guy",
+          "text": "Holding what?"
+        },
+        {
+          "t": "0:02",
+          "speaker": "Old Timer",
+          "text": "A selfie."
+        },
+        {
+          "t": "0:04",
+          "speaker": "Narrator",
+          "text": "Every photo on your phone is held by trapped electrons."
+        },
+        {
+          "t": "0:07",
+          "speaker": "New Guy",
+          "text": "Where's the door?"
+        },
+        {
+          "t": "0:08",
+          "speaker": "Guard",
+          "text": "No door. You came through the wall."
+        },
+        {
+          "t": "0:10",
+          "speaker": "Narrator",
+          "text": "He's right. A push of voltage, and they slip straight through solid wall. That's quantum tunneling."
+        },
+        {
+          "t": "0:15",
+          "speaker": "Guard",
+          "text": "Headcount!"
+        },
+        {
+          "t": "0:16",
+          "speaker": "Guard",
+          "text": "Full."
+        },
+        {
+          "t": "0:17",
+          "speaker": "Guard",
+          "text": "Empty."
+        },
+        {
+          "t": "0:18",
+          "speaker": "Guard",
+          "text": "Full."
+        },
+        {
+          "t": "0:18",
+          "speaker": "Narrator",
+          "text": "Your phone reads a photo by checking how full each cell is."
+        },
+        {
+          "t": "0:22",
+          "speaker": "Guard",
+          "text": "Yep. Still duck face."
+        },
+        {
+          "t": "0:24",
+          "speaker": "Narrator",
+          "text": "Erase it, and the voltage flips. The whole block clears out."
+        },
+        {
+          "t": "0:27",
+          "speaker": "New Guy",
+          "text": "Freedom!"
+        },
+        {
+          "t": "0:28",
+          "speaker": "New Guy",
+          "text": "Same selfie?"
+        },
+        {
+          "t": "0:29",
+          "speaker": "Old Timer",
+          "text": "Slightly different angle."
+        }
+      ],
+      "goodToKnow": "Engineers really do call them \"cells\", and they really are erased a block at a time. The electrons stay put with your phone switched off too.",
+      "sources": [
+        "Rossmann Group, technical reference on NAND cells",
+        "Science News Today, on quantum tunneling in flash memory",
+        "Electronics (MDPI), 2021, on 3D NAND",
+        "TechTarget"
+      ]
+    },
+    {
+      "num": "07",
+      "slug": "why-ai-needs-gpus",
+      "title": "Why AI needs so many GPUs",
+      "hook": "Writing just one word the way AI does would take you two hundred years by hand.",
+      "description": "AI turns your words into numbers, then multiplies those numbers billions of times to pick the next word. A GPU has thousands of simple workers who do that at the same time.",
+      "topic": "AI",
+      "seconds": 57,
+      "style": "Animated",
+      "youtubeId": null,
+      "script": [
+        {
+          "t": "0:00",
+          "speaker": "Narrator",
+          "text": "Writing just one word the way AI does would take you two hundred years by hand."
+        },
+        {
+          "t": "0:06",
+          "speaker": "Narrator",
+          "text": "That's because AI doesn't read words like we do."
+        },
+        {
+          "t": "0:10",
+          "speaker": "Narrator",
+          "text": "It cuts your sentence into small pieces called tokens, and turns each token into numbers."
+        },
+        {
+          "t": "0:17",
+          "speaker": "Narrator",
+          "text": "Then it multiplies those numbers, billions of times, just to pick the next word."
+        },
+        {
+          "t": "0:25",
+          "speaker": "Narrator",
+          "text": "Your computer's main chip, the CPU, has only a few workers."
+        },
+        {
+          "t": "0:30",
+          "speaker": "Narrator",
+          "text": "They're very smart, but this would take them too long."
+        },
+        {
+          "t": "0:34",
+          "speaker": "Narrator",
+          "text": "A GPU has thousands of simple workers."
+        },
+        {
+          "t": "0:38",
+          "speaker": "Narrator",
+          "text": "Each one does a small multiplication, and they all work at the same time."
+        },
+        {
+          "t": "0:44",
+          "speaker": "Narrator",
+          "text": "So all of that math is done in the blink of an eye."
+        },
+        {
+          "t": "0:48",
+          "speaker": "Narrator",
+          "text": "That's why AI companies are buying so many GPUs."
+        },
+        {
+          "t": "0:53",
+          "speaker": "Boss",
+          "text": "So, what did you just write?"
+        },
+        {
+          "t": "0:55",
+          "speaker": "Six",
+          "text": "Six!"
+        }
+      ],
+      "goodToKnow": "Where the 200 years comes from: a mid-size AI holds about 7 billion numbers and uses roughly all of them to write one word. At one multiplication a second, with no sleep, that's about 222 years.",
+      "sources": [
+        "NVIDIA, Explaining Tokens",
+        "How To Scale Your Model (Google DeepMind authors)",
+        "NVIDIA, CUDA Programming Guide",
+        "NVIDIA, Hopper Architecture In-Depth",
+        "Columbia University, COMS 4705 lecture notes",
+        "Harvard BioNumbers",
+        "TechRepublic"
+      ]
+    },
+    {
+      "num": "08",
+      "slug": "i5-failed-i9",
+      "title": "Your i5 might be an i9 that failed its test",
+      "hook": "The i5 in your computer might be an i9 that failed its test.",
+      "description": "Every computer chip takes a test after it's made. If a few of its cores are broken, they can be switched off and the chip sold as an i7 or an i5.",
+      "topic": "Computers",
+      "seconds": 45,
+      "style": "1930s retro cartoon",
+      "youtubeId": null,
+      "script": [
+        {
+          "t": "0:00",
+          "text": "The i5 in your computer might be an i9 that failed its test."
+        },
+        {
+          "t": "0:05",
+          "text": "Chips are made hundreds at a time, on one shiny round plate called a wafer."
+        },
+        {
+          "t": "0:11",
+          "text": "Their parts are so tiny that one speck of dust can break them."
+        },
+        {
+          "t": "0:16",
+          "text": "So every chip takes an exam."
+        },
+        {
+          "t": "0:18",
+          "text": "If all its workers, called cores, do well, it can become an i9."
+        },
+        {
+          "t": "0:24",
+          "text": "If a few cores are broken, the chip doesn't go in the trash."
+        },
+        {
+          "t": "0:28",
+          "text": "They switch off the bad ones and sell it as an i7 or an i5."
+        },
+        {
+          "t": "0:34",
+          "text": "So your i5 isn't a bad chip."
+        },
+        {
+          "t": "0:37",
+          "text": "It just has fewer workers awake."
+        },
+        {
+          "t": "0:39",
+          "text": "Check the sticker on your computer."
+        },
+        {
+          "t": "0:42",
+          "text": "Which one did you get?"
+        }
+      ],
+      "goodToKnow": "A real example: some of Intel's Core i5-10600K chips were made as 10-core chips, the same design as the i9, with 4 cores switched off. Many other i5s come from their own smaller design, so yours may never have been an i9.",
+      "sources": [
+        "WikiChip, Comet Lake",
+        "AnandTech, Comet Lake review",
+        "TechSpot, Explainer: What is Chip Binning?",
+        "PC Gamer, How are microchips made, anyway?",
+        "imec, Inside the cleanroom",
+        "Intel, From Sand to Circuits"
+      ]
+    },
+    {
+      "num": "09",
+      "slug": "tsmc-iphone-chip",
+      "title": "Who really makes the chip in your iPhone?",
+      "hook": "Apple didn't make the main chip in your iPhone.",
+      "description": "Apple draws the plan. A company in Taiwan called TSMC builds it. It does the same for Nvidia, AMD and even Intel, and never sells a chip under its own name.",
+      "topic": "Phones",
+      "seconds": 53,
+      "style": "1930s retro cartoon",
+      "youtubeId": null,
+      "script": [
+        {
+          "t": "0:00",
+          "text": "Apple didn't make the main chip in your iPhone."
+        },
+        {
+          "t": "0:03",
+          "text": "Apple draws the plan."
+        },
+        {
+          "t": "0:05",
+          "text": "Then it sends that plan to a company in Taiwan"
+        },
+        {
+          "t": "0:08",
+          "text": "called TSMC,"
+        },
+        {
+          "t": "0:10",
+          "text": "and TSMC builds the chip."
+        },
+        {
+          "t": "0:13",
+          "text": "Think of a kitchen that only cooks other people's recipes."
+        },
+        {
+          "t": "0:18",
+          "text": "Now look who else is in line."
+        },
+        {
+          "t": "0:20",
+          "text": "Nvidia, for its AI chips."
+        },
+        {
+          "t": "0:22",
+          "text": "AMD, its rival."
+        },
+        {
+          "t": "0:25",
+          "text": "Even Intel, which has chip factories of its own."
+        },
+        {
+          "t": "0:29",
+          "text": "Why do rivals trust the same kitchen?"
+        },
+        {
+          "t": "0:32",
+          "text": "Because TSMC never sells a chip under its own name,"
+        },
+        {
+          "t": "0:36",
+          "text": "so it never competes with them."
+        },
+        {
+          "t": "0:38",
+          "text": "That's why most people have never heard of it,"
+        },
+        {
+          "t": "0:41",
+          "text": "even though it makes most of the world's most advanced chips."
+        },
+        {
+          "t": "0:45",
+          "text": "So iPhone or Android, there's a good chance the same kitchen cooked both."
+        },
+        {
+          "t": "0:50",
+          "text": "Which one is in your hand?"
+        }
+      ],
+      "goodToKnow": "Why \"a good chance\" and not \"always\"? Some Android phones, like some Samsung Galaxy models, use chips that Samsung makes itself. For the most advanced chips, TSMC's share is estimated at around 90%.",
+      "sources": [
+        "TSMC annual report, 2025",
+        "SlashGear",
+        "NVIDIA blog",
+        "TechPowerUp",
+        "PC Gamer",
+        "TrendForce",
+        "MarketScreener",
+        "Tom's Hardware",
+        "Android Authority"
+      ]
+    },
+    {
+      "num": "10",
+      "slug": "which-way-is-up",
+      "title": "How does your phone know which way is up?",
+      "hook": "Lay your phone flat, and it forgets which end is up.",
+      "description": "A chip smaller than a grain of rice has a tiny weight on springs. Gravity pulls it, and that tells your phone when to rotate the screen.",
+      "topic": "Phones",
+      "seconds": 50,
+      "style": "1930s retro cartoon",
+      "youtubeId": null,
+      "script": [
+        {
+          "t": "0:00",
+          "text": "Lay your phone flat, and it forgets which end is up."
+        },
+        {
+          "t": "0:04",
+          "text": "Inside your phone is a chip smaller than a grain of rice,"
+        },
+        {
+          "t": "0:08",
+          "text": "with a tiny weight hanging on springs."
+        },
+        {
+          "t": "0:11",
+          "text": "Stand your phone up, and gravity pulls the weight toward the bottom."
+        },
+        {
+          "t": "0:16",
+          "text": "Turn it sideways, and the weight gets pulled toward the side."
+        },
+        {
+          "t": "0:20",
+          "text": "That's how your phone knows when to turn the picture."
+        },
+        {
+          "t": "0:23",
+          "text": "But flat on a table, gravity pulls straight through the back."
+        },
+        {
+          "t": "0:27",
+          "text": "Now neither end is down, so the picture gets stuck."
+        },
+        {
+          "t": "0:31",
+          "text": "And if you ever drop your phone, the weight floats."
+        },
+        {
+          "t": "0:35",
+          "text": "Until it lands, your phone feels like it's in space."
+        },
+        {
+          "t": "0:39",
+          "text": "Please don't test that one."
+        },
+        {
+          "t": "0:41",
+          "text": "Try this instead. Open a photo, lay your phone flat, and slowly spin it."
+        },
+        {
+          "t": "0:47",
+          "text": "Does yours get lost?"
+        }
+      ],
+      "goodToKnow": "To test it: turn rotation lock off, open a photo, and keep the phone completely flat while you spin it. Some Android phones can also use the front camera to help them decide.",
+      "sources": [
+        "Android developer guide",
+        "Apple developer guide",
+        "ScienceABC",
+        "International Business Times (Bill Hammack)",
+        "Make Tech Easier",
+        "Tom's Guide"
+      ]
+    },
+    {
+      "num": "11",
+      "slug": "september-is-lying",
+      "title": "Why September is lying to you",
+      "hook": "September is lying to you. Its name means seven, but it's month nine.",
+      "description": "Roman legend says the first year had only 10 months and started in March. January and February were added later, and nobody fixed the names.",
+      "topic": "History",
+      "seconds": 50,
+      "style": "Living Roman mosaic",
+      "youtubeId": "kAwhSzzxdrw",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "September is lying to you."
+        },
+        {
+          "t": "0:02",
+          "text": "Its name means seven, but it's month nine."
+        },
+        {
+          "t": "0:05",
+          "text": "October means eight. November, nine. December, ten."
+        },
+        {
+          "t": "0:08",
+          "text": "They're all wrong by two."
+        },
+        {
+          "t": "0:10",
+          "text": "So who broke the calendar?"
+        },
+        {
+          "t": "0:12",
+          "text": "Blame the Romans."
+        },
+        {
+          "t": "0:13",
+          "text": "Legend says their first year had only ten months, and it started in March."
+        },
+        {
+          "t": "0:18",
+          "text": "Count from there, and September really is number seven."
+        },
+        {
+          "t": "0:22",
+          "text": "And winter? It wasn't on the calendar at all."
+        },
+        {
+          "t": "0:25",
+          "text": "For about two months, the days had no month."
+        },
+        {
+          "t": "0:28",
+          "text": "Then, the story goes, a king added January and February."
+        },
+        {
+          "t": "0:32",
+          "text": "And once January came first, every other month slid back two places."
+        },
+        {
+          "t": "0:37",
+          "text": "But nobody fixed the names."
+        },
+        {
+          "t": "0:39",
+          "text": "One emperor did rename September after himself."
+        },
+        {
+          "t": "0:43",
+          "text": "After he was killed, Rome changed it right back."
+        },
+        {
+          "t": "0:46",
+          "text": "So, is your birthday month lying too?"
+        }
+      ],
+      "goodToKnow": "Julius Caesar and Augustus didn't add July and August. Those months were already there, called Quintilis (fifth) and Sextilis (sixth). They only got new names.",
+      "sources": [
+        "Etymonline",
+        "Censorinus, The Birthday Book",
+        "Encyclopaedia Romana",
+        "Plutarch, Life of Numa",
+        "Suetonius, Domitian",
+        "National Geographic"
+      ]
+    }
+  ]
+}

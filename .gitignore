@@ -1,0 +1,6 @@
+dist/
+.DS_Store
+.impeccable/
+**/.impeccable/
+.vercel/
+node_modules/
