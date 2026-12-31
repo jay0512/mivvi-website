@@ -784,7 +784,10 @@ const postMd = (p, h = '#') => [
   'Written by the Mivvi team with AI help. Every fact is checked against the sources listed.', '',
 ].join('\n').replace(/\n{3,}/g, '\n\n');
 // The post body as plain Markdown, with headings shifted to sit under the title.
-const postBodyText = (p, h) => h === '#' ? p.body.trim() : p.body.trim().replace(/^(#+) /gm, (_, x) => `${x}${h.slice(1)} `);
+const postBodyText = (p, h) => {
+  const body = p.body.trim().replace(/^:::prompt\n([\s\S]*?)\n:::$/gm, '```text\n$1\n```');
+  return h === '#' ? body : body.replace(/^(#+) /gm, (_, x) => `${x}${h.slice(1)} `);
+};
 
 // ---------- 404 ----------
 const notFound = () => head({ title: 'Lost | Mivvi', description: 'This page wandered off.', path: '/404' })

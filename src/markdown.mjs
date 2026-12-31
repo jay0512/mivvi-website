@@ -51,7 +51,7 @@ export function renderMarkdown(src) {
         const inner = [];
         while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].replace(/\s+$/, ''));
         const id = `prompt-${++promptCount}`;
-        out.push(`<figure class="prompt"><figcaption>Copy this prompt</figcaption><pre id="${id}">${inner.join('\n').replace(/^\n+|\n+$/g, '')}</pre><button class="btn btn-ink" type="button" data-copy-prompt="${id}">Copy this prompt</button><span class="prompt-status" aria-live="polite"></span></figure>`);
+        out.push(`<figure class="prompt"><figcaption>Paste this into ChatGPT</figcaption><pre id="${id}">${inner.join('\n').replace(/^\n+|\n+$/g, '')}</pre><button class="btn btn-ink" type="button" data-copy-prompt="${id}">Copy this prompt</button><span class="prompt-status" aria-live="polite"></span></figure>`);
         continue;
       }
       if ((m = line.match(/^:::(tip|warning)$/))) {

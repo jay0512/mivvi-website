@@ -92,3 +92,8 @@ test('parents box has a copy-link fallback', () => {
 test('post with a prompt block has a copy button', () => {
   assert.ok(site.read('blog/full-post/index.html').includes('data-copy-prompt="prompt-1"'));
 });
+test('markdown copy shows prompts as fenced blocks', () => {
+  const md = site.read('blog/full-post.md');
+  assert.ok(md.includes('```text\nExplain these terms simply.\n```'));
+  assert.ok(!md.includes(':::prompt'));
+});

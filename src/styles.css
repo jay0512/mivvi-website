@@ -406,3 +406,12 @@ a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
   html.print-rules .parents li { font-size: 1.6rem; line-height: 1.35; }
   html.print-rules .parents::after { content: "From mivvi: everyday things, explained simply."; display: block; margin-top: 18px; font-weight: 700; }
 }
+
+/* ---------- Copy this prompt ---------- */
+.prompt { margin: 0; background: var(--cream); border: var(--line); border-radius: var(--radius); box-shadow: var(--pop-sm); padding: clamp(18px, 3vw, 24px); display: grid; gap: 12px; justify-items: start; }
+.prompt figcaption { font-weight: 800; font-size: .95rem; }
+.prompt pre { margin: 0; width: 100%; font: inherit; font-size: 1.05rem; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--white); border: 2px solid var(--ink); border-radius: 12px; padding: 14px 16px; }
+.prompt .btn { min-height: 48px; }
+.prompt-status { font-weight: 600; min-height: 1.4em; }
+.prompt-status:empty { display: none; }
+@media print { .prompt .btn, .prompt-status { display: none !important; } .prompt { box-shadow: none; } }
