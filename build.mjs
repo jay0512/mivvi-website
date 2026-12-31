@@ -128,7 +128,7 @@ const siteHeader = () => `
     ${logo('a', ' href="/" aria-label="Mivvi home"')}
     <nav aria-label="Main">
       <a class="btn" href="/#reels">Reels</a>
-      ${posts.length ? '<a class="btn" href="/blog/">Guides</a>' : ''}
+      ${posts.length ? '<a class="btn" href="/blog/">Blog</a>' : ''}
       <button class="btn btn-ink" type="button" data-surprise>Surprise me</button>
     </nav>
   </div>
@@ -208,7 +208,7 @@ const linkCard = (x) => `<li><article class="card ${colorOf(x)}"><a class="mini-
 </a></article></li>`;
 
 const postCard = (p, i = 0) => `<li><article class="card ${['c-yellow', 'c-teal', 'c-pink'][i % 3]}"><a class="mini-card" href="${postUrl(p)}">
-  <span class="card-meta"><span class="tag">Guide</span><span>${p.minutes} min read</span></span>
+  <span class="card-meta"><span class="tag">Blog</span><span>${p.minutes} min read</span></span>
   <span class="hook">${esc(p.title)}</span>
   <span class="topic-desc">${esc(p.description)}</span>
 </a></article></li>`;
@@ -272,11 +272,11 @@ function home() {
   ${posts.length ? `<section class="latest-guides" aria-labelledby="guides-title">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="guides-title">Guides</h2>
+        <h2 id="guides-title">From the blog</h2>
         <p>Plain, practical advice about the tech in your everyday life. Each one tells you exactly what to do.</p>
       </div>
       <ul class="cards">${posts.slice(0, 3).map(postCard).join('')}</ul>
-      <p class="guides-more"><a class="btn btn-ink" href="/blog/">See all guides</a></p>
+      <p class="guides-more"><a class="btn btn-ink" href="/blog/">See all posts</a></p>
     </div>
   </section>` : ''}
 
@@ -415,7 +415,7 @@ function reelPage(r) {
           </div>`).join('')}
         </section>` : ''}
 
-        ${guidesFor(r).map(p => `<p class="guide-link">Read the full guide: <a href="${postUrl(p)}">${esc(p.title)}</a></p>`).join('')}
+        ${guidesFor(r).map(p => `<p class="guide-link">Read the blog post: <a href="${postUrl(p)}">${esc(p.title)}</a></p>`).join('')}
 
         ${r.script ? `<section aria-labelledby="t-title" class="flat">
           <h2 id="t-title">What the reel says</h2>
@@ -497,7 +497,7 @@ function topicPage(t) {
   </section>
   ${(g => g.length ? `<section class="guides" aria-labelledby="guides-title">
     <div class="wrap">
-      <div class="section-head"><h2 id="guides-title">Guides</h2><p>Longer, practical reads on ${esc(t)}.</p></div>
+      <div class="section-head"><h2 id="guides-title">From the blog</h2><p>Longer, practical reads on ${esc(t)}.</p></div>
       <ul class="cards">${g.map(postCard).join('')}</ul>
     </div>
   </section>` : '')(posts.filter(p => p.topic === t))}
@@ -710,7 +710,7 @@ function postPage(p) {
         </div>
         <p class="share-status" aria-live="polite"></p>
       </section>` : ''}
-      ${p.headings.length >= 4 ? `<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol>${p.headings.map(h => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>` : ''}
+      ${p.headings.length >= 4 ? `<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this post</h2><ol>${p.headings.map(h => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>` : ''}
       <article class="post-body">${p.html}</article>
       ${p.faq.length ? `<section class="qa flat" aria-labelledby="qa-title">
         <h2 id="qa-title">Quick answers</h2>

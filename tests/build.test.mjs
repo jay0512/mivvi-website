@@ -64,7 +64,8 @@ test('sitemap, feed, llms.txt, search.json and markdown include the post', () =>
 });
 test('reel page links to the guide that lists it', () => {
   assert.ok(site.read('reels/bank-fraud-score/index.html').includes('href="/blog/full-post/"'));
-  assert.ok(!site.read('reels/microwave-door/index.html').includes('Read the full guide'));
+  assert.ok(!site.read('reels/microwave-door/index.html').includes('Read the blog post'));
+  assert.ok(site.read('reels/bank-fraud-score/index.html').includes('Read the blog post:'));
 });
 test('topic page lists guides; footer links to blog', () => {
   assert.ok(site.read('topics/ai/index.html').includes('href="/blog/full-post/"'));
@@ -129,12 +130,12 @@ test('Google Search Console verification file is served as is', () => {
   assert.equal(site.read('google8c20b52fca8d79f9.html'), 'google-site-verification: google8c20b52fca8d79f9.html');
   assert.ok(!site.has('googlef48703a067fc0289.html'), 'old account file removed');
 });
-test('every page has a top menu with Reels and Guides, and no Ask button', () => {
+test('every page has a top menu with Reels and Blog, and no Ask button', () => {
   for (const page of ['index.html', 'reels/bank-fraud-score/index.html', 'blog/full-post/index.html']) {
     const nav = site.read(page).match(/<header class="site-header">[\s\S]*?<\/header>/);
     assert.ok(nav, `${page} has a header`);
     assert.match(nav[0], /href="\/#reels"/, page);
-    assert.match(nav[0], /<a class="btn" href="\/blog\/">Guides<\/a>/, page);
+    assert.match(nav[0], /<a class="btn" href="\/blog\/">Blog<\/a>/, page);
     assert.ok(!nav[0].includes('/answers/'), `${page} menu has no Ask`);
   }
 });
@@ -144,7 +145,9 @@ test('home shows the latest guides instead of the Ask box', () => {
   const sec = h.match(/<section class="latest-guides"[\s\S]*?<\/section>/);
   assert.ok(sec, 'latest guides section');
   assert.ok(sec[0].includes('href="/blog/full-post/"'));
-  assert.ok(sec[0].includes('href="/blog/">See all guides</a>'));
+  assert.ok(sec[0].includes('href="/blog/">See all posts</a>'));
+  assert.ok(sec[0].includes('<h2 id="guides-title">From the blog</h2>'));
+  assert.ok(!sec[0].includes('>Guide<'), 'card tag is not Guide');
   assert.ok((sec[0].match(/<li>/g) || []).length <= 3);
   assert.ok(h.indexOf('latest-guides') < h.indexOf('id="reels"'), 'guides come before the reel grid');
 });
