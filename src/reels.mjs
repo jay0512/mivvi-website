@@ -43,21 +43,34 @@ export function parseDescription(desc = '') {
   const lines = desc.split('\n').map(l => l.trim()).filter(Boolean)
     .filter(l => !/^subscribe\b/i.test(l))
     .filter(l => !/^(#\w+\s*)+$/.test(l));
+  // Quick answers: a "Q:" line followed by an "A:" line. Pulled out first so they never end up in the summary.
+  const faq = [];
+  for (let i = 0; i < lines.length; i++) {
+    const q = lines[i].match(/^q(?:uestion)?\s*[:.]\s*(.+)$/i);
+    const a = q && lines[i + 1]?.match(/^a(?:nswer)?\s*[:.]\s*(.+)$/i);
+    if (q && a) { faq.push({ q: q[1].trim(), a: a[1].trim() }); lines.splice(i, 2); i--; }
+  }
+  // A closing question can come after the Sources line; take it before the sources are read.
+  let tailQuestion = null;
+  const last = lines[lines.length - 1];
+  if (lines.length > 1 && last && /\?$/.test(last) && last.length < 140 && !/^sources?:/i.test(last)
+      && lines.some(l => /^sources?:/i.test(l))) tailQuestion = lines.pop();
   let sources = [];
   const si = lines.findIndex(l => /^sources?:/i.test(l));
   if (si >= 0) {
     const block = lines.splice(si).map((l, i) => (i === 0 ? l.replace(/^sources?:\s*/i, '') : l).replace(/^[-•*]\s*/, ''));
     sources = block.join('; ').split(/\s*;\s*/).map(s => s.replace(/\.$/, '')).filter(Boolean);
   }
-  let question = null;
+  let question = tailQuestion;
   // The comment question is a short last line ending in "?" (not the opening line).
-  if (lines.length > 1 && /\?$/.test(lines[lines.length - 1]) && lines[lines.length - 1].length < 140) question = lines.pop();
+  if (question) { /* already found after the sources */ }
+  else if (lines.length > 1 && /\?$/.test(lines[lines.length - 1]) && lines[lines.length - 1].length < 140) question = lines.pop();
   else if (lines.length === 1) {
     // Everything on one line: peel off a trailing question sentence.
     const m = lines[0].match(/^(.*[.!])\s+([^.!?]{8,140}\?)$/);
     if (m) { lines[0] = m[1]; question = m[2]; }
   }
-  return { summary: lines.join(' '), question, sources, hashtags };
+  return { summary: lines.join(' '), question, sources, hashtags, faq };
 }
 
 // Reads an .srt caption file into transcript lines.
@@ -120,7 +133,7 @@ export function loadReels(root, log = console.log) {
       question: d.question,
       script: e.script || null, transcriptNote: e.transcriptNote || null,
       goodToKnow: e.goodToKnow || null,
-      faq: e.faq || [],
+      faq: e.faq?.length ? e.faq : d.faq,
       sources: e.sources?.length ? e.sources : d.sources,
     };
   });
