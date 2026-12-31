@@ -2,6 +2,13 @@
   "channelId": "UClQm1HzcasBuNWKW66eQZOg",
   "videos": [
     {
+      "id": "hlui6fDTeHE",
+      "title": "Why AI needs so many GPUs, explained simply",
+      "description": "AI turns your words into tokens, tokens into numbers, and then multiplies those numbers billions of times to pick the next word. A GPU has thousands of simple workers who do that at the same time. By hand, one word would take you about 200 years. #gpu #ai #howaiworks\n\nSubscribe to Mivvi for everyday things, explained simply.",
+      "published": "2026-12-31T05:30:19+00:00",
+      "slug": "why-ai-needs-so-many-gpus-explained-simply"
+    },
+    {
       "id": "Q5EET-oC70A",
       "title": "Your Selfies Are Being Held by Prisoners",
       "description": "Your phone stores photos as electrons trapped in tiny cells with no doors. A push of voltage sends them straight through the wall, and they stay put even with the power off. It’s called quantum tunneling.\nHow many versions of the same selfie are you keeping locked up?\nSubscribe to Mivvi for everyday things, explained simply.\n#Selfie #PhoneTips #HowItWorks",
