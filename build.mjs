@@ -693,6 +693,7 @@ function postPage(p) {
   <div class="reel-body">
     <div class="wrap post-layout">
       ${p.forParents.length ? `<section class="parents" id="for-your-parents" aria-labelledby="fp-title">
+        <p class="print-title" aria-hidden="true">${esc(p.title)}</p>
         <h2 id="fp-title">For your parents</h2>
         <ol>${p.forParents.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
         <div class="share-row">

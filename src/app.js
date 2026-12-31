@@ -165,3 +165,30 @@
     if (q && form.dataset.ask === 'page-ask') { input.value = q; run(); }
   });
 })();
+
+// Blog: "Send to your family" shares the title, the rules and the link. "Print this" prints only the rules.
+(() => {
+  const box = document.querySelector('.parents');
+  if (!box) return;
+  const status = box.querySelector('.share-status');
+  const send = box.querySelector('[data-share-rules]');
+  const printBtn = box.querySelector('[data-print-rules]');
+  const pageUrl = location.origin + location.pathname;
+  const rules = [...box.querySelectorAll('li')].map((li, i) => `${i + 1}. ${li.textContent.trim()}`);
+  const text = `${send.dataset.title}\n\n${rules.join('\n')}\n\n${pageUrl}`;
+
+  send.addEventListener('click', async () => {
+    if (navigator.share) {
+      try { await navigator.share({ title: send.dataset.title, text }); status.textContent = 'Sent. Thank you for looking out for them.'; } catch { /* closed the share sheet */ }
+      return;
+    }
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    status.textContent = 'Opening WhatsApp…';
+  });
+
+  printBtn.addEventListener('click', () => {
+    document.documentElement.classList.add('print-rules');
+    addEventListener('afterprint', () => document.documentElement.classList.remove('print-rules'), { once: true });
+    print();
+  });
+})();

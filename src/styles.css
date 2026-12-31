@@ -389,3 +389,20 @@ a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .making-hub { margin-top: 8px; }
 .hub-intro { margin-bottom: clamp(28px, 4vw, 44px); }
 .guides { border-top: var(--line); background: var(--cream); }
+
+/* ---------- Print ---------- */
+.print-title { display: none; }
+@media print {
+  .site-header, .site-footer, .skip, .share-row, .share-status, .toc, .related, .watch-on, .player, .ask-box, button { display: none !important; }
+  body { background: #fff; color: #000; }
+  .reel-hero, .reel-body { padding: 0; border: 0; background: #fff; }
+  .parents, .callout, .guide-link { box-shadow: none; }
+  a { color: #000; }
+  .post-body a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; font-size: .85em; word-break: break-all; }
+  html.print-rules main > *:not(.reel-body), html.print-rules .post-layout > *:not(.parents) { display: none !important; }
+  html.print-rules .parents { border: 4px solid #000; background: #fff; padding: 28px; }
+  html.print-rules .print-title { display: block; font-size: 1.3rem; font-weight: 700; }
+  html.print-rules .parents h2 { font-size: 2.4rem; }
+  html.print-rules .parents li { font-size: 1.6rem; line-height: 1.35; }
+  html.print-rules .parents::after { content: "From mivvi: everyday things, explained simply."; display: block; margin-top: 18px; font-weight: 700; }
+}
