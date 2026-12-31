@@ -556,7 +556,8 @@ function aboutPage() {
       <section class="flat"><h2>What we make</h2>
         <p>One surprising fact at a time: why your phone ignores a glove, how a card payment gets checked for fraud, why September is month nine. We post short reels on YouTube, TikTok and Instagram. Every reel has a page here with the full script, a few quick answers and the sources we used.</p></section>
       <section class="flat"><h2>Who makes it, and how</h2>
-        <p>People choose every topic, research it and write every script. The voices and the animation are made with AI. No one on screen is a real person, and we won't pretend they are.</p></section>
+        <p>People choose every topic, research it and write every script. The voices and the animation are made with AI. No one on screen is a real person, and we won't pretend they are.</p>
+        ${posts.length ? '<p>Blog posts are written the same way: by the Mivvi team with AI help, and every fact is checked against the sources listed on the post.</p>' : ''}</section>
       <section class="good"><h2>How we check facts</h2>
         <ul class="plain">
           <li>We research before we write, and every reel page lists its sources.</li>

@@ -82,6 +82,41 @@ AI assistants mostly cite pages that other places already mention. The site can 
 - Keep the YouTube, TikTok and Instagram names, bios and profile pictures identical, so they are clearly one brand.
 - Add new `faq` entries to older reels when you notice people asking something new in the comments.
 
+## Writing a blog post
+
+Posts are Markdown files in `content/blog/`. We write them together in a Claude session; nothing is published until Jay has read it and said yes.
+
+1. Start the draft in `content/blog/drafts/<slug>.md`. The drafts folder is gitignored, so drafts never reach the public repo. The file name becomes the address: `/blog/<slug>/`. Keep it short, with no year in it.
+2. Preview with drafts: `BLOG_DRAFTS=1 npm run build && npm run preview`.
+3. Make the share image: `node scripts/og-image.mjs <slug>`. It writes `content/blog/og/<slug>.png` using Chrome on this Mac.
+4. To publish, move the file from `drafts/` to `content/blog/`, commit it with its image, and push to `main`. Vercel deploys it, and the "Announce blog posts" action tells Bing.
+
+Front matter (the lines between `---` at the top):
+
+```
+---
+title: How to protect your parents from AI voice scam calls
+seoTitle: "Protect your parents from AI voice scams"   # optional, about 60 characters, for Google
+description: One or two sentences that answer the question.
+published: 2026-12-31
+updated: 2027-01-15            # optional
+updateNote: Added Canada's reporting link.   # optional, shown as "Last updated"
+topic: AI                      # one of the site topics
+hub: ai-safety                 # optional, needs content/blog/_hubs/ai-safety.md
+relatedReels:
+  - bank-fraud-score
+forParents:
+  - If a family member calls asking for money, hang up.
+faq:
+  - q: Can scammers clone a voice from a short clip?
+    a: A self-contained 2-4 sentence answer.
+sources:
+  - Name of the source | https://link-to-it
+---
+```
+
+Write each `##` heading as a question people would ask, and answer it in the first sentence underneath. `:::tip` and `:::warning` (closed with `:::`) make highlighted boxes. `npm test` checks the build.
+
 ## Later: newsletter
 
 `/feed.xml` lists every new reel. Newsletter tools such as Buttondown, Kit or Mailchimp can turn an RSS feed into an automatic email, so a "surprising fact" newsletter can run from this feed without changing the site.
