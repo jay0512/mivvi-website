@@ -868,4 +868,4 @@ for (const f of ['styles.css', 'app.js']) copyFileSync(join(root, 'src', f), joi
 if (existsSync(join(root, 'src/og.png'))) copyFileSync(join(root, 'src/og.png'), join(out, 'og.png'));
 
 const auto = reels.filter(r => !r.num).length;
-console.log(`Built ${reels.length} reel pages (${auto} straight from YouTube), ${usedTopics.length} topic pages, answers, about, home, 404, sitemap, feed, llms.txt and Markdown copies for ${SITE}${posts.length ? `. ${posts.length} blog posts` : ''}`);
+console.log(`Built ${reels.length} reel pages (${auto} straight from YouTube), ${usedTopics.length} topic pages, answers, about, home, 404, sitemap, feed, llms.txt and Markdown copies for ${SITE}${posts.length ? `. ${posts.length} blog post${posts.length === 1 ? '' : 's'}` : ''}`);
