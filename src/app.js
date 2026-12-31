@@ -104,3 +104,64 @@
   };
   addEventListener('pointermove', (e) => { px = e.clientX; py = e.clientY; if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
 })();
+
+// "Ask Mivvi": finds the reel and the quick answer that best match a typed question.
+// The index loads only when someone starts typing.
+(() => {
+  const forms = document.querySelectorAll('[data-ask]');
+  if (!forms.length) return;
+  const STOP = new Set('a an the is are was were be do does did can could why how what when where who which my your i me you it its to of in on for and or with without if this that so does not dont doesnt wont isnt really work works get got make made use thing things'.split(' '));
+  const words = (s) => (s.toLowerCase().normalize('NFKD').match(/[a-z0-9]+/g) || [])
+    .filter(w => w.length > 1 && !STOP.has(w))
+    .map(w => w.replace(/(ing|ed|es|s)$/, '').slice(0, 5));
+  const esc = (s) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  let index = null;
+  const load = () => index || (index = fetch('/search.json').then(r => r.json()).then(list => list.map(r => ({
+    ...r,
+    qs: r.q.map(([q, a], i) => ({ q, a, i, w: new Set(words(q)), aw: new Set(words(a)) })),
+    tw: new Set(words(`${r.t} ${r.k}`)), dw: new Set(words(r.d)), sw: new Set(words(r.s)),
+  }))).catch(() => (index = null, [])));
+
+  const search = (list, text) => {
+    const qw = [...new Set(words(text))];
+    if (!qw.length) return [];
+    const hits = [];
+    for (const r of list) {
+      const base = qw.reduce((n, w) => n + (r.tw.has(w) ? 3 : 0) + (r.dw.has(w) ? 2 : 0) + (r.sw.has(w) ? 1 : 0), 0);
+      let best = null, bestScore = 0;
+      for (const f of r.qs) {
+        const s = qw.reduce((n, w) => n + (f.w.has(w) ? 4 : 0) + (f.aw.has(w) ? 1.5 : 0), 0);
+        if (s > bestScore) { best = f; bestScore = s; }
+      }
+      const score = base + bestScore;
+      if (score >= 3) hits.push({ r, f: best, score });
+    }
+    hits.sort((a, b) => b.score - a.score);
+    return hits.filter(h => h.score >= hits[0].score * 0.45).slice(0, 3);
+  };
+
+  const render = (box, hits, text) => {
+    if (!text.trim()) { box.innerHTML = ''; return; }
+    if (!hits.length) {
+      box.innerHTML = `<p class="ask-empty">No reel answers that yet. Ask it in the comments on <a href="https://www.youtube.com/@mivvitv" rel="noopener">YouTube</a> and it might be the next one.</p>`;
+      return;
+    }
+    box.innerHTML = `<p class="visually-hidden">${hits.length} ${hits.length === 1 ? 'answer' : 'answers'} found.</p><ol class="ask-list">${hits.map(({ r, f }) => `<li><a href="${r.u}${f ? `#q${f.i + 1}` : ''}">
+      <span class="ask-q">${esc(f ? f.q : r.t)}</span>
+      <span class="ask-a">${esc(f ? f.a : r.d)}</span>
+      <span class="ask-from">From the reel: ${esc(r.t)}</span></a></li>`).join('')}</ol>`;
+  };
+
+  forms.forEach((form) => {
+    const input = form.querySelector('input');
+    const box = document.getElementById(`${form.dataset.ask}-results`);
+    let timer;
+    const run = async () => render(box, search(await load(), input.value), input.value);
+    input.addEventListener('focus', load, { once: true });
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 160); });
+    form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+    document.querySelectorAll(`[data-ask-try="${form.dataset.ask}"]`).forEach(b => b.addEventListener('click', () => { input.value = b.textContent; run(); input.focus(); }));
+    const q = new URLSearchParams(location.search).get('q');
+    if (q && form.dataset.ask === 'page-ask') { input.value = q; run(); }
+  });
+})();

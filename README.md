@@ -32,6 +32,8 @@ Sources: Etymonline; Plutarch, Life of Numa; National Geographic                
 Search engines rank pages with real text much higher. The best boost is the transcript:
 **drop the reel's `.srt` file into `data/transcripts/`**, named with its YouTube ID (for example `KGs6nAFOBI4.srt`).
 
+The biggest boost for Google and AI assistants is **`faq` in `data/extras.json`**: two or three questions written the way people actually type them ("Does Apple Pay work without internet?"), each with a 2–4 sentence answer that makes sense on its own. They appear as "Quick answers" on the reel page, on `/answers/`, in the Ask box, and in the plain-text files for AI tools.
+
 For even more, add an entry to `data/extras.json` with `youtubeId` set, plus whichever of `goodToKnow`, `sources`, `hook` or `topic` you want. Anything you leave out comes from YouTube.
 
 ## Commands
@@ -42,19 +44,36 @@ npm run build      # build only
 npm run preview    # open http://localhost:8642
 ```
 
-## Going live (one-time setup)
+## Going live
 
-1. Import this GitHub repository into Vercel. `vercel.json` already sets the build command and the `dist` output folder, so leave the defaults.
-2. Add the mivvi.tv domain in Vercel, under Project, then Settings, then Domains.
-3. Add the site to Google Search Console and submit `https://mivvi.tv/sitemap.xml`.
+The site is live at https://mivvi-tv.vercel.app. Vercel tells the build its main domain, so when you add a custom domain (Vercel, then Project, then Settings, then Domains, set as primary) every canonical link, sitemap and feed switches to it on the next deploy. Then set a GitHub repository variable `SITE_URL` to the new address, so the IndexNow pings use it too.
 
-## SEO built in
+### One-time search setup (about 20 minutes, the most valuable thing on this page)
+
+1. **Google Search Console**: add the site and submit `/sitemap.xml`. Feeds Google search and Google's AI answers.
+2. **Bing Webmaster Tools**: add the site (you can import it from Search Console) and submit the sitemap. ChatGPT search and Microsoft Copilot draw on Bing's index, so this is the main route into ChatGPT.
+3. **Brave Search**: nothing to submit, but it crawls on its own. Claude's web search uses it.
+4. Run the GitHub Action "Update site from YouTube" once by hand: it now also pings IndexNow (Bing, Yandex and others) with every page.
+
+## SEO and AI search built in
 
 - Every reel is its own real HTML page, with its text, transcript and sources in the page.
-- `VideoObject` data with the upload date, so reels can show up in Google's video results.
-- Topic pages (`/topics/phones/`) link related reels together.
-- Breadcrumbs, canonical links, Open Graph share cards, a sitemap with dates, and `robots.txt`.
-- Fast: no framework, and the YouTube player only loads when someone taps.
+- **Quick answers** on each reel page, written as self-contained question-and-answer pairs. AI assistants quote passages, so each answer names its subject and stands on its own.
+- `/answers/`: every question on one page, grouped by topic, plus the Ask box.
+- Structured data: `Organization` (one `@id` shared by every page, linked to YouTube, TikTok and Instagram), `WebSite`, `Article` with `citation` for the sources, `VideoObject` with the upload date, `FAQPage`, `BreadcrumbList`, `CollectionPage`, `AboutPage`, `speakable`.
+- `/about/`: who makes Mivvi, how facts are checked, and the AI disclosure. Assistants and Google both weigh this kind of trust page.
+- For AI tools: `/llms.txt` (site map in Markdown), `/llms-full.txt` (everything in one file), and a Markdown copy of every reel (`/reels/<slug>.md`), linked from each page. These are cheap and some agents read them; on their own they don't move rankings.
+- `robots.txt` explicitly welcomes the search and answer crawlers: OAI-SearchBot and ChatGPT-User (ChatGPT), Claude-SearchBot and Claude-User (Claude), PerplexityBot, Google-Extended, Applebot, Bingbot and others.
+- IndexNow pings after each new video (`scripts/indexnow.mjs`), so Bing knows within minutes.
+- Fast: no framework, the YouTube player loads only on tap, pages prerender on hover (Speculation Rules), and pages cross-fade (View Transitions) in browsers that support them.
+
+### What moves AI answers most (off-site, not code)
+
+AI assistants mostly cite pages that other places already mention. The site can be perfect and still need these:
+- Put the reel page link (not only the YouTube link) in every YouTube description, and in the TikTok and Instagram bio.
+- Answer real questions on Reddit and Quora with a short explanation and a link to the reel page, where it genuinely helps. Perplexity and ChatGPT cite Reddit heavily.
+- Keep the YouTube, TikTok and Instagram names, bios and profile pictures identical, so they are clearly one brand.
+- Add new `faq` entries to older reels when you notice people asking something new in the comments.
 
 ## Later: newsletter
 
@@ -62,7 +81,7 @@ npm run preview    # open http://localhost:8642
 
 ## Still to do
 
-- Confirm the mivvi.tv domain, then check `SITE` in `build.mjs`.
+- Pick a custom domain (optional). Nothing in the code needs to change.
 - Add the Facebook Page link (`PLATFORMS` in `build.mjs`).
 - Add a contact email, then a "Suggest a topic" form.
 - Reel 01's transcript comes from the production script. Check it against the video.

@@ -31,6 +31,7 @@ jobs:
         run: node build.mjs
 
       - name: Save new videos (this triggers a Vercel deploy)
+        id: save
         run: |
           if git diff --quiet data/youtube.json; then
             echo "No new videos."
@@ -41,3 +42,12 @@ jobs:
           git add data/youtube.json
           git commit -m "Add new YouTube videos"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # Give Vercel time to deploy, then tell Bing and friends the pages changed.
+      - name: Ping search engines (IndexNow)
+        if: steps.save.outputs.pushed == 'true' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: |
+          if [ "${{ steps.save.outputs.pushed }}" = "true" ]; then sleep 150; fi
+          node scripts/indexnow.mjs "${{ vars.SITE_URL || 'https://mivvi-tv.vercel.app' }}"

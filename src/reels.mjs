@@ -120,13 +120,14 @@ export function loadReels(root, log = console.log) {
       question: d.question,
       script: e.script || null, transcriptNote: e.transcriptNote || null,
       goodToKnow: e.goodToKnow || null,
+      faq: e.faq || [],
       sources: e.sources?.length ? e.sources : d.sources,
     };
   });
   // Extras that aren't on YouTube yet (posted on Instagram first).
   for (const e of extras) {
     if (e._matched || (e.youtubeId && videos.some(v => v.id === e.youtubeId))) continue;
-    reels.push({ ...e, published: e.published || null, question: null });
+    reels.push({ ...e, faq: e.faq || [], published: e.published || null, question: null });
   }
   for (const r of reels) {
     const srt = transcripts.get(r.youtubeId) || transcripts.get(r.slug);

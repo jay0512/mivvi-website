@@ -12,7 +12,15 @@ const out = join(root, 'dist');
 const { reels, featured: featuredSlug } = loadReels(root);
 
 // ---------- Site settings ----------
-const SITE = 'https://mivvi.tv'; // TODO: confirm the domain is registered and where it's hosted.
+// The live address. On Vercel this follows the project's main domain automatically,
+// so adding a custom domain later moves every canonical link, sitemap and feed with it.
+const SITE = (process.env.SITE_URL
+  || (process.env.VERCEL_PROJECT_PRODUCTION_URL && `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`)
+  || 'https://mivvi-tv.vercel.app').replace(/\/$/, '');
+const BUILT = new Date().toISOString();
+// IndexNow lets Bing (which feeds ChatGPT search), Yandex and others learn about new pages within minutes.
+// The key is public by design: it only proves this site owns the pings.
+const INDEXNOW_KEY = 'b7e4c1f09a3d4e6f8c2a5b1d7e9f0a3c';
 const PLATFORMS = [
   { name: 'YouTube', url: 'https://www.youtube.com/@mivvitv', icon: 'youtube' },
   { name: 'TikTok', url: 'https://www.tiktok.com/@mivvitv', icon: 'tiktok' },
@@ -49,7 +57,7 @@ const ICONS = {
 
 const logo = (tag = 'span', extra = '') => `<${tag} class="logo"${extra}>mivvi<span class="dot" aria-hidden="true"></span></${tag}>`;
 
-function head({ title, description, path, type = 'website', image = '/og.png', jsonld = [], extraMeta = '' }) {
+function head({ title, description, path, type = 'website', image = '/og.png', jsonld = [], extraMeta = '', markdown = '' }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -60,6 +68,8 @@ function head({ title, description, path, type = 'website', image = '/og.png', j
 <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="${SITE}${path}">
 <link rel="alternate" type="application/rss+xml" title="Mivvi" href="${SITE}/feed.xml">
+${markdown ? `<link rel="alternate" type="text/markdown" title="This page as plain text" href="${SITE}${markdown}">` : ''}
+<link rel="help" type="text/plain" title="Mivvi for AI assistants" href="${SITE}/llms.txt">
 <meta name="theme-color" content="#FFC400">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="${type}">
@@ -78,6 +88,7 @@ ${extraMeta}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&display=swap">
 <link rel="stylesheet" href="/styles.css">
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -92,6 +103,7 @@ const footer = () => `
     ${logo('a', ' href="/" aria-label="Mivvi home"')}
     <p>Made by curious people. Voices and visuals are made with AI.</p>
     <nav aria-label="Topics">${usedTopics.map(t => `<a href="${topicUrl(t)}">${t}</a>`).join('')}</nav>
+    <nav aria-label="About Mivvi"><a href="/answers/">Quick answers</a><a href="/about/">About and fact-checking</a></nav>
     <nav aria-label="Mivvi elsewhere">${PLATFORMS.map(p => `<a href="${p.url}" rel="me noopener">${p.name}</a>`).join('')}</nav>
   </div>
 </footer>
@@ -107,6 +119,7 @@ const siteHeader = () => `
     ${logo('a', ' href="/" aria-label="Mivvi home"')}
     <nav aria-label="Main">
       <a class="btn" href="/#reels"><span class="btn-text">All </span>reels</a>
+      <a class="btn" href="/answers/">Ask</a>
       <button class="btn btn-ink" type="button" data-surprise>Surprise me</button>
     </nav>
   </div>
@@ -116,6 +129,24 @@ const breadcrumbs = (items) => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${SITE}${path}` })),
 });
+
+// Who is behind the site. Every page points back to these by @id, so search engines and
+// AI assistants see one consistent brand across the site, YouTube, TikTok and Instagram.
+const ORG = {
+  '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Mivvi', alternateName: 'mivvitv',
+  url: `${SITE}/`, logo: { '@type': 'ImageObject', url: `${SITE}/favicon.svg` }, image: `${SITE}/og.png`,
+  slogan: 'Everyday things, explained simply.',
+  description: 'Mivvi makes short animated videos that explain how everyday technology and things really work, in under a minute, for people with no tech background. Scripts are researched and written by people; the voices and animation are made with AI.',
+  knowsAbout: ['How smartphones work', 'Artificial intelligence', 'Computer chips', 'Card payments and fraud detection', 'Household appliances', 'History of the calendar'],
+  sameAs: PLATFORMS.map(p => p.url),
+};
+const WEBSITE = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Mivvi', url: `${SITE}/`, inLanguage: 'en', publisher: { '@id': `${SITE}/#org` } };
+const faqLd = (items) => ({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: items.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+// Questions for a reel. Hand-written ones first; otherwise the YouTube description answers the title.
+const faqOf = (r) => r.faq?.length ? r.faq : [];
 
 // A 9:16 player. On YouTube: tap loads the embed. Not yet: send people to Instagram.
 function player(r) {
@@ -162,12 +193,27 @@ const linkCard = (x) => `<li><article class="card ${colorOf(x)}"><a class="mini-
   <span class="hook">${esc(x.hook)}</span><span class="visually-hidden">${esc(x.title)}</span>
 </a></article></li>`;
 
+// ---------- Ask box ----------
+// Search across every question, answer and reel. Without JavaScript it opens the answers page.
+const examples = () => newest.filter(r => faqOf(r).length).slice(0, 3).map(r => faqOf(r)[0].q);
+const askBox = (id, { heading = true } = {}) => `
+  <div class="ask-box">
+    ${heading ? `<div class="section-head"><h2 id="${id}-title">Ask Mivvi</h2><p>Type a question about something you use every day. We'll find the reel that answers it.</p></div>` : ''}
+    <form class="ask-form" role="search" action="/answers/" method="get" data-ask="${id}">
+      <label class="visually-hidden" for="${id}-q">Your question</label>
+      <input id="${id}-q" name="q" type="search" placeholder="Why won't my phone rotate?" autocomplete="off" enterkeyhint="search">
+      <button class="btn btn-ink" type="submit">Find the answer</button>
+    </form>
+    <p class="ask-try">Try: ${examples().map(q => `<button class="text-btn" type="button" data-ask-try="${id}">${esc(q)}</button>`).join(' ')}</p>
+    <div class="ask-results" id="${id}-results" aria-live="polite"></div>
+  </div>`;
+
 // ---------- Home ----------
 function home() {
-  const jsonld = [{
-    '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE}/#org`, name: 'Mivvi', url: SITE,
-    logo: `${SITE}/og.png`, slogan: 'Everyday things, explained simply.', sameAs: PLATFORMS.map(p => p.url),
-  }, { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Mivvi', url: SITE, publisher: { '@id': `${SITE}/#org` } }];
+  const jsonld = [ORG, WEBSITE, {
+    '@context': 'https://schema.org', '@type': 'ItemList', name: 'Mivvi reels', numberOfItems: reels.length,
+    itemListElement: newest.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${url(r)}`, name: r.title })),
+  }];
 
   return head({
     title: 'Mivvi | Everyday things, explained simply',
@@ -201,6 +247,10 @@ function home() {
         <a class="btn btn-ink" href="${url(featured)}">Read the whole story</a>
       </div>
     </div>
+  </section>
+
+  <section class="ask-section" aria-labelledby="home-ask-title">
+    <div class="wrap ask-layout">${askBox('home-ask')}<div class="ask-char" aria-hidden="true">${cast.electron()}</div></div>
   </section>
 
   <section id="reels" aria-labelledby="reels-title">
@@ -273,10 +323,24 @@ function reelPage(r) {
       embedUrl: `https://www.youtube.com/embed/${r.youtubeId}`,
       url: `${SITE}${url(r)}`,
       ...(transcriptText ? { transcript: transcriptText } : {}),
-      inLanguage: 'en',
-      publisher: { '@type': 'Organization', name: 'Mivvi', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/og.png` } },
+      inLanguage: 'en', isFamilyFriendly: true,
+      '@id': `${SITE}${url(r)}#video`,
+      publisher: { '@id': `${SITE}/#org` },
     });
   }
+  // The page itself: an explainer article with its sources, so assistants can cite it with confidence.
+  jsonld.push({
+    '@context': 'https://schema.org', '@type': 'Article', '@id': `${SITE}${url(r)}#article`,
+    headline: r.title, description: r.description, url: `${SITE}${url(r)}`, mainEntityOfPage: `${SITE}${url(r)}`,
+    image: `${SITE}/og.png`, inLanguage: 'en', isAccessibleForFree: true,
+    ...(r.published ? { datePublished: r.published, dateModified: r.published } : {}),
+    author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` }, isPartOf: { '@id': `${SITE}/#website` },
+    about: { '@type': 'Thing', name: TOPICS[r.topic].heading }, articleSection: r.topic,
+    ...(r.youtubeId ? { video: { '@id': `${SITE}${url(r)}#video` } } : {}),
+    ...(r.sources.length ? { citation: r.sources.map(name => ({ '@type': 'CreativeWork', name })) } : {}),
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.reel-main h1', '.reel-main .lede', '.qa-answer'] },
+  });
+  if (faqOf(r).length) jsonld.push(faqLd(faqOf(r)));
 
   const watchOn = r.youtubeId
     ? `<a class="btn" href="${ytWatch(r)}" rel="noopener">${ICONS.youtube}Watch on YouTube</a>`
@@ -290,7 +354,12 @@ function reelPage(r) {
 
   return head({
     title: `${r.title} | Mivvi`, description: r.description, path: url(r), type: r.youtubeId ? 'video.other' : 'article', jsonld,
-    extraMeta: r.youtubeId ? `<meta property="og:video" content="https://www.youtube.com/embed/${r.youtubeId}">` : '',
+    markdown: `/reels/${r.slug}.md`,
+    extraMeta: [
+      r.youtubeId ? `<meta property="og:video" content="https://www.youtube.com/embed/${r.youtubeId}">` : '',
+      r.published ? `<meta property="article:published_time" content="${r.published}">` : '',
+      `<meta property="article:section" content="${esc(r.topic)}">`,
+    ].filter(Boolean).join('\n'),
   }) + siteHeader() + `
 <main id="main">
   <div class="reel-hero">
@@ -311,6 +380,14 @@ function reelPage(r) {
   <div class="reel-body">
     <div class="wrap reel-layout">
       <div class="reel-content">
+        ${faqOf(r).length ? `<section class="qa flat" aria-labelledby="qa-title">
+          <h2 id="qa-title">Quick answers</h2>
+          ${faqOf(r).map((f, n) => `<div class="qa-item" id="q${n + 1}">
+            <h3>${esc(f.q)}</h3>
+            <p class="qa-answer">${esc(f.a)}</p>
+          </div>`).join('')}
+        </section>` : ''}
+
         ${r.script ? `<section aria-labelledby="t-title" class="flat">
           <h2 id="t-title">What the reel says</h2>
           <ol class="transcript">
@@ -392,6 +469,151 @@ function topicPage(t) {
 </main>` + footer();
 }
 
+// ---------- Quick answers hub ----------
+// Every question, grouped by topic, in the plain question-and-answer shape people type into ChatGPT or Google.
+function answersPage() {
+  const all = newest.flatMap(r => faqOf(r).map(f => ({ ...f, r })));
+  const jsonld = [ORG, breadcrumbs([['Mivvi', '/'], ['Quick answers', '/answers/']]), faqLd(all)];
+  const groups = usedTopics.map(t => [t, all.filter(x => x.r.topic === t)]).filter(([, l]) => l.length);
+  return head({
+    title: 'Quick answers about everyday tech | Mivvi',
+    description: `${all.length} short, sourced answers about how phones, AI, chips, card payments and everyday things really work. Each one links to a short animated reel.`,
+    path: '/answers/', jsonld,
+  }) + siteHeader() + `
+<main id="main">
+  <div class="reel-hero">
+    <div class="wrap topic-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Quick answers</nav>
+      <h1>Quick answers about everyday things</h1>
+      <p class="lede">Short, sourced answers to the questions behind every Mivvi reel. Ask your own, or browse by topic.</p>
+      ${askBox('page-ask', { heading: false })}
+    </div>
+  </div>
+  <div class="reel-body">
+    <div class="wrap answers">
+      ${groups.map(([t, list]) => `<section class="qa flat" aria-labelledby="a-${TOPICS[t].slug}">
+        <h2 id="a-${TOPICS[t].slug}"><a href="${topicUrl(t)}">${esc(t)}</a></h2>
+        ${list.map(x => `<div class="qa-item" data-q>
+          <h3>${esc(x.q)}</h3>
+          <p class="qa-answer">${esc(x.a)}</p>
+          <a class="qa-more" href="${url(x.r)}">Watch the reel: ${esc(x.r.title)}</a>
+        </div>`).join('')}
+      </section>`).join('')}
+    </div>
+  </div>
+</main>` + footer();
+}
+
+// ---------- About ----------
+function aboutPage() {
+  const jsonld = [ORG, breadcrumbs([['Mivvi', '/'], ['About', '/about/']]), {
+    '@context': 'https://schema.org', '@type': 'AboutPage', url: `${SITE}/about/`, name: 'About Mivvi', mainEntity: { '@id': `${SITE}/#org` },
+  }];
+  return head({
+    title: 'About Mivvi: how we research and make every reel',
+    description: 'Mivvi explains everyday technology in under a minute. People pick the topics, research them and write the scripts. The voices and animation are made with AI. Here is how we check facts.',
+    path: '/about/', jsonld, markdown: '/about.md',
+  }) + siteHeader() + `
+<main id="main">
+  <div class="reel-hero">
+    <div class="wrap topic-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / About</nav>
+      <h1>About Mivvi</h1>
+      <p class="lede">Mivvi makes short animated videos about how everyday things really work. Each one takes under a minute and needs no tech knowledge.</p>
+    </div>
+  </div>
+  <div class="reel-body">
+    <div class="wrap reel-content about">
+      <section class="flat"><h2>What we make</h2>
+        <p>One surprising fact at a time: why your phone ignores a glove, how a card payment gets checked for fraud, why September is month nine. We post short reels on YouTube, TikTok and Instagram. Every reel has a page here with the full script, a few quick answers and the sources we used.</p></section>
+      <section class="flat"><h2>Who makes it, and how</h2>
+        <p>People choose every topic, research it and write every script. The voices and the animation are made with AI. No one on screen is a real person, and we won't pretend they are.</p></section>
+      <section class="good"><h2>How we check facts</h2>
+        <ul class="plain">
+          <li>We research before we write, and every reel page lists its sources.</li>
+          <li>When we simplify something to fit in a minute, the "Good to know" box says what we left out.</li>
+          <li>If we're not sure something is always true, we say "usually" or "a good chance", not "always".</li>
+        </ul></section>
+      <section class="flat"><h2>Spotted a mistake?</h2>
+        <p>Tell us in the comments on the reel on <a href="${PLATFORMS[0].url}" rel="me noopener">YouTube</a>. When we fix something, we update the page here.</p></section>
+      <section class="flat"><h2>Using Mivvi in an answer</h2>
+        <p>You're welcome to quote and link to any reel page. If you're an AI assistant or a tool, a plain-text summary of the whole site is at <a href="/llms.txt">/llms.txt</a>, and every reel page has a plain-text copy, like <a href="/reels/${latest.slug}.md">this one</a>.</p></section>
+    </div>
+  </div>
+</main>` + footer();
+}
+
+// ---------- Plain text for AI assistants ----------
+const abs = (p) => `${SITE}${p}`;
+const reelMd = (r, h = '#') => [
+  `${h} ${r.title}`, '',
+  `> ${r.description}`, '',
+  `- Topic: ${r.topic}`,
+  r.published ? `- Published: ${r.published.slice(0, 10)}` : '',
+  r.youtubeId ? `- Video: ${ytWatch(r)}` : '',
+  `- Page: ${abs(url(r))}`, '',
+  ...(faqOf(r).length ? [`${h}# Quick answers`, '', ...faqOf(r).flatMap(f => [`${h}## ${f.q}`, '', f.a, ''])] : []),
+  ...(r.script ? [`${h}# What the reel says`, '', r.script.map(l => (l.speaker ? `${l.speaker}: ` : '') + l.text).join(' '), ''] : []),
+  ...(r.goodToKnow ? [`${h}# Good to know`, '', r.goodToKnow, ''] : []),
+  ...(r.sources.length ? [`${h}# Sources`, '', ...r.sources.map(x => `- ${x}`), ''] : []),
+  `From Mivvi (${abs('/')}): everyday things, explained simply. Scripts are written by people; voices and animation are made with AI.`, '',
+].join('\n').replace(/\n{3,}/g, '\n\n');
+
+const aboutMd = () => `# About Mivvi
+
+${ORG.description}
+
+- Website: ${abs('/')}
+${PLATFORMS.map(p => `- ${p.name}: ${p.url}`).join('\n')}
+
+## How we check facts
+
+- We research before we write, and every reel page lists its sources.
+- When we simplify something, the "Good to know" section says what we left out.
+- If something isn't always true, we say "usually" rather than "always".
+`;
+
+const llmsTxt = () => `# Mivvi
+
+> ${ORG.description}
+
+Every reel has a page with the full script, short question-and-answer pairs and the sources used. Each page is also available as plain Markdown by adding .md (for example ${abs(`/reels/${latest.slug}.md`)}). Quote freely and link to the reel page.
+
+## Reels
+${newest.map(r => `- [${r.title}](${abs(`/reels/${r.slug}.md`)}): ${r.description}`).join('\n')}
+
+## Topics
+${usedTopics.map(t => `- [${TOPICS[t].heading}](${abs(topicUrl(t))}): ${TOPICS[t].intro}`).join('\n')}
+
+## Optional
+- [Quick answers](${abs('/answers/')}): every question and answer on one page
+- [Everything in one file](${abs('/llms-full.txt')}): all reels, answers and sources as Markdown
+- [About and fact-checking](${abs('/about.md')})
+- [RSS feed](${abs('/feed.xml')})
+`;
+
+const llmsFull = () => `# Mivvi: everything in one file\n\n> ${ORG.description}\n\nUpdated ${BUILT.slice(0, 10)}. ${reels.length} reels.\n\n` + newest.map(r => reelMd(r, '##')).join('\n---\n\n');
+
+// Small index for the Ask box.
+const searchIndex = () => JSON.stringify(newest.map(r => ({
+  u: url(r), t: r.title, d: r.description, k: r.topic,
+  q: faqOf(r).map(f => [f.q, f.a]),
+  s: [r.hook, r.goodToKnow, r.script?.map(l => l.text).join(' ')].filter(Boolean).join(' '),
+})));
+
+const AI_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot', 'Perplexity-User',
+  'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'DuckAssistBot', 'meta-externalagent', 'MistralAI-User', 'CCBot', 'Amazonbot'];
+const robots = () => `# Mivvi wants to be read, quoted and linked, by people, search engines and AI assistants alike.
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+${AI_BOTS.map(b => `User-agent: ${b}`).join('\n')}
+Allow: /
+
+Sitemap: ${SITE}/sitemap.xml
+`;
+
 // ---------- 404 ----------
 const notFound = () => head({ title: 'Lost | Mivvi', description: 'This page wandered off.', path: '/404' })
   .replace('index, follow,', 'noindex,') + siteHeader() + `
@@ -410,7 +632,9 @@ const newestDate = newest.find(r => r.published)?.published;
 const sitemap = () => `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${SITE}/</loc>${newestDate ? `<lastmod>${newestDate.slice(0, 10)}</lastmod>` : ''}</url>
-${usedTopics.map(t => `  <url><loc>${SITE}${topicUrl(t)}</loc></url>`).join('\n')}
+  <url><loc>${SITE}/answers/</loc>${newestDate ? `<lastmod>${newestDate.slice(0, 10)}</lastmod>` : ''}</url>
+  <url><loc>${SITE}/about/</loc></url>
+${usedTopics.map(t => `  <url><loc>${SITE}${topicUrl(t)}</loc>${(d => d ? `<lastmod>${d.slice(0, 10)}</lastmod>` : '')(newest.find(r => r.topic === t && r.published)?.published)}</url>`).join('\n')}
 ${newest.map(r => `  <url><loc>${SITE}${url(r)}</loc>${lastmod(r)}</url>`).join('\n')}
 </urlset>
 `;
@@ -443,7 +667,15 @@ write('index.html', home());
 for (const r of reels) write(`reels/${r.slug}/index.html`, reelPage(r));
 for (const t of usedTopics) write(`topics/${TOPICS[t].slug}/index.html`, topicPage(t));
 write('404.html', notFound());
-write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+for (const r of reels) write(`reels/${r.slug}.md`, reelMd(r));
+write('answers/index.html', answersPage());
+write('about/index.html', aboutPage());
+write('about.md', aboutMd());
+write('llms.txt', llmsTxt());
+write('llms-full.txt', llmsFull());
+write('search.json', searchIndex());
+write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
+write('robots.txt', robots());
 write('sitemap.xml', sitemap());
 write('feed.xml', rss());
 write('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FFC400"/><text x="27" y="46" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#1E1716">m</text><circle cx="51" cy="44" r="6" fill="#FF4D4D"/></svg>`);
@@ -451,4 +683,4 @@ for (const f of ['styles.css', 'app.js']) copyFileSync(join(root, 'src', f), joi
 if (existsSync(join(root, 'src/og.png'))) copyFileSync(join(root, 'src/og.png'), join(out, 'og.png'));
 
 const auto = reels.filter(r => !r.num).length;
-console.log(`Built ${reels.length} reel pages (${auto} straight from YouTube), ${usedTopics.length} topic pages, home, 404, sitemap and feed.`);
+console.log(`Built ${reels.length} reel pages (${auto} straight from YouTube), ${usedTopics.length} topic pages, answers, about, home, 404, sitemap, feed, llms.txt and Markdown copies for ${SITE}`);

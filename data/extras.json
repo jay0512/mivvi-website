@@ -35,7 +35,21 @@
       ],
       "goodToKnow": "ChatGPT can also search the web or use other tools. This reel is about how the language model itself writes an answer.",
       "sources": [],
-      "transcriptNote": "From the production script. The finished video may differ slightly."
+      "transcriptNote": "From the production script. The finished video may differ slightly.",
+      "faq": [
+        {
+          "q": "Why does ChatGPT sound confident even when it is wrong?",
+          "a": "ChatGPT writes by predicting which words are likely to come next, based on patterns it learned. It does not check facts unless it searches the web or uses a tool. So a made-up answer can come out in the same smooth, certain tone as a correct one. Confidence in the wording is not evidence that the answer is right."
+        },
+        {
+          "q": "Is ChatGPT a search engine?",
+          "a": "Not by default. A search engine finds and shows existing pages. The language model behind ChatGPT generates new text, more like a very advanced autocomplete. ChatGPT can also search the web when that feature is used, and then it can point to sources you can check."
+        },
+        {
+          "q": "Should I trust ChatGPT for health or money questions?",
+          "a": "Use it as a starting point, not the final word. Because a language model can produce believable but wrong answers, double-check anything important about your health, money or big decisions with a trusted source or a professional."
+        }
+      ]
     },
     {
       "num": "02",
@@ -134,7 +148,17 @@
         }
       ],
       "goodToKnow": "So when your card fails on a trip, it usually isn't broken. The system just isn't sure it's you.",
-      "sources": []
+      "sources": [],
+      "faq": [
+        {
+          "q": "How fast does a bank check a card payment for fraud?",
+          "a": "Card networks score each payment for fraud before the money moves, in as little as 20 milliseconds (twenty thousandths of a second). A blink takes about five times longer. The score comes from AI models that compare hundreds of signals about the payment with billions of other payments."
+        },
+        {
+          "q": "Why was my card declined when I was traveling?",
+          "a": "Usually the card isn't broken. Fraud systems learn your habits, like where you shop, what you buy, how much and when. A payment in a new country can look unusual, so the system declines it or texts you to confirm. Check your bank's own app, or call the number on the back of your card."
+        }
+      ]
     },
     {
       "num": "03",
@@ -225,7 +249,21 @@
         }
       ],
       "goodToKnow": "The card number your phone sends isn't your real one. That's why a shop that gets hacked can't get your actual card from a phone tap.",
-      "sources": []
+      "sources": [],
+      "faq": [
+        {
+          "q": "Does Apple Pay work without internet or signal?",
+          "a": "Yes. When you tap, your phone talks directly to the card reader over a short-range radio link (NFC). It doesn't need Wi-Fi or mobile data. The card reader sends the payment to the bank over the shop's own connection."
+        },
+        {
+          "q": "Does Apple Pay send my real card number?",
+          "a": "No. Your phone sends a stand-in card number, called a token, plus a one-time code made by a secure chip inside the phone. The code changes on every tap, so a copied tap can't be reused, and a shop that gets hacked doesn't get your real card number."
+        },
+        {
+          "q": "What happens if the shop's card reader is offline too?",
+          "a": "Some card readers can store the payment and send it later when they reconnect. If that delayed payment is then declined, the shop usually loses the money, not you."
+        }
+      ]
     },
     {
       "num": "04",
@@ -288,7 +326,17 @@
         }
       ],
       "goodToKnow": "Some newer microwaves, called inverter microwaves, really do run at a steady lower power. Listen at 50%: if the hum cuts in and out, yours isn't one.",
-      "sources": []
+      "sources": [],
+      "faq": [
+        {
+          "q": "Why can you see through a microwave door but the microwaves can't get out?",
+          "a": "The door has a metal mesh with holes about 1 millimeter wide. The microwaves inside are about 12 centimeters long, far too big to pass through holes that small. Visible light has a much shorter wavelength, so it slips through and you can see your food."
+        },
+        {
+          "q": "Does 50% power on a microwave mean it heats more gently?",
+          "a": "On most microwaves, no. Half power means the microwave runs at full power, then switches off, over and over, so the average is half. That is the hum you hear cutting in and out. Inverter microwaves are the exception: they can run at a steady lower power."
+        }
+      ]
     },
     {
       "num": "05",
@@ -350,6 +398,20 @@
         "Now I Know",
         "Popular Science",
         "American Institute of Physics"
+      ],
+      "faq": [
+        {
+          "q": "Why doesn't my phone screen work with gloves?",
+          "a": "Phone touchscreens are capacitive. A grid of tiny wires under the glass makes a weak electric field, and the phone detects where something conductive disturbs it. Your finger is mostly salty water, so it conducts electricity. Wool doesn't, so the screen can't tell a gloved finger is there."
+        },
+        {
+          "q": "Can you use a sausage on a touchscreen?",
+          "a": "Yes. A sausage is salty and wet, like a finger, so it conducts electricity and disturbs the screen's electric field the same way. That is also why raindrops can trigger taps on a wet screen."
+        },
+        {
+          "q": "How do touchscreen gloves work?",
+          "a": "Touchscreen gloves have conductive thread woven into the fingertips. The thread carries electricity between your finger and the glass, so the screen detects the touch."
+        }
       ]
     },
     {
@@ -460,6 +522,16 @@
         "Science News Today, on quantum tunneling in flash memory",
         "Electronics (MDPI), 2021, on 3D NAND",
         "TechTarget"
+      ],
+      "faq": [
+        {
+          "q": "How does a phone store photos?",
+          "a": "Phones store photos in flash memory. Each memory cell holds data as a number of trapped electrons, and the phone reads the data by checking how full each cell is. The electrons stay put even when the phone is switched off."
+        },
+        {
+          "q": "What does quantum tunneling have to do with phone storage?",
+          "a": "Flash memory cells are sealed by a thin insulating wall with no opening. When a voltage is applied, electrons pass straight through that wall by quantum tunneling, which is how data is written. Erasing uses voltage to pull them back out, a whole block of cells at a time."
+        }
       ]
     },
     {
@@ -543,6 +615,20 @@
         "Columbia University, COMS 4705 lecture notes",
         "Harvard BioNumbers",
         "TechRepublic"
+      ],
+      "faq": [
+        {
+          "q": "Why does AI need GPUs instead of CPUs?",
+          "a": "AI models turn text into numbers and do billions of multiplications to produce each word. A CPU has a few powerful cores that work through tasks mostly one after another. A GPU has thousands of simpler cores that do many small multiplications at the same time, which suits this kind of math."
+        },
+        {
+          "q": "What is a token in AI?",
+          "a": "A token is a small piece of text, often a word or part of a word. Language models split your sentence into tokens and turn each one into numbers before doing any math on it."
+        },
+        {
+          "q": "How long would it take a person to calculate one word the way AI does?",
+          "a": "About 200 years. A mid-size AI model has around 7 billion numbers and uses roughly all of them to write one word. At one multiplication a second, with no sleep, that works out to about 222 years."
+        }
       ]
     },
     {
@@ -609,6 +695,16 @@
         "PC Gamer, How are microchips made, anyway?",
         "imec, Inside the cleanroom",
         "Intel, From Sand to Circuits"
+      ],
+      "faq": [
+        {
+          "q": "Is an Intel i5 just a broken i9?",
+          "a": "Sometimes. Every chip is tested after it is made. If some cores fail, they can be switched off and the chip sold as a lower model. This is called chip binning. For example, some Core i5-10600K chips were made as 10-core chips, the same design as the i9, with 4 cores switched off. Many other i5s use their own smaller design."
+        },
+        {
+          "q": "What is chip binning?",
+          "a": "Chip binning is sorting chips by how well they perform in testing. Chips are made by the hundreds on one silicon wafer, and tiny flaws like a speck of dust can break parts of them. Chips that pass every test become top models. Chips with a few faulty cores have those cores disabled and are sold as cheaper models."
+        }
       ]
     },
     {
@@ -702,6 +798,16 @@
         "MarketScreener",
         "Tom's Hardware",
         "Android Authority"
+      ],
+      "faq": [
+        {
+          "q": "Who makes the chip in an iPhone?",
+          "a": "Apple designs the chip, and TSMC (Taiwan Semiconductor Manufacturing Company) builds it. TSMC is a foundry: it manufactures chips designed by other companies, including Nvidia, AMD and even Intel, and never sells a chip under its own name."
+        },
+        {
+          "q": "What is TSMC and why haven't I heard of it?",
+          "a": "TSMC is a Taiwanese company that builds chips for other companies to their designs. Because it never sells chips under its own brand, it never competes with its customers, and most people never see its name. For the most advanced chips, its market share is estimated at around 90%."
+        }
       ]
     },
     {
@@ -776,6 +882,16 @@
         "International Business Times (Bill Hammack)",
         "Make Tech Easier",
         "Tom's Guide"
+      ],
+      "faq": [
+        {
+          "q": "How does my phone know when to rotate the screen?",
+          "a": "Your phone has an accelerometer, a chip smaller than a grain of rice with a tiny weight held on springs. Gravity pulls the weight toward whichever edge is down, and the phone rotates the picture to match."
+        },
+        {
+          "q": "Why doesn't my phone rotate when it is lying flat?",
+          "a": "When the phone lies flat, gravity pulls straight through its back, so neither edge is down. The accelerometer can't tell which way is up, and the screen stays in whatever orientation it last had. Some Android phones can use the front camera to help decide."
+        }
       ]
     },
     {
@@ -862,6 +978,16 @@
         "Plutarch, Life of Numa",
         "Suetonius, Domitian",
         "National Geographic"
+      ],
+      "faq": [
+        {
+          "q": "Why is September the ninth month if \"septem\" means seven?",
+          "a": "According to Roman legend, the earliest Roman calendar had only 10 months and started in March. Counting from March, September was the seventh month. When January and February were later added at the start of the year, every month moved back two places, but the names were never changed."
+        },
+        {
+          "q": "Did Julius Caesar and Augustus add July and August?",
+          "a": "No. Those months already existed, called Quintilis (fifth) and Sextilis (sixth). They were renamed July and August to honor Julius Caesar and Augustus. The emperor Domitian also renamed September after himself, but it was changed back after he was killed."
+        }
       ]
     }
   ]

@@ -298,3 +298,61 @@ a.tag:hover { background: var(--ink); color: var(--white); }
 a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .topic-desc { font-size: 1rem; line-height: 1.5; }
 .site-footer nav[aria-label="Topics"] a { font-weight: 600; color: var(--cream); }
+
+/* ---------- Ask Mivvi ---------- */
+.ask-section { background: var(--yellow); border-bottom: var(--line); }
+.ask-box { display: grid; gap: 16px; max-width: 46rem; }
+.ask-box .section-head { margin-bottom: 4px; }
+.ask-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.ask-form input {
+  flex: 1 1 16rem; min-height: 56px; padding: 0 18px; font: inherit; font-size: 1.1rem; font-weight: 600;
+  color: var(--ink); background: var(--white); border: var(--line); border-radius: 999px; box-shadow: var(--pop-sm);
+}
+.ask-form input::placeholder { color: #7a6a62; font-weight: 500; }
+.ask-form input:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.ask-form .btn { min-height: 56px; }
+.ask-try { font-size: .95rem; line-height: 1.6; display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
+.ask-layout { display: grid; grid-template-columns: minmax(0, 46rem) 1fr; gap: 40px; align-items: center; }
+.ask-char { justify-self: center; }
+.ask-char .char { width: clamp(160px, 18vw, 260px); height: auto; overflow: visible; }
+@media (max-width: 900px) { .ask-layout { grid-template-columns: 1fr; } .ask-char { display: none; } }
+.ask-try .text-btn { font: inherit; font-weight: 700; color: var(--ink); padding: 2px 4px; text-align: left; }
+.ask-results:empty { display: none; }
+.ask-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.ask-list a {
+  display: grid; gap: 6px; padding: 18px 20px; text-decoration: none; color: var(--ink);
+  background: var(--white); border: var(--line); border-radius: var(--radius); box-shadow: var(--pop-sm);
+}
+.ask-list a:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+.ask-list li:first-child a { box-shadow: var(--pop); }
+.ask-q { font-weight: 900; font-size: 1.2rem; line-height: 1.2; letter-spacing: -0.01em; }
+.ask-a { font-size: 1rem; line-height: 1.5; }
+.ask-from { font-size: .9rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.ask-empty { font-weight: 600; background: var(--white); border: var(--line); border-radius: var(--radius); padding: 16px 20px; }
+.topic-head .ask-box { width: 100%; margin-top: 8px; }
+
+/* ---------- Quick answers ---------- */
+.qa { display: grid; gap: 14px; }
+.qa h2 { margin-bottom: 4px; }
+.qa h2 a { text-decoration: none; }
+.qa h2 a:hover { text-decoration: underline; }
+.qa-item { border-left: 6px solid var(--teal); padding: 4px 0 4px 18px; display: grid; gap: 6px; scroll-margin-top: 24px; }
+.qa-item:nth-child(3n) { border-color: var(--pink); }
+.qa-item:nth-child(3n+1) { border-color: var(--yellow-dark); }
+.qa-item h3 { font-size: 1.2rem; line-height: 1.25; }
+.qa-answer { font-size: 1.05rem; max-width: 62ch; }
+.qa-item:target { background: var(--cream); border-radius: 0 12px 12px 0; }
+.qa-more { font-weight: 700; font-size: .95rem; }
+.answers { display: grid; gap: clamp(40px, 5vw, 56px); max-width: 46rem; }
+.about ul.plain { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; font-size: 1.08rem; }
+.about p { max-width: 62ch; }
+
+/* Smooth page-to-page moves in browsers that support it. */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+.site-header .btn { white-space: nowrap; }
+@media (max-width: 520px) {
+  .site-header .logo { font-size: 1.7rem; }
+  .site-header nav { gap: 6px; }
+  .site-header .btn { padding: .35em .75em; font-size: .88rem; min-height: 40px; }
+}
