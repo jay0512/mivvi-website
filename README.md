@@ -18,6 +18,8 @@ The site reads it, so a good description makes a good page:
 
 ```
 Why is September the 9th month if its name means seven? Roman legend says ...   <- becomes the page summary
+Q: Why is September the ninth month?                                            <- optional: a Quick answer
+A: The earliest Roman calendar started in March, so September was month seven.  <- (one line each, add as many as you like)
 Which month were you born in?                                                   <- becomes the "Answer in the comments" box
 Sources: Etymonline; Plutarch, Life of Numa; National Geographic                <- becomes the sources list
 #history #ancientrome                                                           <- picks the topic
@@ -25,6 +27,7 @@ Sources: Etymonline; Plutarch, Life of Numa; National Geographic                
 
 - The **YouTube title** becomes the page title and the address (`/reels/why-september-is-lying-to-you/`). The address never changes after that, even if you edit the title.
 - The **topic** comes from your hashtags. The rules are in `TOPIC_RULES` in `src/reels.mjs`.
+- **Q:/A: pairs** are the best thing for Google and AI answers. Write the question the way people would type it, and an answer that makes sense on its own. They show as "Quick answers" and in the Ask box. (Quick answers written in `data/extras.json` take priority.)
 - "Subscribe to Mivvi…" lines and hashtag-only lines are left off the page.
 
 ## Make a page rank better (optional, about 1 minute)
@@ -35,6 +38,10 @@ Search engines rank pages with real text much higher. The best boost is the tran
 The biggest boost for Google and AI assistants is **`faq` in `data/extras.json`**: two or three questions written the way people actually type them ("Does Apple Pay work without internet?"), each with a 2–4 sentence answer that makes sense on its own. They appear as "Quick answers" on the reel page, on `/answers/`, in the Ask box, and in the plain-text files for AI tools.
 
 For even more, add an entry to `data/extras.json` with `youtubeId` set, plus whichever of `goodToKnow`, `sources`, `hook` or `topic` you want. Anything you leave out comes from YouTube.
+
+## How often it updates
+
+The GitHub Action "Update site from YouTube" checks once a day at 06:17 UTC (11:47 IST). For a reel to show up sooner, open the repo's Actions tab, choose the job, then "Run workflow", or press Redeploy in Vercel. Both pull from YouTube first.
 
 ## Commands
 
