@@ -163,18 +163,21 @@ const postDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', {
 const guidesFor = (r) => posts.filter(p => p.relatedReels.includes(r.slug));
 
 // A 9:16 player. On YouTube: tap loads the embed. Not yet: send people to Instagram.
+const charFor = (r) => ({ Computers: cast.chip, Phones: cast.phone, AI: cast.electron, Money: cast.phone }[r.topic] || cast.rice)();
 function player(r) {
-  const inner = `<span class="mini">mivvi</span><span class="hook">${esc(r.hook)}</span>`;
   if (r.youtubeId) {
+    const thumb = (q) => `https://i.ytimg.com/vi/${r.youtubeId}/${q}.jpg`;
     return `<div class="player">
-      <button class="poster ${posterColor(r)}" type="button" data-yt="${r.youtubeId}" data-title="${esc(r.title)}" aria-label="Play the reel: ${esc(r.title)}">
-        ${inner}<span class="play-row"><span class="play-dot" aria-hidden="true"></span>Play${r.seconds ? `, ${r.seconds} seconds` : ''}</span>
+      <button class="poster poster-thumb" type="button" data-yt="${r.youtubeId}" data-title="${esc(r.title)}" aria-label="Play the reel: ${esc(r.title)}">
+        <img class="poster-img" src="${thumb('oardefault')}" width="720" height="1280" alt="" decoding="async" onerror="this.onerror=null;this.src='${thumb('hqdefault')}'">
+        <span class="play-row"><span class="play-dot" aria-hidden="true"></span>Play${r.seconds ? `, ${r.seconds} seconds` : ''}</span>
       </button>
     </div>`;
   }
   return `<div class="player">
     <div class="poster poster-off ${posterColor(r)}">
-      ${inner}<span class="play-row"><span>This one is on Instagram for now. <a href="${INSTAGRAM}" rel="noopener">Watch it there</a>.</span></span>
+      <span class="mini">mivvi</span><span class="poster-char" aria-hidden="true">${charFor(r)}</span><span class="hook">${esc(r.hook)}</span>
+      <span class="play-row"><span>This one is on Instagram for now. <a href="${INSTAGRAM}" rel="noopener">Watch it there</a>.</span></span>
     </div>
   </div>`;
 }
@@ -699,6 +702,7 @@ function postPage(p) {
   </div>
   <div class="reel-body">
     <div class="wrap post-layout">
+      <article class="post-body">${p.html}</article>
       ${p.forParents.length ? `<section class="parents" id="for-your-parents" aria-labelledby="fp-title">
         <p class="print-title" aria-hidden="true">${esc(p.title)}</p>
         <h2 id="fp-title">${esc(p.boxTitle)}</h2>
@@ -710,8 +714,6 @@ function postPage(p) {
         </div>
         <p class="share-status" aria-live="polite"></p>
       </section>` : ''}
-      ${p.headings.length >= 4 ? `<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this post</h2><ol>${p.headings.map(h => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>` : ''}
-      <article class="post-body">${p.html}</article>
       ${p.faq.length ? `<section class="qa flat" aria-labelledby="qa-title">
         <h2 id="qa-title">Quick answers</h2>
         ${p.faq.map((f, n) => `<div class="qa-item" id="q${n + 1}"><h3>${esc(f.q)}</h3><p class="qa-answer">${esc(f.a)}</p></div>`).join('')}

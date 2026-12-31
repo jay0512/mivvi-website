@@ -151,3 +151,21 @@ test('home shows the latest guides instead of the Ask box', () => {
   assert.ok((sec[0].match(/<li>/g) || []).length <= 3);
   assert.ok(h.indexOf('latest-guides') < h.indexOf('id="reels"'), 'guides come before the reel grid');
 });
+test('blog post starts with the article; checklist and share come after it, no contents menu', () => {
+  const h = site.read('blog/full-post/index.html');
+  const body = h.indexOf('<article class="post-body">'), box = h.indexOf('id="for-your-parents"');
+  assert.ok(body > 0 && box > body, 'checklist box after the article');
+  assert.ok(!h.includes('class="toc"'), 'no contents menu');
+});
+test('reel poster shows the video thumbnail when the reel is on YouTube', () => {
+  const h = site.read('reels/bank-fraud-score/index.html');
+  const poster = h.match(/<button class="poster[^"]*"[\s\S]*?<\/button>/)[0];
+  assert.ok(poster.includes('src="https://i.ytimg.com/vi/TTMgc-_iq3Q/oardefault.jpg"'), poster);
+  assert.ok(poster.includes('play-dot'));
+});
+test('reel poster shows a Mivvi character when the reel is not on YouTube', () => {
+  const h = site.read('reels/i5-failed-i9/index.html');
+  const poster = h.match(/<div class="poster poster-off[\s\S]*?<\/div>\s*<\/div>/)[0];
+  assert.match(poster, /<svg class="char char-chip"/);
+  assert.ok(poster.includes('Watch it there'));
+});
