@@ -695,7 +695,7 @@ function postPage(p) {
     <div class="wrap post-layout">
       ${p.forParents.length ? `<section class="parents" id="for-your-parents" aria-labelledby="fp-title">
         <p class="print-title" aria-hidden="true">${esc(p.title)}</p>
-        <h2 id="fp-title">For your parents</h2>
+        <h2 id="fp-title">${esc(p.boxTitle)}</h2>
         <ol>${p.forParents.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
         <div class="share-row">
           <button class="btn btn-ink" type="button" data-share-rules data-title="${esc(p.title)}">Send to your family</button>
@@ -777,7 +777,7 @@ const postMd = (p, h = '#') => [
   `${h} ${p.title}`, '', `> ${p.description}`, '',
   `- By: the Mivvi team`, `- Published: ${p.published}`, ...(p.updated ? [`- Updated: ${p.updated}${p.updateNote ? ` (${p.updateNote})` : ''}`] : []),
   `- Page: ${abs(postUrl(p))}`, '',
-  ...(p.forParents.length ? [`${h}# For your parents`, '', ...p.forParents.map((x, i) => `${i + 1}. ${x}`), ''] : []),
+  ...(p.forParents.length ? [`${h}# ${p.boxTitle}`, '', ...p.forParents.map((x, i) => `${i + 1}. ${x}`), ''] : []),
   postBodyText(p, h), '',
   ...(p.faq.length ? [`${h}# Quick answers`, '', ...p.faq.flatMap(f => [`${h}## ${f.q}`, '', f.a, ''])] : []),
   ...(p.sources.length ? [`${h}# Sources`, '', ...p.sources.map(x => `- ${x.url ? `[${x.name}](${x.url})` : x.name}`), ''] : []),
@@ -876,7 +876,7 @@ if (posts.length) {
 write('sitemap.xml', sitemap());
 write('feed.xml', rss());
 write('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FFC400"/><text x="27" y="46" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#1E1716">m</text><circle cx="51" cy="44" r="6" fill="#FF4D4D"/></svg>`);
-for (const f of ['styles.css', 'app.js']) copyFileSync(join(root, 'src', f), join(out, f));
+for (const f of ['styles.css', 'app.js', 'googlef48703a067fc0289.html']) copyFileSync(join(root, 'src', f), join(out, f));
 if (existsSync(join(root, 'src/og.png'))) copyFileSync(join(root, 'src/og.png'), join(out, 'og.png'));
 
 const auto = reels.filter(r => !r.num).length;

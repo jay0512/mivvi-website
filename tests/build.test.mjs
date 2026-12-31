@@ -112,3 +112,18 @@ test('markdown copy tolerates stray spaces around prompt markers', async () => {
   assert.ok(!md.includes(':::prompt'));
   assert.ok(md.includes(':::tip\nKeep this tip.'));
 });
+test('checklist box heading can be set per post, default stays "For your parents"', async () => {
+  const fs = await import('node:fs');
+  const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
+  fs.cpSync('tests/fixtures/content', content, { recursive: true });
+  fs.writeFileSync(join(content, 'blog/own-box.md'), ['---','title: Own box','description: A post with its own box title.','published: 2026-01-01','topic: AI','boxTitle: Before you fill up','forParents:','  - Look for the sign.','---','Intro.',''].join('\n'));
+  execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' });
+  const h = fs.readFileSync(join(out, 'blog/own-box/index.html'), 'utf8');
+  assert.ok(h.includes('<h2 id="fp-title">Before you fill up</h2>'), 'html heading');
+  assert.ok(!h.includes('For your parents'), 'no default heading');
+  assert.ok(fs.readFileSync(join(out, 'blog/own-box.md'), 'utf8').includes('## Before you fill up'), 'markdown heading');
+  assert.ok(site.read('blog/full-post/index.html').includes('<h2 id="fp-title">For your parents</h2>'), 'default');
+});
+test('Google Search Console verification file is served as is', () => {
+  assert.equal(site.read('googlef48703a067fc0289.html'), 'google-site-verification: googlef48703a067fc0289.html');
+});

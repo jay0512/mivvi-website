@@ -59,7 +59,7 @@ function toPost(file, src, reelSlugs) {
     topic: data.topic, hub: data.hub || null, lang: data.lang || 'en', translationOf: data.translationOf || null,
     relatedReels,
     faq: asList(data.faq).filter(f => f && f.q && f.a).map(f => ({ q: f.q, a: f.a })),
-    forParents: asList(data.forParents),
+    forParents: asList(data.forParents), boxTitle: data.boxTitle || 'For your parents',
     sources: asList(data.sources).map(s => {
       const [n, url] = String(s).split(/\s+\|\s+/);
       return { name: n.trim(), url: url ? url.trim() : null };
