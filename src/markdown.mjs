@@ -1,0 +1,92 @@
+// A small Markdown renderer for blog posts. No dependencies.
+// Supports: ## and ### headings, paragraphs, **bold**, *italic*, [links](url),
+// - bulleted and 1. numbered lists, > quotes, and :::tip / :::warning callouts.
+// Raw HTML is always escaped. Only http(s), mailto, / and # links are allowed.
+
+const escapeHtml = (s) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const unescapeHtml = (s) => s.replace(/&(amp|lt|gt|quot|#39);/g, (_, e) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" })[e]);
+
+const slugify = (text) => unescapeHtml(text).toLowerCase()
+  .replace(/['’]/g, '').replace(/&/g, ' ')
+  .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'section';
+
+const SAFE_HREF = /^(https?:\/\/|mailto:|\/|#)/i;
+
+// Works on already-escaped text.
+function inline(s) {
+  return s
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, text, href) => {
+      const raw = unescapeHtml(href);
+      if (!SAFE_HREF.test(raw)) return text;
+      const external = /^https?:\/\//i.test(raw);
+      return `<a href="${href}"${external ? ' rel="noopener"' : ''}>${text}</a>`;
+    })
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>');
+}
+
+export function renderMarkdown(src) {
+  const headings = [];
+  const used = new Map();
+  const uniqueId = (text) => {
+    const base = slugify(text);
+    const n = (used.get(base) || 0) + 1;
+    used.set(base, n);
+    return n === 1 ? base : `${base}-${n}`;
+  };
+
+  function blocks(text) {
+    const lines = text.replace(/\r\n?/g, '\n').split('\n');
+    const out = [];
+    let para = [];
+    const flush = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; } };
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      let m;
+      if (!line) { flush(); continue; }
+      if ((m = line.match(/^:::(tip|warning)$/))) {
+        flush();
+        const inner = [];
+        while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i]);
+        out.push(`<aside class="callout callout-${m[1]}">${blocks(inner.join('\n'))}</aside>`);
+        continue;
+      }
+      if ((m = line.match(/^(#{2,3})\s+(.+)$/))) {
+        flush();
+        const level = m[1].length, body = m[2].trim(), id = uniqueId(body);
+        if (level === 2) headings.push({ id, text: unescapeHtml(body) });
+        out.push(`<h${level} id="${id}">${inline(body)}</h${level}>`);
+        continue;
+      }
+      if (/^([-*]|\d+\.)\s+/.test(line)) {
+        flush();
+        const ordered = /^\d+\./.test(line);
+        const items = [];
+        for (; i < lines.length; i++) {
+          const l = lines[i].trim();
+          const im = l.match(ordered ? /^\d+\.\s+(.+)$/ : /^[-*]\s+(.+)$/);
+          if (!im) { i--; break; }
+          items.push(`<li>${inline(im[1])}</li>`);
+        }
+        const tag = ordered ? 'ol' : 'ul';
+        out.push(`<${tag}>${items.join('')}</${tag}>`);
+        continue;
+      }
+      if (line.startsWith('&gt;')) {
+        flush();
+        const quote = [];
+        for (; i < lines.length && lines[i].trim().startsWith('&gt;'); i++) quote.push(lines[i].trim().replace(/^&gt;\s?/, ''));
+        i--;
+        out.push(`<blockquote>${blocks(quote.join('\n'))}</blockquote>`);
+        continue;
+      }
+      para.push(line);
+    }
+    flush();
+    return out.join('\n');
+  }
+
+  const html = blocks(escapeHtml(src));
+  return { html, headings };
+}

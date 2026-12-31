@@ -4,3 +4,4 @@ dist/
 **/.impeccable/
 .vercel/
 node_modules/
+.superpowers/
