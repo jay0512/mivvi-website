@@ -125,5 +125,6 @@ test('checklist box heading can be set per post, default stays "For your parents
   assert.ok(site.read('blog/full-post/index.html').includes('<h2 id="fp-title">For your parents</h2>'), 'default');
 });
 test('Google Search Console verification file is served as is', () => {
-  assert.equal(site.read('googlef48703a067fc0289.html'), 'google-site-verification: googlef48703a067fc0289.html');
+  assert.equal(site.read('google8c20b52fca8d79f9.html'), 'google-site-verification: google8c20b52fca8d79f9.html');
+  assert.ok(!site.has('googlef48703a067fc0289.html'), 'old account file removed');
 });

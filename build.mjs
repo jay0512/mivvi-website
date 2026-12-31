@@ -876,7 +876,7 @@ if (posts.length) {
 write('sitemap.xml', sitemap());
 write('feed.xml', rss());
 write('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FFC400"/><text x="27" y="46" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#1E1716">m</text><circle cx="51" cy="44" r="6" fill="#FF4D4D"/></svg>`);
-for (const f of ['styles.css', 'app.js', 'googlef48703a067fc0289.html']) copyFileSync(join(root, 'src', f), join(out, f));
+for (const f of ['styles.css', 'app.js', 'google8c20b52fca8d79f9.html']) copyFileSync(join(root, 'src', f), join(out, f));
 if (existsSync(join(root, 'src/og.png'))) copyFileSync(join(root, 'src/og.png'), join(out, 'og.png'));
 
 const auto = reels.filter(r => !r.num).length;
