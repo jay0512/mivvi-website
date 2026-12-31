@@ -27,7 +27,8 @@ export function parseFrontMatter(src) {
     }
     const item = raw.match(/^\s+-\s+(.*)$/);
     if (item && listKey) {
-      const kv = item[1].match(/^([A-Za-z]\w*):\s+(.*)$/);
+      // Only faq items are key: value maps. Anywhere else, "Remember: hang up" stays plain text.
+      const kv = listKey === 'faq' ? item[1].match(/^([A-Za-z]\w*):\s+(.*)$/) : null;
       data[listKey].push(kv ? { [kv[1]]: unquote(kv[2]) } : unquote(item[1]));
       continue;
     }

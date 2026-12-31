@@ -81,3 +81,11 @@ test('drafts excluded unless BLOG_DRAFTS=1', () => {
   assert.ok(!site.has('blog/secret-draft/index.html'));
   assert.ok(build({ BLOG_DRAFTS: '1' }).has('blog/secret-draft/index.html'));
 });
+test('disclosure only promises sources when the post has them', () => {
+  assert.ok(!site.read('blog/minimal-post/index.html').includes('against the sources below'));
+  assert.ok(site.read('blog/minimal-post/index.html').includes('Written by the Mivvi team with AI help.'));
+  assert.ok(site.read('blog/full-post/index.html').includes('Every fact is checked against the sources below.'));
+});
+test('parents box has a copy-link fallback', () => {
+  assert.ok(site.read('blog/full-post/index.html').includes('data-copy-rules'));
+});

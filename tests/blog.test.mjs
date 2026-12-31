@@ -79,3 +79,9 @@ test('hubs are loaded with their posts', () => {
 test('missing content dir gives empty blog', () => {
   assert.deepEqual(loadBlog('/nonexistent/path', { reelSlugs, includeDrafts: false }), { posts: [], hubs: [] });
 });
+test('list items with "Word:" stay strings outside faq', () => {
+  const { data } = parseFrontMatter('---\nforParents:\n  - Remember: hang up first.\nsources:\n  - BBC: voice scams | https://www.bbc.co.uk/x\nfaq:\n  - q: Real question?\n    a: Real answer.\n---\n');
+  assert.deepEqual(data.forParents, ['Remember: hang up first.']);
+  assert.deepEqual(data.sources, ['BBC: voice scams | https://www.bbc.co.uk/x']);
+  assert.deepEqual(data.faq, [{ q: 'Real question?', a: 'Real answer.' }]);
+});

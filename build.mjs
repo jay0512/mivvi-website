@@ -688,7 +688,7 @@ function postPage(p) {
       <h1>${esc(p.title)}</h1>
       <p class="lede post-lede">${esc(p.description)}</p>
       <p class="byline">By <a href="/about/">the Mivvi team</a> · <time datetime="${p.published}">${postDate(p.published)}</time>${p.updated ? ` · Updated <time datetime="${p.updated}">${postDate(p.updated)}</time>` : ''} · ${p.minutes} min read</p>
-      <p class="disclosure">Written by the Mivvi team with AI help. Every fact is checked against the sources below.</p>
+      <p class="disclosure">Written by the Mivvi team with AI help.${p.sources.length ? ' Every fact is checked against the sources below.' : ''}</p>
     </div>
   </div>
   <div class="reel-body">
@@ -700,6 +700,7 @@ function postPage(p) {
         <div class="share-row">
           <button class="btn btn-ink" type="button" data-share-rules data-title="${esc(p.title)}">Send to your family</button>
           <button class="btn" type="button" data-print-rules>Print this</button>
+          <button class="text-btn" type="button" data-copy-rules>Copy the link</button>
         </div>
         <p class="share-status" aria-live="polite"></p>
       </section>` : ''}

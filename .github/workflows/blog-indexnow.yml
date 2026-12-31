@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -21,11 +21,18 @@ jobs:
         continue-on-error: true
         run: |
           paths="/blog/"
-          for f in $(git diff --name-only HEAD~1 HEAD -- 'content/blog/*.md' 'content/blog/_hubs/*.md'); do
+          before="${{ github.event.before }}"
+          # Every file changed anywhere in this push. A brand-new branch has no "before", so announce every post.
+          if [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$before" 2>/dev/null; then
+            files=$(ls content/blog/*.md 2>/dev/null)
+          else
+            files=$(git diff --name-only "$before" "${{ github.sha }}" -- 'content/blog/*.md' 'content/blog/_hubs/*.md')
+          fi
+          for f in $files; do
             [ -f "$f" ] || continue
             slug=$(basename "$f" .md)
             paths="$paths /blog/$slug/"
-            hub=$(sed -n 's/^hub:[[:space:]]*//p' "$f" | head -1)
+            hub=$(sed -n 's/^hub:[[:space:]]*//p' "$f" | head -1 | tr -d '\r"'"'"' ')
             [ -n "$hub" ] && paths="$paths /blog/$hub/"
           done
           paths=$(echo $paths | tr ' ' '\n' | sort -u | tr '\n' ' ')

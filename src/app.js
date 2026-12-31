@@ -177,13 +177,16 @@
   const rules = [...box.querySelectorAll('li')].map((li, i) => `${i + 1}. ${li.textContent.trim()}`);
   const text = `${send.dataset.title}\n\n${rules.join('\n')}\n\n${pageUrl}`;
 
+  const whatsapp = () => { window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener'); status.textContent = 'Opening WhatsApp…'; };
   send.addEventListener('click', async () => {
-    if (navigator.share) {
-      try { await navigator.share({ title: send.dataset.title, text }); status.textContent = 'Sent. Thank you for looking out for them.'; } catch { /* closed the share sheet */ }
-      return;
-    }
-    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-    status.textContent = 'Opening WhatsApp…';
+    if (!navigator.share) return whatsapp();
+    try { await navigator.share({ title: send.dataset.title, text }); status.textContent = 'Sent. Thank you for looking out for them.'; }
+    catch (e) { if (e.name !== 'AbortError') whatsapp(); }  // AbortError = they closed the share sheet
+  });
+
+  box.querySelector('[data-copy-rules]')?.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(pageUrl); status.textContent = 'Link copied. Paste it into a message to your family.'; }
+    catch { status.textContent = `Copy this link: ${pageUrl}`; }
   });
 
   printBtn.addEventListener('click', () => {
