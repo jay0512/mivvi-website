@@ -89,3 +89,6 @@ test('disclosure only promises sources when the post has them', () => {
 test('parents box has a copy-link fallback', () => {
   assert.ok(site.read('blog/full-post/index.html').includes('data-copy-rules'));
 });
+test('post with a prompt block has a copy button', () => {
+  assert.ok(site.read('blog/full-post/index.html').includes('data-copy-prompt="prompt-1"'));
+});

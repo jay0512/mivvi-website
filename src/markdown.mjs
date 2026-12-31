@@ -1,6 +1,6 @@
 // A small Markdown renderer for blog posts. No dependencies.
 // Supports: ## and ### headings, paragraphs, **bold**, *italic*, [links](url),
-// - bulleted and 1. numbered lists, > quotes, and :::tip / :::warning callouts.
+// - bulleted and 1. numbered lists, > quotes, :::tip / :::warning callouts, and :::prompt copy boxes.
 // Raw HTML is always escaped. Only http(s), mailto, / and # links are allowed.
 
 const escapeHtml = (s) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -28,6 +28,7 @@ function inline(s) {
 export function renderMarkdown(src) {
   const headings = [];
   const used = new Map();
+  let promptCount = 0;
   const uniqueId = (text) => {
     const base = slugify(text);
     const n = (used.get(base) || 0) + 1;
@@ -45,6 +46,14 @@ export function renderMarkdown(src) {
       const line = lines[i].trim();
       let m;
       if (!line) { flush(); continue; }
+      if (line === ':::prompt') {
+        flush();
+        const inner = [];
+        while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].replace(/\s+$/, ''));
+        const id = `prompt-${++promptCount}`;
+        out.push(`<figure class="prompt"><figcaption>Copy this prompt</figcaption><pre id="${id}">${inner.join('\n').replace(/^\n+|\n+$/g, '')}</pre><button class="btn btn-ink" type="button" data-copy-prompt="${id}">Copy this prompt</button><span class="prompt-status" aria-live="polite"></span></figure>`);
+        continue;
+      }
       if ((m = line.match(/^:::(tip|warning)$/))) {
         flush();
         const inner = [];

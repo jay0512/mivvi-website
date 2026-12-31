@@ -45,3 +45,17 @@ test('duplicate h2 text gets unique ids', () => {
 test('apostrophes and ampersands in headings make clean ids', () => {
   assert.equal(renderMarkdown("## Mum & Dad's phone").headings[0].id, 'mum-dads-phone');
 });
+test('prompt block renders figure with pre and button', () => {
+  const out = html(':::prompt\nExplain <b>this</b>\n:::');
+  assert.ok(out.includes('<pre id="prompt-1">Explain &lt;b&gt;this&lt;/b&gt;</pre>'));
+  assert.ok(out.includes('data-copy-prompt="prompt-1"'));
+  assert.ok(out.startsWith('<figure class="prompt">'));
+});
+test('prompt keeps blank lines', () => {
+  const m = html(':::prompt\na\n\nb\n:::').match(/<pre id="prompt-1">([\s\S]*?)<\/pre>/);
+  assert.equal(m[1], 'a\n\nb');
+});
+test('two prompts get unique ids', () => {
+  const out = html(':::prompt\none\n:::\n\n:::prompt\ntwo\n:::');
+  assert.ok(out.includes('id="prompt-1"') && out.includes('id="prompt-2"'));
+});
