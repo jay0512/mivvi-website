@@ -1,0 +1,83 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdtempSync, readFileSync, existsSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+const build = (env = {}) => {
+  const out = mkdtempSync(join(tmpdir(), 'mivvi-dist-'));
+  execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: 'tests/fixtures/content', OUT_DIR: out, ...env }, stdio: 'pipe' });
+  return { out, read: (p) => readFileSync(join(out, p), 'utf8'), has: (p) => existsSync(join(out, p)) };
+};
+const site = build();
+const jsonld = (html) => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
+
+test('post page has h1, byline, parents box, disclosure, BlogPosting JSON-LD that parses', () => {
+  const h = site.read('blog/full-post/index.html');
+  assert.match(h, /<h1[^>]*>How to protect your parents from voice scams<\/h1>/);
+  assert.match(h, /By <a href="\/about\/">the Mivvi team<\/a>/);
+  assert.match(h, /<section class="parents" id="for-your-parents"/);
+  assert.ok(h.includes('Written by the Mivvi team with AI help. Every fact is checked against the sources below.'));
+  assert.ok(h.includes('<title>Protect parents from AI voice scams | Mivvi</title>'));
+  const types = jsonld(h).map(j => j['@type']);
+  assert.deepEqual(types.sort(), ['BlogPosting', 'BreadcrumbList', 'FAQPage']);
+  const post = jsonld(h).find(j => j['@type'] === 'BlogPosting');
+  assert.equal(post.dateModified, '2027-01-05');
+  assert.deepEqual(post.citation[0], { '@type': 'CreativeWork', name: 'Sanchar Saathi', url: 'https://sancharsaathi.gov.in' });
+  assert.ok(h.includes('href="https://sancharsaathi.gov.in" rel="noopener"'));
+  assert.ok(h.includes('Added the Canada reporting link.'));
+});
+test('minimal post builds without optional sections', () => {
+  const h = site.read('blog/minimal-post/index.html');
+  assert.ok(h.includes('Minimal post'));
+  for (const s of ['class="parents"', 'id="qa-title"', 'id="src-title"', 'More in ', 'Last updated']) assert.ok(!h.includes(s), s);
+});
+test('special characters escaped and JSON-LD valid', () => {
+  const h = site.read('blog/special-post/index.html');
+  assert.ok(h.includes('Mum &amp; Dad&#39;s &quot;safe&quot; word &lt;test&gt;'));
+  assert.ok(!h.includes('<test>'));
+  assert.ok(!h.includes('<now>'));
+  assert.equal(jsonld(h).find(j => j['@type'] === 'BlogPosting').headline, 'Mum & Dad\'s "safe" word <test>');
+});
+test('no forParents box means no share or print buttons', () => {
+  const h = site.read('blog/minimal-post/index.html');
+  assert.ok(!h.includes('data-share-rules'));
+  assert.ok(!h.includes('data-print-rules'));
+});
+test('hub page lists hub posts, and posts link back to the hub', () => {
+  const hub = site.read('blog/ai-safety/index.html');
+  assert.ok(hub.includes('Using AI safely'));
+  assert.ok(hub.includes('href="/blog/full-post/"') && hub.includes('href="/blog/special-post/"'));
+  assert.ok(!hub.includes('href="/blog/minimal-post/"'));
+  assert.equal(jsonld(hub).find(j => j['@type'] === 'CollectionPage').mainEntity.itemListElement.length, 2);
+  assert.ok(site.read('blog/full-post/index.html').includes('href="/blog/ai-safety/"'));
+  assert.ok(site.read('blog/index.html').includes('href="/blog/minimal-post/"'));
+});
+test('sitemap, feed, llms.txt, search.json and markdown include the post', () => {
+  assert.match(site.read('sitemap.xml'), /blog\/full-post\/<\/loc><lastmod>2027-01-05<\/lastmod>/);
+  assert.ok(site.read('feed.xml').includes('/blog/full-post/'));
+  assert.match(site.read('llms.txt'), /## Guides[\s\S]*blog\/full-post\.md/);
+  assert.ok(site.read('llms-full.txt').includes('How to protect your parents from voice scams'));
+  assert.ok(JSON.parse(site.read('search.json')).some(e => e.type === 'post' && e.u === '/blog/full-post/'));
+  assert.ok(site.read('blog/full-post.md').includes('## For your parents'));
+});
+test('reel page links to the guide that lists it', () => {
+  assert.ok(site.read('reels/bank-fraud-score/index.html').includes('href="/blog/full-post/"'));
+  assert.ok(!site.read('reels/microwave-door/index.html').includes('Read the full guide'));
+});
+test('topic page lists guides; footer links to blog', () => {
+  assert.ok(site.read('topics/ai/index.html').includes('href="/blog/full-post/"'));
+  assert.ok(site.read('index.html').includes('href="/blog/"'));
+  assert.ok(site.read('index.html').includes('href="/blog/ai-safety/"'));
+});
+test('no posts, no blog links', () => {
+  const empty = build({ CONTENT_DIR: mkdtempSync(join(tmpdir(), 'mivvi-empty-')) });
+  assert.ok(!empty.has('blog/index.html'));
+  assert.ok(!empty.read('index.html').includes('href="/blog/'));
+  assert.ok(!empty.read('sitemap.xml').includes('/blog/'));
+});
+test('drafts excluded unless BLOG_DRAFTS=1', () => {
+  assert.ok(!site.has('blog/secret-draft/index.html'));
+  assert.ok(build({ BLOG_DRAFTS: '1' }).has('blog/secret-draft/index.html'));
+});

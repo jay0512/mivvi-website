@@ -149,7 +149,7 @@
     box.innerHTML = `<p class="visually-hidden">${hits.length} ${hits.length === 1 ? 'answer' : 'answers'} found.</p><ol class="ask-list">${hits.map(({ r, f }) => `<li><a href="${r.u}${f ? `#q${f.i + 1}` : ''}">
       <span class="ask-q">${esc(f ? f.q : r.t)}</span>
       <span class="ask-a">${esc(f ? f.a : r.d)}</span>
-      <span class="ask-from">From the reel: ${esc(r.t)}</span></a></li>`).join('')}</ol>`;
+      <span class="ask-from">${r.type === 'post' ? 'From the guide' : 'From the reel'}: ${esc(r.t)}</span></a></li>`).join('')}</ol>`;
   };
 
   forms.forEach((form) => {

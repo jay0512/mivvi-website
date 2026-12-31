@@ -63,7 +63,7 @@ function toPost(file, src, reelSlugs) {
       const [n, url] = String(s).split(/\s+\|\s+/);
       return { name: n.trim(), url: url ? url.trim() : null };
     }),
-    html, headings, words, minutes: Math.max(1, Math.ceil(words / 200)),
+    body, html, headings, words, minutes: Math.max(1, Math.ceil(words / 200)),
   };
 }
 

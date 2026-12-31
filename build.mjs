@@ -2,14 +2,20 @@
 //   node scripts/sync-youtube.mjs   pull new videos from YouTube (runs automatically when deployed)
 //   node build.mjs                  write every page
 import { writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cast } from './src/characters.mjs';
 import { loadReels, TOPICS } from './src/reels.mjs';
+import { loadBlog } from './src/blog.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
-const out = join(root, 'dist');
+const out = process.env.OUT_DIR ? resolve(process.env.OUT_DIR) : join(root, 'dist');
+const contentDir = process.env.CONTENT_DIR ? resolve(process.env.CONTENT_DIR) : join(root, 'content');
 const { reels, featured: featuredSlug } = loadReels(root);
+// Blog posts written in content/blog/. Drafts (content/blog/drafts/) only build with BLOG_DRAFTS=1.
+const { posts, hubs } = loadBlog(contentDir, { reelSlugs: new Set(reels.map(r => r.slug)), includeDrafts: process.env.BLOG_DRAFTS === '1' });
+for (const p of posts) p.og = existsSync(join(contentDir, 'blog/og', `${p.slug}.png`)) ? `/blog/${p.slug}/og.png` : null;
+for (const p of posts) if (p.slug === 'index' || hubs.some(h => h.key === p.slug)) throw new Error(`${p.slug}.md: that name is taken by a hub or the blog index. Rename the file.`);
 
 // ---------- Site settings ----------
 // The live address. On Vercel this follows the project's main domain automatically,
@@ -57,9 +63,9 @@ const ICONS = {
 
 const logo = (tag = 'span', extra = '') => `<${tag} class="logo"${extra}>mivvi<span class="dot" aria-hidden="true"></span></${tag}>`;
 
-function head({ title, description, path, type = 'website', image = '/og.png', jsonld = [], extraMeta = '', markdown = '' }) {
+function head({ title, description, path, type = 'website', image = '/og.png', jsonld = [], extraMeta = '', markdown = '', lang = 'en', alternates = [] }) {
   return `<!doctype html>
-<html lang="en">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -70,6 +76,7 @@ function head({ title, description, path, type = 'website', image = '/og.png', j
 <link rel="alternate" type="application/rss+xml" title="Mivvi" href="${SITE}/feed.xml">
 ${markdown ? `<link rel="alternate" type="text/markdown" title="This page as plain text" href="${SITE}${markdown}">` : ''}
 <link rel="help" type="text/plain" title="Mivvi for AI assistants" href="${SITE}/llms.txt">
+${alternates.map(a => `<link rel="alternate" hreflang="${a.lang}" href="${SITE}${a.path}">`).join('\n')}
 <meta name="theme-color" content="#FFC400">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="${type}">
@@ -105,7 +112,7 @@ const footer = () => `
     ${logo('a', ' href="/" aria-label="Mivvi home"')}
     <p>Made by curious people. Voices and visuals are made with AI.</p>
     <nav aria-label="Topics">${usedTopics.map(t => `<a href="${topicUrl(t)}">${t}</a>`).join('')}</nav>
-    <nav aria-label="About Mivvi"><a href="/answers/">Quick answers</a><a href="/about/">About and fact-checking</a></nav>
+    <nav aria-label="About Mivvi">${posts.length ? '<a href="/blog/">Blog</a>' : ''}<a href="/answers/">Quick answers</a><a href="/about/">About and fact-checking</a></nav>
     <nav aria-label="Mivvi elsewhere">${PLATFORMS.map(p => `<a href="${p.url}" rel="me noopener">${p.name}</a>`).join('')}</nav>
   </div>
 </footer>
@@ -149,6 +156,11 @@ const faqLd = (items) => ({
 });
 // Questions for a reel. Hand-written ones first; otherwise the YouTube description answers the title.
 const faqOf = (r) => r.faq?.length ? r.faq : [];
+const postUrl = (p) => `/blog/${p.slug}/`;
+const hubUrl = (h) => `/blog/${h.key}/`;
+const hubOf = (p) => hubs.find(h => h.key === p.hub) || null;
+const postDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const guidesFor = (r) => posts.filter(p => p.relatedReels.includes(r.slug));
 
 // A 9:16 player. On YouTube: tap loads the embed. Not yet: send people to Instagram.
 function player(r) {
@@ -193,6 +205,12 @@ function flipCard(r) {
 const linkCard = (x) => `<li><article class="card ${colorOf(x)}"><a class="mini-card" href="${url(x)}">
   <span class="card-meta"><span class="tag">${esc(x.topic)}</span><span>${metaLine(x)}</span></span>
   <span class="hook">${esc(x.hook)}</span><span class="visually-hidden">${esc(x.title)}</span>
+</a></article></li>`;
+
+const postCard = (p, i = 0) => `<li><article class="card ${['c-yellow', 'c-teal', 'c-pink'][i % 3]}"><a class="mini-card" href="${postUrl(p)}">
+  <span class="card-meta"><span class="tag">Guide</span><span>${p.minutes} min read</span></span>
+  <span class="hook">${esc(p.title)}</span>
+  <span class="topic-desc">${esc(p.description)}</span>
 </a></article></li>`;
 
 // ---------- Ask box ----------
@@ -290,6 +308,7 @@ function home() {
         <div style="--c: var(--yellow)"><h3>Human ideas</h3><p>A person picks every topic and writes every script, looking for things you use every day but never thought about.</p></div>
         <div style="--c: var(--teal)"><h3>AI voice and animation</h3><p>The voice and the pictures are made with AI. Nobody on screen is a real person, and we'll never pretend they are.</p></div>
         <div style="--c: var(--pink)"><h3>Facts checked first</h3><p>We research before we write. Every reel page lists its sources and tells you what we simplified.</p></div>
+        ${hubs.filter(h => h.posts.length).map(h => `<p class="making-hub"><a class="btn" href="${hubUrl(h)}">${esc(h.title)}: read the guides</a></p>`).join('')}
       </div>
     </div>
   </section>
@@ -390,6 +409,8 @@ function reelPage(r) {
           </div>`).join('')}
         </section>` : ''}
 
+        ${guidesFor(r).map(p => `<p class="guide-link">Read the full guide: <a href="${postUrl(p)}">${esc(p.title)}</a></p>`).join('')}
+
         ${r.script ? `<section aria-labelledby="t-title" class="flat">
           <h2 id="t-title">What the reel says</h2>
           <ol class="transcript">
@@ -468,6 +489,12 @@ function topicPage(t) {
       </a></article></li>`).join('')}</ul>
     </div>
   </section>
+  ${(g => g.length ? `<section class="guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="guides-title">Guides</h2><p>Longer, practical reads on ${esc(t)}.</p></div>
+      <ul class="cards">${g.map(postCard).join('')}</ul>
+    </div>
+  </section>` : '')(posts.filter(p => p.topic === t))}
 </main>` + footer();
 }
 
@@ -584,7 +611,10 @@ Every reel has a page with the full script, short question-and-answer pairs and 
 ## Reels
 ${newest.map(r => `- [${r.title}](${abs(`/reels/${r.slug}.md`)}): ${r.description}`).join('\n')}
 
-## Topics
+${posts.length ? `## Guides
+${posts.map(p => `- [${p.title}](${abs(`/blog/${p.slug}.md`)}): ${p.description}`).join('\n')}
+
+` : ''}## Topics
 ${usedTopics.map(t => `- [${TOPICS[t].heading}](${abs(topicUrl(t))}): ${TOPICS[t].intro}`).join('\n')}
 
 ## Optional
@@ -594,14 +624,18 @@ ${usedTopics.map(t => `- [${TOPICS[t].heading}](${abs(topicUrl(t))}): ${TOPICS[t
 - [RSS feed](${abs('/feed.xml')})
 `;
 
-const llmsFull = () => `# Mivvi: everything in one file\n\n> ${ORG.description}\n\nUpdated ${BUILT.slice(0, 10)}. ${reels.length} reels.\n\n` + newest.map(r => reelMd(r, '##')).join('\n---\n\n');
+const llmsFull = () => `# Mivvi: everything in one file\n\n> ${ORG.description}\n\nUpdated ${BUILT.slice(0, 10)}. ${reels.length} reels.\n\n` + [...posts.map(p => postMd(p, '##')), ...newest.map(r => reelMd(r, '##'))].join('\n---\n\n');
 
 // Small index for the Ask box.
 const searchIndex = () => JSON.stringify(newest.map(r => ({
   u: url(r), t: r.title, d: r.description, k: r.topic,
   q: faqOf(r).map(f => [f.q, f.a]),
   s: [r.hook, r.goodToKnow, r.script?.map(l => l.text).join(' ')].filter(Boolean).join(' '),
-})));
+})).concat(posts.map(p => ({
+  u: postUrl(p), t: p.title, d: p.description, k: p.topic, type: 'post',
+  q: p.faq.map(f => [f.q, f.a]),
+  s: [p.forParents.join(' '), p.body.replace(/[#*>\[\]()]/g, ' ')].join(' '),
+}))));
 
 const AI_BOTS = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot', 'Perplexity-User',
   'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'DuckAssistBot', 'meta-externalagent', 'MistralAI-User', 'CCBot', 'Amazonbot'];
@@ -615,6 +649,139 @@ Allow: /
 
 Sitemap: ${SITE}/sitemap.xml
 `;
+
+// ---------- Blog ----------
+const blogPostingLd = (p) => ({
+  '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': `${SITE}${postUrl(p)}#post`,
+  headline: p.title, description: p.description, url: `${SITE}${postUrl(p)}`, mainEntityOfPage: `${SITE}${postUrl(p)}`,
+  datePublished: p.published, dateModified: p.updated || p.published,
+  author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` }, isPartOf: { '@id': `${SITE}/#website` },
+  inLanguage: p.lang, isAccessibleForFree: true, wordCount: p.words, articleSection: p.topic,
+  image: `${SITE}${p.og || '/og.png'}`,
+  about: { '@type': 'Thing', name: hubOf(p)?.title || TOPICS[p.topic].heading },
+  ...(p.sources.length ? { citation: p.sources.map(x => ({ '@type': 'CreativeWork', name: x.name, ...(x.url ? { url: x.url } : {}) })) } : {}),
+  speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-lede', '.parents'] },
+});
+
+const sourceItem = (x) => x.url ? `<a href="${esc(x.url)}" rel="noopener">${esc(x.name)}</a>` : esc(x.name);
+
+function postPage(p) {
+  const hub = hubOf(p);
+  const crumbs = [['Mivvi', '/'], ['Blog', '/blog/'], ...(hub ? [[hub.title, hubUrl(hub)]] : []), [p.title, postUrl(p)]];
+  const siblings = posts.filter(x => p.translationOf && x.translationOf === p.translationOf);
+  const more = hub ? hub.posts.filter(x => x !== p).slice(0, 3) : [];
+  const reelsHere = p.relatedReels.map(slug => reels.find(r => r.slug === slug));
+  const jsonld = [breadcrumbs(crumbs), blogPostingLd(p), ...(p.faq.length ? [faqLd(p.faq)] : [])];
+  return head({
+    title: `${p.seoTitle} | Mivvi`, description: p.description, path: postUrl(p), type: 'article', image: p.og || '/og.png',
+    jsonld, markdown: `/blog/${p.slug}.md`, lang: p.lang,
+    alternates: siblings.length > 1 ? siblings.map(x => ({ lang: x.lang, path: postUrl(x) })) : [],
+    extraMeta: [`<meta property="article:published_time" content="${p.published}">`,
+      `<meta property="article:modified_time" content="${p.updated || p.published}">`,
+      `<meta property="article:section" content="${esc(p.topic)}">`].join('\n'),
+  }) + siteHeader() + `
+<main id="main">
+  <div class="reel-hero">
+    <div class="wrap post-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a>${hub ? ` / <a href="${hubUrl(hub)}">${esc(hub.title)}</a>` : ''}</nav>
+      <h1>${esc(p.title)}</h1>
+      <p class="lede post-lede">${esc(p.description)}</p>
+      <p class="byline">By <a href="/about/">the Mivvi team</a> · <time datetime="${p.published}">${postDate(p.published)}</time>${p.updated ? ` · Updated <time datetime="${p.updated}">${postDate(p.updated)}</time>` : ''} · ${p.minutes} min read</p>
+      <p class="disclosure">Written by the Mivvi team with AI help. Every fact is checked against the sources below.</p>
+    </div>
+  </div>
+  <div class="reel-body">
+    <div class="wrap post-layout">
+      ${p.forParents.length ? `<section class="parents" id="for-your-parents" aria-labelledby="fp-title">
+        <h2 id="fp-title">For your parents</h2>
+        <ol>${p.forParents.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
+        <div class="share-row">
+          <button class="btn btn-ink" type="button" data-share-rules data-title="${esc(p.title)}">Send to your family</button>
+          <button class="btn" type="button" data-print-rules>Print this</button>
+        </div>
+        <p class="share-status" aria-live="polite"></p>
+      </section>` : ''}
+      ${p.headings.length >= 4 ? `<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">In this guide</h2><ol>${p.headings.map(h => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('')}</ol></nav>` : ''}
+      <article class="post-body">${p.html}</article>
+      ${p.faq.length ? `<section class="qa flat" aria-labelledby="qa-title">
+        <h2 id="qa-title">Quick answers</h2>
+        ${p.faq.map((f, n) => `<div class="qa-item" id="q${n + 1}"><h3>${esc(f.q)}</h3><p class="qa-answer">${esc(f.a)}</p></div>`).join('')}
+      </section>` : ''}
+      ${reelsHere.length ? `<section class="flat" aria-labelledby="rr-title"><h2 id="rr-title">Watch the reels</h2><ul class="cards">${reelsHere.map(linkCard).join('')}</ul></section>` : ''}
+      ${p.sources.length ? `<section class="sources flat" aria-labelledby="src-title"><h2 id="src-title">Sources</h2><ul>${p.sources.map(x => `<li>${sourceItem(x)}</li>`).join('')}</ul></section>` : ''}
+      ${p.updated ? `<p class="updated">Last updated <time datetime="${p.updated}">${postDate(p.updated)}</time>${p.updateNote ? `: ${esc(p.updateNote)}` : '.'}</p>` : ''}
+    </div>
+  </div>
+  ${more.length ? `<section class="related" aria-labelledby="more-title">
+    <div class="wrap">
+      <div class="section-head"><h2 id="more-title">More in ${esc(hub.title)}</h2></div>
+      <ul class="cards">${more.map(postCard).join('')}</ul>
+    </div>
+  </section>` : ''}
+</main>` + footer();
+}
+
+function hubPage(h) {
+  const jsonld = [breadcrumbs([['Mivvi', '/'], ['Blog', '/blog/'], [h.title, hubUrl(h)]]), {
+    '@context': 'https://schema.org', '@type': 'CollectionPage', name: h.title, description: h.description, url: `${SITE}${hubUrl(h)}`,
+    isPartOf: { '@id': `${SITE}/#website` },
+    mainEntity: { '@type': 'ItemList', itemListElement: h.posts.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${postUrl(p)}`, name: p.title })) },
+  }];
+  const aiReels = newest.filter(r => r.topic === 'AI');
+  return head({ title: `${h.title} | Mivvi`, description: h.description, path: hubUrl(h), jsonld, markdown: `/blog/${h.key}.md` }) + siteHeader() + `
+<main id="main">
+  <div class="reel-hero">
+    <div class="wrap topic-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a></nav>
+      <h1>${esc(h.title)}</h1>
+      <p class="lede">${esc(h.description)}</p>
+    </div>
+  </div>
+  <div class="reel-body">
+    <div class="wrap">
+      <div class="post-body hub-intro">${h.html}</div>
+      <ul class="cards">${h.posts.map(postCard).join('')}</ul>
+    </div>
+  </div>
+  ${h.key === 'ai-safety' && aiReels.length ? `<section class="related" aria-labelledby="hr-title">
+    <div class="wrap"><div class="section-head"><h2 id="hr-title">Reels about AI</h2></div><ul class="cards">${aiReels.map(linkCard).join('')}</ul></div>
+  </section>` : ''}
+</main>` + footer();
+}
+
+function blogIndex() {
+  const jsonld = [breadcrumbs([['Mivvi', '/'], ['Blog', '/blog/']]), {
+    '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mivvi blog', url: `${SITE}/blog/`, publisher: { '@id': `${SITE}/#org` },
+    blogPost: posts.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}${postUrl(p)}`, datePublished: p.published })),
+  }];
+  return head({ title: 'Blog | Mivvi', description: 'Practical guides from Mivvi: plain advice about the technology in your everyday life, starting with how to use AI safely.', path: '/blog/', jsonld }) + siteHeader() + `
+<main id="main">
+  <div class="reel-hero">
+    <div class="wrap topic-head">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
+      <h1>The Mivvi blog</h1>
+      <p class="lede">Practical guides about the technology in your everyday life. Written to be read, and passed on.</p>
+      ${hubs.filter(h => h.posts.length).length ? `<div class="topics">${hubs.filter(h => h.posts.length).map(h => `<a class="chip-btn" href="${hubUrl(h)}">${esc(h.title)}</a>`).join('')}</div>` : ''}
+    </div>
+  </div>
+  <section aria-label="All posts">
+    <div class="wrap"><ul class="cards">${posts.map(postCard).join('')}</ul></div>
+  </section>
+</main>` + footer();
+}
+
+const postMd = (p, h = '#') => [
+  `${h} ${p.title}`, '', `> ${p.description}`, '',
+  `- By: the Mivvi team`, `- Published: ${p.published}`, ...(p.updated ? [`- Updated: ${p.updated}${p.updateNote ? ` (${p.updateNote})` : ''}`] : []),
+  `- Page: ${abs(postUrl(p))}`, '',
+  ...(p.forParents.length ? [`${h}# For your parents`, '', ...p.forParents.map((x, i) => `${i + 1}. ${x}`), ''] : []),
+  postBodyText(p, h), '',
+  ...(p.faq.length ? [`${h}# Quick answers`, '', ...p.faq.flatMap(f => [`${h}## ${f.q}`, '', f.a, ''])] : []),
+  ...(p.sources.length ? [`${h}# Sources`, '', ...p.sources.map(x => `- ${x.url ? `[${x.name}](${x.url})` : x.name}`), ''] : []),
+  'Written by the Mivvi team with AI help. Every fact is checked against the sources listed.', '',
+].join('\n').replace(/\n{3,}/g, '\n\n');
+// The post body as plain Markdown, with headings shifted to sit under the title.
+const postBodyText = (p, h) => h === '#' ? p.body.trim() : p.body.trim().replace(/^(#+) /gm, (_, x) => `${x}${h.slice(1)} `);
 
 // ---------- 404 ----------
 const notFound = () => head({ title: 'Lost | Mivvi', description: 'This page wandered off.', path: '/404' })
@@ -638,6 +805,9 @@ const sitemap = () => `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>${SITE}/about/</loc></url>
 ${usedTopics.map(t => `  <url><loc>${SITE}${topicUrl(t)}</loc>${(d => d ? `<lastmod>${d.slice(0, 10)}</lastmod>` : '')(newest.find(r => r.topic === t && r.published)?.published)}</url>`).join('\n')}
 ${newest.map(r => `  <url><loc>${SITE}${url(r)}</loc>${lastmod(r)}</url>`).join('\n')}
+${posts.length ? `  <url><loc>${SITE}/blog/</loc><lastmod>${posts.map(p => p.updated || p.published).sort().at(-1)}</lastmod></url>
+${hubs.filter(h => h.posts.length).map(h => `  <url><loc>${SITE}${hubUrl(h)}</loc><lastmod>${h.posts.map(p => p.updated || p.published).sort().at(-1)}</lastmod></url>`).join('\n')}
+${posts.map(p => `  <url><loc>${SITE}${postUrl(p)}</loc><lastmod>${p.updated || p.published}</lastmod></url>`).join('\n')}` : ''}
 </urlset>
 `;
 
@@ -650,12 +820,14 @@ const rss = () => `<?xml version="1.0" encoding="UTF-8"?>
   <description>Everyday things, explained simply. A surprising fact in under a minute.</description>
   <language>en</language>
   <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml"/>
-${newest.slice(0, 30).map(r => `  <item>
-    <title>${esc(r.title)}</title>
-    <link>${SITE}${url(r)}</link>
-    <guid isPermaLink="true">${SITE}${url(r)}</guid>
-    <description>${esc(r.description)}</description>
-    <category>${esc(r.topic)}</category>${r.published ? `\n    <pubDate>${new Date(r.published).toUTCString()}</pubDate>` : ''}
+${[...newest.map(r => ({ title: r.title, link: url(r), description: r.description, category: r.topic, date: r.published })),
+   ...posts.map(p => ({ title: p.title, link: postUrl(p), description: p.description, category: 'Guide', date: `${p.published}T00:00:00Z` }))]
+  .sort((a, b) => (b.date || '').localeCompare(a.date || '')).slice(0, 30).map(i => `  <item>
+    <title>${esc(i.title)}</title>
+    <link>${SITE}${i.link}</link>
+    <guid isPermaLink="true">${SITE}${i.link}</guid>
+    <description>${esc(i.description)}</description>
+    <category>${esc(i.category)}</category>${i.date ? `\n    <pubDate>${new Date(i.date).toUTCString()}</pubDate>` : ''}
   </item>`).join('\n')}
 </channel>
 </rss>
@@ -678,6 +850,15 @@ write('llms-full.txt', llmsFull());
 write('search.json', searchIndex());
 write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 write('robots.txt', robots());
+if (posts.length) {
+  write('blog/index.html', blogIndex());
+  for (const h of hubs.filter(h => h.posts.length)) { write(`blog/${h.key}/index.html`, hubPage(h)); write(`blog/${h.key}.md`, `# ${h.title}\n\n> ${h.description}\n\n${h.html.replace(/<[^>]+>/g, '')}\n\n${h.posts.map(p => `- [${p.title}](${abs(`/blog/${p.slug}.md`)}): ${p.description}`).join('\n')}\n`); }
+  for (const p of posts) {
+    write(`blog/${p.slug}/index.html`, postPage(p));
+    write(`blog/${p.slug}.md`, postMd(p));
+    if (p.og) copyFileSync(join(contentDir, 'blog/og', `${p.slug}.png`), join(out, p.og));
+  }
+}
 write('sitemap.xml', sitemap());
 write('feed.xml', rss());
 write('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FFC400"/><text x="27" y="46" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#1E1716">m</text><circle cx="51" cy="44" r="6" fill="#FF4D4D"/></svg>`);
@@ -685,4 +866,4 @@ for (const f of ['styles.css', 'app.js']) copyFileSync(join(root, 'src', f), joi
 if (existsSync(join(root, 'src/og.png'))) copyFileSync(join(root, 'src/og.png'), join(out, 'og.png'));
 
 const auto = reels.filter(r => !r.num).length;
-console.log(`Built ${reels.length} reel pages (${auto} straight from YouTube), ${usedTopics.length} topic pages, answers, about, home, 404, sitemap, feed, llms.txt and Markdown copies for ${SITE}`);
+console.log(`Built ${reels.length} reel pages (${auto} straight from YouTube), ${usedTopics.length} topic pages, answers, about, home, 404, sitemap, feed, llms.txt and Markdown copies for ${SITE}${posts.length ? `. ${posts.length} blog posts` : ''}`);
