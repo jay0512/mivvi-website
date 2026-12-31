@@ -127,8 +127,8 @@ const siteHeader = () => `
   <div class="wrap">
     ${logo('a', ' href="/" aria-label="Mivvi home"')}
     <nav aria-label="Main">
-      <a class="btn" href="/#reels"><span class="btn-text">All </span>reels</a>
-      <a class="btn" href="/answers/">Ask</a>
+      <a class="btn" href="/#reels">Reels</a>
+      ${posts.length ? '<a class="btn" href="/blog/">Guides</a>' : ''}
       <button class="btn btn-ink" type="button" data-surprise>Surprise me</button>
     </nav>
   </div>
@@ -239,7 +239,7 @@ function home() {
     title: 'Mivvi | Everyday things, explained simply',
     description: 'Short animated videos about how everyday things really work, from phone screens to bank cards. Under a minute each, no tech knowledge needed.',
     path: '/', jsonld,
-  }) + `
+  }) + siteHeader() + `
 <main id="main">
   <section class="hero sunburst" aria-labelledby="hero-title">
     <div class="wrap hero-inner">
@@ -269,9 +269,16 @@ function home() {
     </div>
   </section>
 
-  <section class="ask-section" aria-labelledby="home-ask-title">
-    <div class="wrap ask-layout">${askBox('home-ask')}<div class="ask-char" aria-hidden="true">${cast.electron()}</div></div>
-  </section>
+  ${posts.length ? `<section class="latest-guides" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guides-title">Guides</h2>
+        <p>Plain, practical advice about the tech in your everyday life. Each one tells you exactly what to do.</p>
+      </div>
+      <ul class="cards">${posts.slice(0, 3).map(postCard).join('')}</ul>
+      <p class="guides-more"><a class="btn btn-ink" href="/blog/">See all guides</a></p>
+    </div>
+  </section>` : ''}
 
   <section id="reels" aria-labelledby="reels-title">
     <div class="wrap">
@@ -308,7 +315,6 @@ function home() {
         <div style="--c: var(--yellow)"><h3>Human ideas</h3><p>A person picks every topic and writes every script, looking for things you use every day but never thought about.</p></div>
         <div style="--c: var(--teal)"><h3>AI voice and animation</h3><p>The voice and the pictures are made with AI. Nobody on screen is a real person, and we'll never pretend they are.</p></div>
         <div style="--c: var(--pink)"><h3>Facts checked first</h3><p>We research before we write. Every reel page lists its sources and tells you what we simplified.</p></div>
-        ${hubs.filter(h => h.posts.length).map(h => `<p class="making-hub"><a class="btn" href="${hubUrl(h)}">${esc(h.title)}: read the guides</a></p>`).join('')}
       </div>
     </div>
   </section>

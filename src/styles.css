@@ -274,7 +274,6 @@ section { padding-block: clamp(64px, 9vw, 120px); }
 @media (max-width: 520px) {
   .quiz-choices { grid-template-columns: 1fr 1fr; gap: 12px; }
   .quiz-choice { min-height: 120px; font-size: 1.1rem; }
-  .site-header .btn-text { display: none; }
   .card-front .hook { font-size: 1.45rem; }
   .card, .related .cards .card { min-height: 210px; }
 }
@@ -298,6 +297,10 @@ a.tag:hover { background: var(--ink); color: var(--white); }
 a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .topic-desc { font-size: 1rem; line-height: 1.5; }
 .site-footer nav[aria-label="Topics"] a { font-weight: 600; color: var(--cream); }
+
+/* ---------- Guides on the home page ---------- */
+.latest-guides { background: var(--yellow); border-bottom: var(--line); }
+.guides-more { margin-top: 28px; }
 
 /* ---------- Ask Mivvi ---------- */
 .ask-section { background: var(--yellow); border-bottom: var(--line); }
@@ -355,6 +358,12 @@ a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
   .site-header .logo { font-size: 1.7rem; }
   .site-header nav { gap: 6px; }
   .site-header .btn { padding: .35em .75em; font-size: .88rem; min-height: 40px; }
+}
+@media (max-width: 400px) {
+  .site-header .wrap { gap: 8px; }
+  .site-header .logo { font-size: 1.45rem; }
+  .site-header nav { gap: 5px; }
+  .site-header .btn { padding: .35em .6em; font-size: .82rem; }
 }
 
 /* ---------- Blog ---------- */
