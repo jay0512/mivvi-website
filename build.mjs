@@ -1,7 +1,8 @@
 // Builds the Mivvi site into dist/. No dependencies.
 //   node scripts/sync-youtube.mjs   pull new videos from YouTube (runs automatically when deployed)
 //   node build.mjs                  write every page
-import { writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync } from 'node:fs';
+import { writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cast } from './src/characters.mjs';
@@ -9,6 +10,8 @@ import { loadReels, TOPICS } from './src/reels.mjs';
 import { loadBlog } from './src/blog.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
+// Version stylesheet and script URLs by content, so browsers never mix a new page with an old cached file.
+const asset = (f) => `/${f}?v=${createHash('sha256').update(readFileSync(join(root, 'src', f))).digest('hex').slice(0, 10)}`;
 const out = process.env.OUT_DIR ? resolve(process.env.OUT_DIR) : join(root, 'dist');
 const contentDir = process.env.CONTENT_DIR ? resolve(process.env.CONTENT_DIR) : join(root, 'content');
 const { reels, featured: featuredSlug } = loadReels(root);
@@ -93,7 +96,7 @@ ${extraMeta}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&display=swap">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="${asset('styles.css')}">
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -117,7 +120,7 @@ const footer = () => `
   </div>
 </footer>
 ${slugData}
-<script src="/app.js" defer></script>
+<script src="${asset('app.js')}" defer></script>
 </body>
 </html>
 `;

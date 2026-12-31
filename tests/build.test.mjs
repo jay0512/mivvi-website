@@ -169,3 +169,10 @@ test('reel poster shows a Mivvi character when the reel is not on YouTube', () =
   assert.match(poster, /<svg class="char char-chip"/);
   assert.ok(poster.includes('Watch it there'));
 });
+test('stylesheet and script URLs change when the files change', async () => {
+  const { createHash } = await import('node:crypto');
+  const v = (f) => createHash('sha256').update(readFileSync(join('src', f))).digest('hex').slice(0, 10);
+  const h = site.read('index.html');
+  assert.ok(h.includes(`href="/styles.css?v=${v('styles.css')}"`), 'css versioned');
+  assert.ok(h.includes(`src="/app.js?v=${v('app.js')}"`), 'js versioned');
+});
