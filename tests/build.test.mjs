@@ -97,3 +97,18 @@ test('markdown copy shows prompts as fenced blocks', () => {
   assert.ok(md.includes('```text\nExplain these terms simply.\n```'));
   assert.ok(!md.includes(':::prompt'));
 });
+test('markdown copy tolerates stray spaces around prompt markers', async () => {
+  const { mkdtempSync, cpSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { execFileSync } = await import('node:child_process');
+  const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
+  cpSync('tests/fixtures/content', content, { recursive: true });
+  const fs = await import('node:fs');
+  fs.writeFileSync(join(content, 'blog/loose-prompt.md'), ['---','title: Loose prompt','description: A prompt with stray spaces.','published: 2026-01-01','topic: AI','---','Intro.','',':::prompt ','Say hello.','::: ','',':::tip','Keep this tip.',':::',''].join('\n'));
+  execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' });
+  const md = fs.readFileSync(join(out, 'blog/loose-prompt.md'), 'utf8');
+  assert.ok(md.includes('```text\nSay hello.\n```'), md);
+  assert.ok(!md.includes(':::prompt'));
+  assert.ok(md.includes(':::tip\nKeep this tip.'));
+});

@@ -785,7 +785,15 @@ const postMd = (p, h = '#') => [
 ].join('\n').replace(/\n{3,}/g, '\n\n');
 // The post body as plain Markdown, with headings shifted to sit under the title.
 const postBodyText = (p, h) => {
-  const body = p.body.trim().replace(/^:::prompt\n([\s\S]*?)\n:::$/gm, '```text\n$1\n```');
+  // Same line rules as the renderer: markers are matched after trimming, so stray spaces don't matter.
+  const lines = p.body.trim().split('\n'), out = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (lines[i].trim() !== ':::prompt') { out.push(lines[i]); continue; }
+    const inner = [];
+    while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].replace(/\s+$/, ''));
+    out.push('```text', ...inner, '```');
+  }
+  const body = out.join('\n');
   return h === '#' ? body : body.replace(/^(#+) /gm, (_, x) => `${x}${h.slice(1)} `);
 };
 

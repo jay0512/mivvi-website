@@ -1,6 +1,6 @@
 # Second blog post: ChatGPT and blood test reports (short design)
 
-Date: 2026-12-31. Status: waiting for Jay's approval.
+Date: 2026-12-31. Status: approved by Jay.
 
 ## Intent and why
 
