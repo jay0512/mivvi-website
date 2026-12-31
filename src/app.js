@@ -166,13 +166,12 @@
   });
 })();
 
-// Blog: "Send to your family" shares the title, the rules and the link. "Print this" prints only the rules.
+// Blog: "Send to your family" shares the title, the rules and the link.
 (() => {
   const box = document.querySelector('.parents');
   if (!box) return;
   const status = box.querySelector('.share-status');
   const send = box.querySelector('[data-share-rules]');
-  const printBtn = box.querySelector('[data-print-rules]');
   const pageUrl = location.origin + location.pathname;
   const rules = [...box.querySelectorAll('li')].map((li, i) => `${i + 1}. ${li.textContent.trim()}`);
   const text = `${send.dataset.title}\n\n${rules.join('\n')}\n\n${pageUrl}`;
@@ -187,12 +186,6 @@
   box.querySelector('[data-copy-rules]')?.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(pageUrl); status.textContent = 'Link copied. Paste it into a message to your family.'; }
     catch { status.textContent = `Copy this link: ${pageUrl}`; }
-  });
-
-  printBtn.addEventListener('click', () => {
-    document.documentElement.classList.add('print-rules');
-    addEventListener('afterprint', () => document.documentElement.classList.remove('print-rules'), { once: true });
-    print();
   });
 })();
 

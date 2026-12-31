@@ -707,12 +707,10 @@ function postPage(p) {
     <div class="wrap post-layout">
       <article class="post-body">${p.html}</article>
       ${p.forParents.length ? `<section class="parents" id="for-your-parents" aria-labelledby="fp-title">
-        <p class="print-title" aria-hidden="true">${esc(p.title)}</p>
         <h2 id="fp-title">${esc(p.boxTitle)}</h2>
         <ol>${p.forParents.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
         <div class="share-row">
           <button class="btn btn-ink" type="button" data-share-rules data-title="${esc(p.title)}">Send to your family</button>
-          <button class="btn" type="button" data-print-rules>Print this</button>
           <button class="text-btn" type="button" data-copy-rules>Copy the link</button>
         </div>
         <p class="share-status" aria-live="polite"></p>

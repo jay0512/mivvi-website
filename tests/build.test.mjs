@@ -176,3 +176,8 @@ test('stylesheet and script URLs change when the files change', async () => {
   assert.ok(h.includes(`href="/styles.css?v=${v('styles.css')}"`), 'css versioned');
   assert.ok(h.includes(`src="/app.js?v=${v('app.js')}"`), 'js versioned');
 });
+test('checklist box has share buttons but no print button', () => {
+  const h = site.read('blog/full-post/index.html');
+  assert.ok(h.includes('data-share-rules') && h.includes('data-copy-rules'));
+  assert.ok(!h.includes('data-print-rules') && !h.includes('Print this') && !h.includes('print-title'));
+});
