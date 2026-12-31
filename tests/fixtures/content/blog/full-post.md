@@ -25,3 +25,7 @@ sources:
 ## Can scammers copy a voice?
 
 Yes. **Hang up** and call back.
+
+:::prompt
+Explain these terms simply.
+:::

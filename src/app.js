@@ -195,3 +195,22 @@
     print();
   });
 })();
+
+// "Copy this prompt" boxes in blog posts.
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('[data-copy-prompt]');
+  if (!btn) return;
+  const pre = document.getElementById(btn.dataset.copyPrompt);
+  const status = btn.parentElement.querySelector('.prompt-status');
+  try {
+    await navigator.clipboard.writeText(pre.textContent);
+    status.textContent = 'Copied. Paste it into ChatGPT.';
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(pre);
+    const sel = getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+    status.textContent = 'Selected. Press copy on your phone.';
+  }
+});
