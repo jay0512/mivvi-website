@@ -14,7 +14,7 @@ const root = dirname(fileURLToPath(import.meta.url));
 const asset = (f) => `/${f}?v=${createHash('sha256').update(readFileSync(join(root, 'src', f))).digest('hex').slice(0, 10)}`;
 const out = process.env.OUT_DIR ? resolve(process.env.OUT_DIR) : join(root, 'dist');
 const contentDir = process.env.CONTENT_DIR ? resolve(process.env.CONTENT_DIR) : join(root, 'content');
-const { reels, featured: featuredSlug } = loadReels(root);
+const { reels } = loadReels(root);
 // Blog posts written in content/blog/. Drafts (content/blog/drafts/) only build with BLOG_DRAFTS=1.
 const { posts, hubs } = loadBlog(contentDir, { reelSlugs: new Set(reels.map(r => r.slug)), includeDrafts: process.env.BLOG_DRAFTS === '1' });
 for (const p of posts) p.og = existsSync(join(contentDir, 'blog/og', `${p.slug}.png`)) ? `/blog/${p.slug}/og.png` : null;
@@ -45,7 +45,6 @@ const clip = (s, n = 155) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n
 const chrono = reels;                       // oldest first
 const newest = [...reels].reverse();        // newest first
 const latest = newest.find(r => r.youtubeId) || newest[0];
-const featured = reels.find(r => r.slug === featuredSlug) || latest;
 const colorOf = (r) => COLORS[chrono.indexOf(r) % COLORS.length];
 // Posters sit on cream backgrounds, so they never use the cream color.
 const posterColor = (r) => colorOf(r) === 'c-cream' ? 'c-yellow' : colorOf(r);
@@ -188,25 +187,29 @@ function player(r) {
 const platformButtons = () => PLATFORMS.map(p => `<a class="btn" href="${p.url}" rel="me noopener">${ICONS[p.icon]}${p.name}</a>`).join('');
 
 // ---------- Cards ----------
-function flipCard(r) {
-  return `<li data-topic="${esc(r.topic)}">
-    <article class="card ${colorOf(r)}">
-      <button class="card-front" type="button" aria-expanded="false" aria-controls="ans-${r.slug}">
-        <span class="card-meta"><span class="tag">${esc(r.topic)}</span><span>${metaLine(r)}</span></span>
-        <span class="hook">${esc(r.hook)}</span>
-        <span class="reveal">Wait, really?</span>
-      </button>
-      <div class="card-back" id="ans-${r.slug}" inert>
-        <h3 tabindex="-1">${esc(r.title)}</h3>
-        <p>${esc(r.description)}</p>
-        <div class="row">
-          <a class="btn btn-ink" href="${url(r)}">Watch and read</a>
-          <button class="text-btn" type="button" data-close>Back</button>
-        </div>
-      </div>
-    </article>
-  </li>`;
+// Home grid tile: a real link to the reel page. app.js turns a tap into the watch dialog.
+function reelTile(r, i) {
+  const thumb = (q) => `https://i.ytimg.com/vi/${r.youtubeId}/${q}.jpg`;
+  const pic = r.youtubeId
+    ? `<img class="tile-img" src="${thumb('oardefault')}" width="720" height="1280" alt="" decoding="async"${i < 4 ? '' : ' loading="lazy"'} onerror="this.onerror=null;this.src='${thumb('hqdefault')}'">`
+    : `<span class="tile-char" aria-hidden="true">${charFor(r)}</span>`;
+  return `<li><a class="tile ${posterColor(r)}" href="${url(r)}" data-tile data-title="${esc(r.title)}"${r.youtubeId ? ` data-video="${r.youtubeId}"` : ''}>
+    ${pic}${r.seconds ? `<span class="tile-time">${r.seconds}s</span>` : ''}
+    <span class="tile-hook">${esc(r.hook)}</span><span class="visually-hidden">Play: ${esc(r.title)}</span>
+  </a></li>`;
 }
+
+const watchDialog = () => `<dialog class="watch" id="watch" aria-labelledby="watch-title">
+    <div class="watch-stage"></div>
+    <div class="watch-bar">
+      <h2 id="watch-title"></h2>
+      <div class="watch-actions">
+        <a class="btn btn-ink" data-watch-story href="/#reels">Read the story</a>
+        <button class="btn" type="button" data-watch-next>Next reel</button>
+      </div>
+      <button class="watch-close" type="button" data-watch-close aria-label="Close">×</button>
+    </div>
+  </dialog>`;
 
 const linkCard = (x) => `<li><article class="card ${colorOf(x)}"><a class="mini-card" href="${url(x)}">
   <span class="card-meta"><span class="tag">${esc(x.topic)}</span><span>${metaLine(x)}</span></span>
@@ -247,31 +250,18 @@ function home() {
     path: '/', jsonld,
   }) + siteHeader() + `
 <main id="main">
-  <section class="hero sunburst" aria-labelledby="hero-title">
-    <div class="wrap hero-inner">
-      <div class="crew crew-left">${cast.chip()}${cast.electron()}</div>
-      <div class="hero-copy">
-        ${logo('p', ' aria-label="mivvi"')}
-        <h1 id="hero-title">Everyday things, explained simply.</h1>
-        <p class="lede">Your phone, your bank card, even your calendar has a secret. Get one in under a minute.</p>
-        <div class="hero-actions">
-          <a class="btn btn-ink" href="${url(latest)}">Watch the latest</a>
-          <button class="btn" type="button" data-surprise>Surprise me</button>
-        </div>
-      </div>
-      <div class="crew crew-right">${cast.phone()}${cast.rice()}</div>
+  <section class="hero hero-compact sunburst" aria-labelledby="hero-title">
+    <div class="wrap hero-copy">
+      ${logo('p', ' aria-label="mivvi"')}
+      <h1 id="hero-title">Everyday things, explained simply.</h1>
+      <p class="lede">Short animated reels about the stuff you use every day. Tap one to watch.</p>
     </div>
   </section>
 
-  <section class="featured" aria-labelledby="featured-title">
+  <section id="reels" aria-labelledby="reels-title">
     <div class="wrap">
-      ${player(featured)}
-      <div class="featured-copy">
-        <span class="tag">${featured.slug === featuredSlug ? 'Most watched so far' : 'Newest reel'}</span>
-        <h2 id="featured-title">${esc(featured.hook)}</h2>
-        <p>${esc(featured.description)}</p>
-        <a class="btn btn-ink" href="${url(featured)}">Read the whole story</a>
-      </div>
+      <h2 id="reels-title" class="visually-hidden">Watch a reel</h2>
+      <ul class="tiles">${newest.map(reelTile).join('')}</ul>
     </div>
   </section>
 
@@ -285,34 +275,6 @@ function home() {
       <p class="guides-more"><a class="btn btn-ink" href="/blog/">See all posts</a></p>
     </div>
   </section>` : ''}
-
-  <section id="reels" aria-labelledby="reels-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="reels-title">Wait, really?</h2>
-        <p>Each one sounds wrong at first. Tap a card to see why it's true.</p>
-      </div>
-      <div class="topics" role="group" aria-label="Filter by topic">
-        ${['All', ...usedTopics].map(t => `<button class="chip-btn" type="button" data-topic-filter="${t}" aria-pressed="${t === 'All'}">${t}</button>`).join('')}
-      </div>
-      <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
-      <ul class="cards">${newest.map(flipCard).join('')}</ul>
-    </div>
-  </section>
-
-  <section class="quiz" aria-labelledby="quiz-title">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="quiz-title">Which one works on a phone screen?</h2>
-        <p>Pick one. No peeking.</p>
-      </div>
-      <div class="quiz-choices">
-        <button class="quiz-choice" type="button" aria-pressed="false" data-answer="glove"><span aria-hidden="true">🧤</span>Wool glove</button>
-        <button class="quiz-choice" type="button" aria-pressed="false" data-answer="sausage"><span aria-hidden="true">🌭</span>Sausage</button>
-        <p class="quiz-result" id="quiz-result" aria-live="polite"></p>
-      </div>
-    </div>
-  </section>
 
   <section class="making" aria-labelledby="making-title">
     <div class="wrap">
@@ -332,6 +294,7 @@ function home() {
       <div class="platforms">${platformButtons()}</div>
     </div>
   </section>
+  ${watchDialog()}
 </main>` + footer();
 }
 

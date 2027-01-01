@@ -149,7 +149,7 @@ test('home shows the latest guides instead of the Ask box', () => {
   assert.ok(sec[0].includes('<h2 id="guides-title">From the blog</h2>'));
   assert.ok(!sec[0].includes('>Guide<'), 'card tag is not Guide');
   assert.ok((sec[0].match(/<li>/g) || []).length <= 3);
-  assert.ok(h.indexOf('latest-guides') < h.indexOf('id="reels"'), 'guides come before the reel grid');
+  assert.ok(h.indexOf('id="reels"') < h.indexOf('latest-guides'), 'reel grid comes before the blog');
 });
 test('blog post starts with the article; checklist and share come after it, no contents menu', () => {
   const h = site.read('blog/full-post/index.html');
@@ -180,4 +180,35 @@ test('checklist box has share buttons but no print button', () => {
   const h = site.read('blog/full-post/index.html');
   assert.ok(h.includes('data-share-rules') && h.includes('data-copy-rules'));
   assert.ok(!h.includes('data-print-rules') && !h.includes('Print this') && !h.includes('print-title'));
+});
+test('home lists every reel as a thumbnail tile linking to its page', () => {
+  const h = site.read('index.html');
+  const grid = h.match(/<section id="reels"[\s\S]*?<\/section>/)[0];
+  const tiles = grid.match(/<a class="tile[^>]*>/g) || [];
+  const count = JSON.parse(h.match(/<script type="application\/json" id="reel-slugs">(.*?)<\/script>/s)[1]).length;
+  assert.equal(tiles.length, count);
+  assert.ok(grid.includes('href="/reels/bank-fraud-score/"'));
+  assert.ok(grid.includes('data-video="TTMgc-_iq3Q"') && grid.includes('i.ytimg.com/vi/TTMgc-_iq3Q/oardefault.jpg'));
+  assert.ok(!/<a class="tile[^>]*data-yt=/.test(grid), 'tiles never use data-yt');
+  assert.ok(grid.includes('loading="lazy"'));
+});
+test('reels not on YouTube get a character tile and no video id', () => {
+  const tile = site.read('index.html').match(/<a class="tile[^>]*href="\/reels\/i5-failed-i9\/"[\s\S]*?<\/a>/)[0];
+  assert.ok(!tile.includes('data-video') && !tile.includes('<img'));
+  assert.match(tile, /<svg class="char char-chip"/);
+});
+test('home has one watch dialog and drops the old sections', () => {
+  const h = site.read('index.html');
+  assert.equal((h.match(/<dialog class="watch" id="watch"/g) || []).length, 1);
+  assert.ok(h.includes('data-watch-next') && h.includes('data-watch-close') && h.includes('data-watch-story'));
+  for (const gone of ['card-front', 'class="quiz', 'class="featured', 'data-topic-filter', 'Wait, really?', 'crew-left'])
+    assert.ok(!h.includes(gone), `no ${gone}`);
+  assert.ok(!site.read('reels/bank-fraud-score/index.html').includes('id="watch"'), 'dialog only on home');
+});
+test('home order: intro, reels, blog, how we make them, follow', () => {
+  const h = site.read('index.html');
+  const at = ['id="hero-title"', 'id="reels"', 'latest-guides', 'id="making-title"', 'id="follow-title"'].map(s => h.indexOf(s));
+  assert.ok(at.every(i => i > 0), at.join());
+  assert.deepEqual([...at].sort((a, b) => a - b), at);
+  assert.ok(h.includes('AI voice and animation'), 'AI disclosure kept');
 });
