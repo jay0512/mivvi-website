@@ -71,9 +71,11 @@ export function renderMarkdown(src) {
       if ((m = line.match(/^(#{2,3})\s+(.+)$/))) {
         flush();
         // A ## inside a callout or quote is a small heading there, not a section of the post.
-        const level = nested ? 3 : m[1].length, body = m[2].trim(), id = uniqueId(body);
-        if (level === 2) headings.push({ id, text: unescapeHtml(body) });
-        out.push(`<h${level} id="${id}">${inline(body)}</h${level}>`);
+        const level = nested ? 3 : m[1].length, html = inline(m[2].trim());
+        // Plain words (no Markdown marks or link URLs) for the id and the step bar.
+        const text = unescapeHtml(html.replace(/<[^>]*>/g, '')), id = uniqueId(text);
+        if (level === 2) headings.push({ id, text });
+        out.push(`<h${level} id="${id}">${html}</h${level}>`);
         continue;
       }
       if (/^([-*]|\d+\.)\s+/.test(line)) {

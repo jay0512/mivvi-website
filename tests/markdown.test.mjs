@@ -69,3 +69,9 @@ test('a ## inside a tip or quote is not a section heading', () => {
   assert.deepEqual(r.headings.map(h => h.id), ['real']);
   assert.equal((r.html.match(/<h2 /g) || []).length, 1, r.html);
 });
+
+test('heading text for the step bar drops Markdown marks', () => {
+  const r = renderMarkdown('## Use **two** [steps](https://example.com) & more');
+  assert.equal(r.headings[0].text, 'Use two steps & more');
+  assert.equal(r.headings[0].id, 'use-two-steps-more');
+});

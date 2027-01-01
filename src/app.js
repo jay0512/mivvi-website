@@ -242,6 +242,13 @@ document.addEventListener('click', async (e) => {
   const heads = chips.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1))));
   const fill = bar.querySelector('.steps-bar span');
   const body = document.querySelector('.post-body');
+  const row = bar.querySelector('.steps-row');
+  // Slide the chip row only; never move the page itself.
+  const show = (a) => {
+    const l = a.offsetLeft - row.offsetLeft, r = l + a.offsetWidth;
+    if (l < row.scrollLeft) row.scrollLeft = l - 16;
+    else if (r > row.scrollLeft + row.clientWidth) row.scrollLeft = r - row.clientWidth + 16;
+  };
   let ticking = false, last = -2;
   const update = () => {
     ticking = false;
@@ -250,8 +257,8 @@ document.addEventListener('click', async (e) => {
     heads.forEach((h, i) => { if (h && h.getBoundingClientRect().top <= line) now = i; });
     if (now !== last) {
       chips.forEach((a, i) => { a.classList.toggle('is-now', i === now); a.classList.toggle('is-done', i < now); });
-      if (now >= 0) { chips[now].setAttribute('aria-current', 'step'); chips[now].scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
-      else bar.querySelector('.steps-row').scrollLeft = 0;
+      if (now >= 0) { chips[now].setAttribute('aria-current', 'true'); show(chips[now]); }
+      else row.scrollLeft = 0;
       chips.forEach((a, i) => { if (i !== now) a.removeAttribute('aria-current'); });
       last = now;
     }

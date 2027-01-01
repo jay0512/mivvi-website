@@ -339,3 +339,10 @@ test('wide section spacing only on guided posts; print keeps stat links; anchors
   assert.match(print.slice(0, print.indexOf('\n}')), /\.stat a \{ color: #000/);
   assert.match(css, /html:has\(\.steps\) \{ scroll-padding-top/);
 });
+
+test('step bar script marks the current chip and scrolls only the row', () => {
+  const js = readFileSync(new URL('../src/app.js', import.meta.url), 'utf8');
+  const steps = js.slice(js.indexOf('[data-steps]'));
+  assert.ok(steps.includes("'aria-current', 'true'"), 'current chip uses aria-current="true"');
+  assert.ok(!steps.includes('scrollIntoView'), 'no scrollIntoView, which can move the whole page on some browsers');
+});
