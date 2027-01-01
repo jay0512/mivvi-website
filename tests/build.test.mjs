@@ -277,3 +277,9 @@ test('home intro keeps the logo and the waving characters beside the headline', 
   const css = readFileSync('src/styles.css', 'utf8');
   assert.ok(css.includes('.hero .logo .dot') && css.includes('@keyframes drop') && css.includes('.crew'));
 });
+test('watch player video is sized by the space it has, so it never spills past the screen', () => {
+  const css = readFileSync('src/styles.css', 'utf8');
+  const stage = css.match(/\n\.watch-stage \{[^}]*\}/)[0], frame = css.match(/\n\.watch-stage iframe \{[^}]*\}/)[0];
+  assert.ok(stage.includes('display: flex') && stage.includes('min-height: 0') && stage.includes('overflow: hidden'), stage);
+  assert.ok(frame.includes('width: auto') && frame.includes('height: 100%') && frame.includes('aspect-ratio: 9 / 16'), frame);
+});
