@@ -75,7 +75,11 @@ On an iPhone, don't delete your photos or contacts one by one. [Apple warns](htt
 Deleting apps doesn't clear a phone. Use the erase option built into Settings.
 
 - **iPhone:** go to Settings, then General, then "Transfer or Reset iPhone", then "Erase All Content and Settings". If the phone uses an eSIM and you're selling it, Apple says to choose to erase the eSIM too when asked.
-- **Android:** use the factory reset in Settings. [Google suggests](https://support.google.com/android/answer/6088915) charging the phone to at least 70% first, and says a reset can take up to an hour.
+- **Android:** use the factory reset in Settings.
+
+:::stat 70%
+[Google suggests](https://support.google.com/android/answer/6088915) charging an Android phone to at least 70% before a factory reset. The reset can take up to an hour.
+:::
 
 Then, as the [FTC advises](https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone), take out the SIM card and any SD memory card. A SIM card may store personal information. If you won't reuse it, the FTC says to destroy it.
 

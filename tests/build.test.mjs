@@ -318,3 +318,13 @@ test('every reel on YouTube is linked by its video ID, not guessed from wording'
   const log = execFileSync('node', ['build.mjs'], { env: { ...process.env, OUT_DIR: out }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   assert.ok(!log.includes('Matched reel'), log);
 });
+test('guided post CSS and step bar script', () => {
+  const css = readFileSync('src/styles.css', 'utf8'), js = readFileSync('src/app.js', 'utf8');
+  for (const sel of ['.steps {', '.step {', '.step-num {', '.say {', '.stat {', '.post-end {']) assert.ok(css.includes(sel), sel);
+  assert.match(css, /\.steps \{[^}]*position: sticky/, 'step bar sticks');
+  assert.match(css, /\.step-num \{[^}]*position: sticky/, 'number stays beside its section');
+  const print = css.slice(css.indexOf('@media print'));
+  assert.match(print.slice(0, print.indexOf('\n}')), /\.steps/, 'step bar hidden in print');
+  assert.ok(js.includes('[data-steps]'), 'script hooks the step bar');
+  assert.match(css, /prefers-reduced-motion[\s\S]*scroll-behavior/, 'smooth scroll off for reduced motion');
+});

@@ -233,3 +233,32 @@ document.addEventListener('click', async (e) => {
     status.textContent = 'Selected. Press copy on your phone.';
   }
 });
+
+// Blog step bar: highlight the section you're reading and fill the progress line.
+(() => {
+  const bar = document.querySelector('[data-steps]');
+  if (!bar) return;
+  const chips = [...bar.querySelectorAll('a')];
+  const heads = chips.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1))));
+  const fill = bar.querySelector('.steps-bar span');
+  const body = document.querySelector('.post-body');
+  let ticking = false, last = -2;
+  const update = () => {
+    ticking = false;
+    const line = bar.getBoundingClientRect().bottom + 40;
+    let now = -1;
+    heads.forEach((h, i) => { if (h && h.getBoundingClientRect().top <= line) now = i; });
+    if (now !== last) {
+      chips.forEach((a, i) => { a.classList.toggle('is-now', i === now); a.classList.toggle('is-done', i < now); });
+      if (now >= 0) { chips[now].setAttribute('aria-current', 'step'); chips[now].scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+      else bar.querySelector('.steps-row').scrollLeft = 0;
+      chips.forEach((a, i) => { if (i !== now) a.removeAttribute('aria-current'); });
+      last = now;
+    }
+    const r = body.getBoundingClientRect();
+    fill.style.width = `${Math.min(100, Math.max(0, (line - r.top) / r.height * 100))}%`;
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update);
+  update();
+})();

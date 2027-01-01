@@ -47,6 +47,10 @@ Top Tier is a standard for gas with more detergent than the legal minimum. It wa
 
 Does the extra detergent matter? In 2016, [AAA had an independent lab test](https://www.aaa.com/autorepair/articles/not-all-gasoline-is-created-equal) gas from several brands. After 4,000 miles of simulated driving, the gas that wasn't Top Tier left about 19 times more deposits on the engine's intake valves. On average, [AAA found](https://AAA.COM/AAA/common/AAR/files/Fuel-Quality-Full-Report.pdf) about 660 milligrams of deposits on each intake valve with the non-Top Tier gas, against 34 milligrams with Top Tier. At the time, AAA said Top Tier gas cost only about three cents more per gallon on average.
 
+:::stat 19x
+more deposits on the engine's intake valves from gas that wasn't Top Tier, in [AAA's 2016 test](https://www.aaa.com/autorepair/articles/not-all-gasoline-is-created-equal) after 4,000 simulated miles.
+:::
+
 :::warning
 The AAA test is from 2016, and it measured deposits inside the engine, not how long engines last. But it's a clear sign that the extra detergent does its job.
 :::
