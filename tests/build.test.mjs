@@ -202,7 +202,7 @@ test('home has one watch dialog and drops the old sections', () => {
   assert.equal((h.match(/<dialog class="watch" id="watch"/g) || []).length, 1);
   assert.ok(h.includes('data-watch-next') && h.includes('data-watch-close') && h.includes('data-watch-story'));
   assert.match(h, /<button class="watch-close"[^>]*autofocus/, 'focus starts on Close so Esc reaches the dialog, not the video');
-  for (const gone of ['card-front', 'class="quiz', 'class="featured', 'data-topic-filter', 'Wait, really?', 'crew-left'])
+  for (const gone of ['card-front', 'class="quiz', 'class="featured', 'data-topic-filter', 'Wait, really?'])
     assert.ok(!h.includes(gone), `no ${gone}`);
   assert.ok(!site.read('reels/bank-fraud-score/index.html').includes('id="watch"'), 'dialog only on home');
 });
@@ -267,4 +267,13 @@ test('versioned CSS/JS, fonts and thumbnails get long browser caching', () => {
   for (const p of ['/styles.css', '/app.js', '/fonts/inter-latin.woff2']) assert.match(rule(p), /max-age=31536000.*immutable/, p);
   assert.match(rule('/thumbs/abc.webp'), /max-age=(\d{6,})/);
   assert.match(rule('/search.json'), /max-age=3600/, 'search index stays short');
+});
+test('home intro keeps the logo and the waving characters beside the headline', () => {
+  const hero = site.read('index.html').match(/<section class="hero[\s\S]*?<\/section>/)[0];
+  assert.match(hero, /<div class="crew crew-left"[^>]*>[\s\S]*char-chip[\s\S]*char-electron/);
+  assert.match(hero, /<div class="crew crew-right"[^>]*>[\s\S]*char-phone[\s\S]*char-rice/);
+  assert.ok(hero.includes('aria-label="mivvi"'), 'big logo');
+  assert.ok(hero.includes('class="pupil"') || hero.includes("class='pupil'") || /pupil/.test(hero), 'eyes that follow the mouse');
+  const css = readFileSync('src/styles.css', 'utf8');
+  assert.ok(css.includes('.hero .logo .dot') && css.includes('@keyframes drop') && css.includes('.crew'));
 });

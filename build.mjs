@@ -252,9 +252,14 @@ function home() {
   }) + siteHeader() + `
 <main id="main">
   <section class="hero hero-compact sunburst" aria-labelledby="hero-title">
-    <div class="wrap hero-copy">
-      <h1 id="hero-title">Everyday things, explained simply.</h1>
-      <p class="lede">Short animated reels about the stuff you use every day. Tap one to watch.</p>
+    <div class="wrap hero-inner">
+      <div class="crew crew-left" aria-hidden="true">${cast.chip()}${cast.electron()}</div>
+      <div class="hero-copy">
+        ${logo('p', ' aria-label="mivvi"')}
+        <h1 id="hero-title">Everyday things, explained simply.</h1>
+        <p class="lede">Short animated reels about the stuff you use every day. Tap one to watch.</p>
+      </div>
+      <div class="crew crew-right" aria-hidden="true">${cast.phone()}${cast.rice()}</div>
     </div>
   </section>
 
