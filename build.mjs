@@ -207,7 +207,7 @@ const watchDialog = () => `<dialog class="watch" id="watch" aria-labelledby="wat
         <a class="btn btn-ink" data-watch-story href="/#reels">Read the story</a>
         <button class="btn" type="button" data-watch-next>Next reel</button>
       </div>
-      <button class="watch-close" type="button" data-watch-close aria-label="Close">×</button>
+      <button class="watch-close" type="button" data-watch-close aria-label="Close" autofocus>×</button>
     </div>
   </dialog>`;
 
@@ -252,7 +252,6 @@ function home() {
 <main id="main">
   <section class="hero hero-compact sunburst" aria-labelledby="hero-title">
     <div class="wrap hero-copy">
-      ${logo('p', ' aria-label="mivvi"')}
       <h1 id="hero-title">Everyday things, explained simply.</h1>
       <p class="lede">Short animated reels about the stuff you use every day. Tap one to watch.</p>
     </div>
@@ -261,7 +260,7 @@ function home() {
   <section id="reels" aria-labelledby="reels-title">
     <div class="wrap">
       <h2 id="reels-title" class="visually-hidden">Watch a reel</h2>
-      <ul class="tiles">${newest.map(reelTile).join('')}</ul>
+      <ul class="tiles">${[...newest.filter(r => r.youtubeId), ...newest.filter(r => !r.youtubeId)].map(reelTile).join('')}</ul>
     </div>
   </section>
 

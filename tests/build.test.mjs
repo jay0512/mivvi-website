@@ -201,6 +201,7 @@ test('home has one watch dialog and drops the old sections', () => {
   const h = site.read('index.html');
   assert.equal((h.match(/<dialog class="watch" id="watch"/g) || []).length, 1);
   assert.ok(h.includes('data-watch-next') && h.includes('data-watch-close') && h.includes('data-watch-story'));
+  assert.match(h, /<button class="watch-close"[^>]*autofocus/, 'focus starts on Close so Esc reaches the dialog, not the video');
   for (const gone of ['card-front', 'class="quiz', 'class="featured', 'data-topic-filter', 'Wait, really?', 'crew-left'])
     assert.ok(!h.includes(gone), `no ${gone}`);
   assert.ok(!site.read('reels/bank-fraud-score/index.html').includes('id="watch"'), 'dialog only on home');
@@ -216,4 +217,15 @@ test('stylesheet styles the tiles and dialog and drops flip-card and quiz rules'
   const css = readFileSync('src/styles.css', 'utf8');
   for (const s of ['.tiles', '.tile-hook', '.tile-time', '.watch::backdrop', '.hero-compact']) assert.ok(css.includes(s), s);
   for (const s of ['.card-front', '.card-back', '.quiz', '.featured']) assert.ok(!css.includes(s), `no ${s}`);
+});
+test('script opens the watch dialog from tiles and no longer has flip-card or quiz code', () => {
+  const js = readFileSync('src/app.js', 'utf8');
+  assert.ok(js.includes('[data-tile]') && js.includes('showModal') && js.includes('popstate'));
+  assert.ok(!js.includes('card-front') && !js.includes('quiz-choice') && !js.includes('data-topic-filter'));
+});
+test('tiles with a real video thumbnail come before the Instagram-only ones', () => {
+  const grid = site.read('index.html').match(/<section id="reels"[\s\S]*?<\/section>/)[0];
+  const hasVideo = (grid.match(/<a class="tile[^>]*>/g) || []).map(t => t.includes('data-video='));
+  const firstOff = hasVideo.indexOf(false);
+  assert.ok(firstOff > 0 && hasVideo.slice(firstOff).every(v => !v), hasVideo.join());
 });

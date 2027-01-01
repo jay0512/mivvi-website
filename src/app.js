@@ -16,40 +16,68 @@
     frame.focus();
   });
 
-  // "Wait, really?" cards: tap the hook to see the answer.
-  document.querySelectorAll('.card').forEach((card) => {
-    const front = card.querySelector('.card-front');
-    const back = card.querySelector('.card-back');
-    const close = card.querySelector('[data-close]');
-    if (!front || !back) return;
-    front.addEventListener('click', () => {
-      card.classList.add('is-open');
-      front.setAttribute('aria-expanded', 'true');
-      back.removeAttribute('inert');
-      back.querySelector('h3').focus();
-    });
-    close?.addEventListener('click', () => {
-      card.classList.remove('is-open');
-      front.setAttribute('aria-expanded', 'false');
-      back.setAttribute('inert', '');
-      front.focus();
-    });
-  });
+  // Home grid: a tap plays the reel full screen. Without <dialog> support the tile is just a link.
+  const watch = document.getElementById('watch');
+  if (watch && typeof watch.showModal === 'function') {
+    const stage = watch.querySelector('.watch-stage');
+    const title = document.getElementById('watch-title');
+    const story = watch.querySelector('[data-watch-story]');
+    const igHref = document.querySelector('a[href*="instagram.com"]')?.href;
+    const tiles = () => [...document.querySelectorAll('[data-tile]')];
+    let current = null, pushed = false;
 
-  // Topic filter.
-  const chips = document.querySelectorAll('[data-topic-filter]');
-  const status = document.getElementById('filter-status');
-  chips.forEach((chip) => chip.addEventListener('click', () => {
-    const topic = chip.dataset.topicFilter;
-    chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-    let shown = 0;
-    document.querySelectorAll('.cards [data-topic]').forEach((li) => {
-      const match = topic === 'All' || li.dataset.topic === topic;
-      li.hidden = !match;
-      if (match) shown++;
+    const open = (tile) => {
+      current = tile;
+      stage.replaceChildren();
+      if (tile.dataset.video) {
+        const frame = document.createElement('iframe');
+        frame.src = `https://www.youtube-nocookie.com/embed/${tile.dataset.video}?autoplay=1&playsinline=1&rel=0`;
+        frame.title = tile.dataset.title || 'Mivvi reel';
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.allowFullscreen = true;
+        stage.append(frame);
+      } else {
+        const ch = tile.querySelector('.tile-char');
+        if (ch) stage.append(ch.cloneNode(true));
+        const p = document.createElement('p');
+        p.textContent = 'This one is on Instagram for now.';
+        stage.append(p);
+        if (igHref) {
+          const a = document.createElement('a');
+          a.className = 'btn'; a.href = igHref; a.rel = 'noopener'; a.textContent = 'Watch it on Instagram';
+          stage.append(a);
+        }
+      }
+      title.textContent = tile.dataset.title || '';
+      story.href = tile.getAttribute('href');
+      if (!watch.open) {
+        watch.showModal();
+        history.pushState({ watch: 1 }, '');
+        pushed = true; // so the phone's back button closes the player instead of leaving
+      }
+    };
+
+    // However it closes (X, Esc, backdrop, back button), clean up here.
+    watch.addEventListener('close', () => {
+      stage.replaceChildren(); // removing the iframe stops the video
+      current?.focus();
+      if (pushed) { pushed = false; history.back(); }
     });
-    if (status) status.textContent = topic === 'All' ? `Showing all ${shown} reels` : `Showing ${shown} ${topic} reel${shown === 1 ? '' : 's'}`;
-  }));
+    addEventListener('popstate', () => { if (watch.open) { pushed = false; watch.close(); } });
+
+    document.addEventListener('click', (e) => {
+      const tile = e.target.closest('[data-tile]');
+      if (!tile || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      open(tile);
+    });
+    watch.querySelector('[data-watch-next]').addEventListener('click', () => {
+      const all = tiles();
+      open(all[(all.indexOf(current) + 1) % all.length]);
+    });
+    watch.querySelector('[data-watch-close]').addEventListener('click', () => watch.close());
+    watch.addEventListener('click', (e) => { if (e.target === watch) watch.close(); });
+  }
 
   // Surprise me: open a random reel page (never the one you're on).
   document.querySelectorAll('[data-surprise]').forEach((btn) => btn.addEventListener('click', () => {
@@ -57,16 +85,6 @@
     const here = location.pathname.split('/').filter(Boolean).pop();
     const pool = slugs.filter((s) => s !== here);
     location.href = `/reels/${pool[Math.floor(Math.random() * pool.length)]}/`;
-  }));
-
-  // Quiz: wool glove or sausage?
-  document.querySelectorAll('.quiz-choice').forEach((btn) => btn.addEventListener('click', () => {
-    document.querySelectorAll('.quiz-choice').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-    const out = document.getElementById('quiz-result');
-    const link = ' <a href="/reels/touchscreen-glove-sausage/">See why in 29 seconds</a>.';
-    out.innerHTML = btn.dataset.answer === 'sausage'
-      ? 'Yes, the sausage! It is salty and wet, just like your finger, so the screen feels it.' + link
-      : 'Nope. Wool can\'t carry electricity, so the screen doesn\'t notice it. The sausage works.' + link;
   }));
 
   // Share on reel pages.
