@@ -59,3 +59,8 @@ test('two prompts get unique ids', () => {
   const out = html(':::prompt\none\n:::\n\n:::prompt\ntwo\n:::');
   assert.ok(out.includes('id="prompt-1"') && out.includes('id="prompt-2"'));
 });
+test('stat block renders a number panel', () => {
+  const { html } = renderMarkdown(':::stat 70%\nCharge it first.\n:::');
+  assert.ok(html.includes('<aside class="stat"><p class="stat-num">70%</p><p>Charge it first.</p></aside>'), html);
+  assert.ok(!renderMarkdown(':::stat\nNo number.\n:::').html.includes('class="stat"'));
+});

@@ -61,6 +61,13 @@ export function renderMarkdown(src) {
         out.push(`<aside class="callout callout-${m[1]}">${blocks(inner.join('\n'))}</aside>`);
         continue;
       }
+      if ((m = line.match(/^:::stat\s+(\S.*)$/))) {
+        flush();
+        const inner = [];
+        while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i]);
+        out.push(`<aside class="stat"><p class="stat-num">${inline(m[1].trim())}</p>${blocks(inner.join('\n'))}</aside>`);
+        continue;
+      }
       if ((m = line.match(/^(#{2,3})\s+(.+)$/))) {
         flush();
         const level = m[1].length, body = m[2].trim(), id = uniqueId(body);
