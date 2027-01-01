@@ -2,6 +2,20 @@
   "channelId": "UClQm1HzcasBuNWKW66eQZOg",
   "videos": [
     {
+      "id": "0fl9QQHpx4I",
+      "title": "How does a phone know which way is up?",
+      "description": "Why won't your phone rotate when it's flat on a table? A chip smaller than a grain of rice, called an accelerometer, has a tiny weight on springs. Gravity pulls it, and that tells your phone when to rotate the screen. Flat, neither end is down. Try it with a photo, then send it to a friend.\n\n#accelerometer #iphone #howitworks",
+      "published": "2027-01-01T05:30:00+00:00",
+      "slug": "how-does-a-phone-know-which-way-is-up"
+    },
+    {
+      "id": "kC_PpRYyBeU",
+      "title": "Is Expensive Gas Really Better?",
+      "description": "Is expensive gas better than cheap gas? Different brands often share the same pipes. The main difference is a small cleaning additive, and some cheap gas has the extra too, even Costco's. Look for the Top Tier sign.\n\nUS gas, comparing the same grade. The 19 times figure is from a 2016 AAA lab test of engine deposits.\n\nWhich station do you always go to?\n\n#gasprices #costco #cartips",
+      "published": "2027-01-01T04:00:28+00:00",
+      "slug": "is-expensive-gas-really-better"
+    },
+    {
       "id": "RzEU8NikwhE",
       "title": "Who really makes iPhone chips? Not Apple",
       "description": "Who makes iPhone chips? Apple designs them, but TSMC in Taiwan builds them. What is TSMC? It's the chip maker behind Apple, Nvidia, AMD and even some Intel chips, and it never sells a chip under its own name. Send this to a friend who argues iPhone vs Android.\n\n#tsmc #iphone #semiconductor",
