@@ -188,7 +188,7 @@ test('home lists every reel as a thumbnail tile linking to its page', () => {
   const count = JSON.parse(h.match(/<script type="application\/json" id="reel-slugs">(.*?)<\/script>/s)[1]).length;
   assert.equal(tiles.length, count);
   assert.ok(grid.includes('href="/reels/bank-fraud-score/"'));
-  assert.ok(grid.includes('data-video="TTMgc-_iq3Q"') && grid.includes('i.ytimg.com/vi/TTMgc-_iq3Q/oardefault.jpg'));
+  assert.ok(grid.includes('data-video="TTMgc-_iq3Q"') && grid.includes('TTMgc-_iq3Q/oardefault.jpg'));
   assert.ok(!/<a class="tile[^>]*data-yt=/.test(grid), 'tiles never use data-yt');
   assert.ok(grid.includes('loading="lazy"'));
 });
@@ -236,4 +236,35 @@ test('watch dialog: links inside replace the history entry, page behind is locke
   assert.ok(css.includes('html:has(.watch[open])'), 'page behind does not scroll');
   const watch = css.match(/\n\.watch \{[^}]*\}/)[0];
   assert.ok(!watch.includes('100vw') && watch.includes('inset: 0'), watch);
+});
+test('fonts are served from the site, not Google, and the main one is preloaded', () => {
+  const h = site.read('index.html'), css = readFileSync('src/styles.css', 'utf8');
+  assert.ok(!h.includes('fonts.googleapis.com') && !h.includes('fonts.gstatic.com'));
+  assert.match(h, /<link rel="preload" href="\/fonts\/inter-latin\.woff2" as="font" type="font\/woff2" crossorigin>/);
+  assert.ok(site.has('fonts/inter-latin.woff2') && site.has('fonts/inter-latin-ext.woff2'));
+  assert.ok(css.includes("url('/fonts/inter-latin.woff2')") && css.includes('font-display: swap'));
+});
+test('tiles use small local thumbnails when present, YouTube otherwise, first two load first', async () => {
+  const { readdirSync } = await import('node:fs');
+  const local = new Set(readdirSync('data/thumbs').map(f => f.replace('.webp', '')));
+  assert.ok(local.size > 0, 'thumbnails generated');
+  const grid = site.read('index.html').match(/<section id="reels"[\s\S]*?<\/section>/)[0];
+  const tiles = grid.match(/<a class="tile[\s\S]*?<\/a>/g);
+  tiles.forEach((t, i) => {
+    const id = t.match(/data-video="([^"]+)"/)?.[1];
+    if (!id) return;
+    if (local.has(id)) {
+      assert.ok(t.includes(`src="/thumbs/${id}.webp"`), t);
+      assert.ok(site.has(`thumbs/${id}.webp`));
+      assert.ok(t.includes(`i.ytimg.com/vi/${id}/oardefault.jpg`), 'falls back to YouTube if the file fails');
+    } else assert.ok(t.includes(`src="https://i.ytimg.com/vi/${id}/oardefault.jpg"`), t);
+    assert.equal(t.includes('fetchpriority="high"'), i < 2, `tile ${i} priority`);
+  });
+});
+test('versioned CSS/JS, fonts and thumbnails get long browser caching', () => {
+  const v = JSON.parse(readFileSync('vercel.json', 'utf8'));
+  const rule = (path) => v.headers.find(h => new RegExp('^' + h.source.replace(/\(\.\*\)/g, '.*') + '$').test(path))?.headers.find(x => x.key === 'Cache-Control')?.value || '';
+  for (const p of ['/styles.css', '/app.js', '/fonts/inter-latin.woff2']) assert.match(rule(p), /max-age=31536000.*immutable/, p);
+  assert.match(rule('/thumbs/abc.webp'), /max-age=(\d{6,})/);
+  assert.match(rule('/search.json'), /max-age=3600/, 'search index stays short');
 });

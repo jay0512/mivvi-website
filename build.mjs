@@ -1,7 +1,7 @@
 // Builds the Mivvi site into dist/. No dependencies.
 //   node scripts/sync-youtube.mjs   pull new videos from YouTube (runs automatically when deployed)
 //   node build.mjs                  write every page
-import { writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, readFileSync } from 'node:fs';
+import { writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -92,9 +92,7 @@ ${alternates.map(a => `<link rel="alternate" hreflang="${a.lang}" href="${SITE}$
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ${extraMeta}
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&display=swap">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${asset('styles.css')}">
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
@@ -187,11 +185,14 @@ function player(r) {
 const platformButtons = () => PLATFORMS.map(p => `<a class="btn" href="${p.url}" rel="me noopener">${ICONS[p.icon]}${p.name}</a>`).join('');
 
 // ---------- Cards ----------
+const localThumbs = new Set(existsSync(join(root, 'data', 'thumbs')) ? readdirSync(join(root, 'data', 'thumbs')).map(f => f.replace(/\.webp$/, '')) : []);
+
 // Home grid tile: a real link to the reel page. app.js turns a tap into the watch dialog.
 function reelTile(r, i) {
-  const thumb = (q) => `https://i.ytimg.com/vi/${r.youtubeId}/${q}.jpg`;
+  const yt = (q) => `https://i.ytimg.com/vi/${r.youtubeId}/${q}.jpg`;
+  const local = r.youtubeId && localThumbs.has(r.youtubeId);
   const pic = r.youtubeId
-    ? `<img class="tile-img" src="${thumb('oardefault')}" width="720" height="1280" alt="" decoding="async"${i < 4 ? '' : ' loading="lazy"'} onerror="this.onerror=null;this.src='${thumb('hqdefault')}'">`
+    ? `<img class="tile-img" src="${local ? `/thumbs/${r.youtubeId}.webp` : yt('oardefault')}" width="360" height="640" alt="" decoding="async"${i < 2 ? ' fetchpriority="high"' : i < 4 ? '' : ' loading="lazy"'} onerror="this.onerror=null;this.src='${yt(local ? 'oardefault' : 'hqdefault')}'">`
     : `<span class="tile-char" aria-hidden="true">${charFor(r)}</span>`;
   return `<li><a class="tile ${posterColor(r)}" href="${url(r)}" data-tile data-title="${esc(r.title)}"${r.youtubeId ? ` data-video="${r.youtubeId}"` : ''}>
     ${pic}${r.seconds ? `<span class="tile-time">${r.seconds}s</span>` : ''}
@@ -848,6 +849,11 @@ write('sitemap.xml', sitemap());
 write('feed.xml', rss());
 write('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#FFC400"/><text x="27" y="46" text-anchor="middle" font-family="Inter, Arial Black, sans-serif" font-weight="900" font-size="44" fill="#1E1716">m</text><circle cx="51" cy="44" r="6" fill="#FF4D4D"/></svg>`);
 for (const f of ['styles.css', 'app.js', 'google8c20b52fca8d79f9.html']) copyFileSync(join(root, 'src', f), join(out, f));
+for (const [from, to] of [[join(root, 'src', 'fonts'), 'fonts'], [join(root, 'data', 'thumbs'), 'thumbs']]) {
+  if (!existsSync(from)) continue;
+  mkdirSync(join(out, to), { recursive: true });
+  for (const f of readdirSync(from)) copyFileSync(join(from, f), join(out, to, f));
+}
 if (existsSync(join(root, 'src/og.png'))) copyFileSync(join(root, 'src/og.png'), join(out, 'og.png'));
 
 const auto = reels.filter(r => !r.num).length;
