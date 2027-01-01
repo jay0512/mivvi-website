@@ -646,6 +646,23 @@ const blogPostingLd = (p) => ({
 
 const sourceItem = (x) => x.url ? `<a href="${esc(x.url)}" rel="noopener">${esc(x.name)}</a>` : esc(x.name);
 
+// Post body in the "guided steps" style: each ## section numbered, tips and warnings said by the crew.
+const topicChar = (topic) => ({ Computers: cast.chip, Phones: cast.phone, AI: cast.electron, Money: cast.phone }[topic] || cast.rice);
+const sayLabel = { tip: 'Quick tip', warning: 'Watch out' };
+function guidedBody(p) {
+  const say = p.html.replace(/<aside class="callout callout-(tip|warning)">([\s\S]*?)<\/aside>/g, (_, kind, inner) =>
+    `<aside class="callout callout-${kind} say"><div class="say-who" aria-hidden="true">${(kind === 'warning' ? cast.rice : topicChar(p.topic))()}</div><div class="say-words"><p class="say-label">${sayLabel[kind]}</p>${inner}</div></aside>`);
+  const parts = say.split(/(?=<h2 id=")/);
+  const intro = parts[0].startsWith('<h2') ? '' : parts.shift();
+  if (parts.length < 2) return say;
+  return (intro ? `<div class="post-intro">${intro}</div>` : '') + parts.map((s, i) =>
+    `<section class="step" style="--c: var(--${['teal', 'pink', 'yellow'][i % 3]})">\n<span class="step-num" aria-hidden="true">${i + 1}</span>\n<div class="step-text">${s}</div>\n</section>`).join('\n');
+}
+const stepBar = (p) => p.headings.length < 2 ? '' : `<nav class="steps" aria-label="In this post" data-steps>
+      <div class="wrap steps-row">${p.headings.map((x, i) => `<a href="#${esc(x.id)}"><span class="steps-n">${i + 1}</span><span class="steps-t">${esc(x.text)}</span></a>`).join('')}</div>
+      <span class="steps-bar" aria-hidden="true"><span></span></span>
+    </nav>`;
+
 function postPage(p) {
   const hub = hubOf(p);
   const crumbs = [['Mivvi', '/'], ['Blog', '/blog/'], ...(hub ? [[hub.title, hubUrl(hub)]] : []), [p.title, postUrl(p)]];
@@ -671,18 +688,26 @@ function postPage(p) {
       <p class="disclosure">Written by the Mivvi team with AI help.${p.sources.length ? ' Every fact is checked against the sources below.' : ''}</p>
     </div>
   </div>
+  ${stepBar(p)}
   <div class="reel-body">
     <div class="wrap post-layout">
-      <article class="post-body">${p.html}</article>
       ${p.forParents.length ? `<section class="parents" id="for-your-parents" aria-labelledby="fp-title">
         <h2 id="fp-title">${esc(p.boxTitle)}</h2>
         <ol>${p.forParents.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
-        <div class="share-row">
-          <button class="btn btn-ink" type="button" data-share-rules data-title="${esc(p.title)}">Send to your family</button>
-          <button class="text-btn" type="button" data-copy-rules>Copy the link</button>
-        </div>
-        <p class="share-status" aria-live="polite"></p>
       </section>` : ''}
+      <article class="post-body">${guidedBody(p)}</article>
+      <section class="post-end" aria-labelledby="end-title">
+        <div class="post-end-who" aria-hidden="true">${topicChar(p.topic)()}</div>
+        <div class="post-end-words">
+          <h2 id="end-title">That's it.</h2>
+          ${p.forParents.length ? `<p>Know someone who needs this? Send it to them.</p>
+          <div class="share-row">
+            <button class="btn btn-ink" type="button" data-share-rules data-title="${esc(p.title)}">Send to your family</button>
+            <button class="text-btn" type="button" data-copy-rules>Copy the link</button>
+          </div>
+          <p class="share-status" aria-live="polite"></p>` : '<p>Thanks for reading.</p>'}
+        </div>
+      </section>
       ${p.faq.length ? `<section class="qa flat" aria-labelledby="qa-title">
         <h2 id="qa-title">Quick answers</h2>
         ${p.faq.map((f, n) => `<div class="qa-item" id="q${n + 1}"><h3>${esc(f.q)}</h3><p class="qa-answer">${esc(f.a)}</p></div>`).join('')}

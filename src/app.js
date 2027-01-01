@@ -194,10 +194,10 @@
 
 // Blog: "Send to your family" shares the title, the rules and the link.
 (() => {
-  const box = document.querySelector('.parents');
-  if (!box) return;
-  const status = box.querySelector('.share-status');
-  const send = box.querySelector('[data-share-rules]');
+  const box = document.querySelector('.parents'), end = document.querySelector('.post-end');
+  if (!box || !end) return;
+  const status = end.querySelector('.share-status');
+  const send = end.querySelector('[data-share-rules]');
   const pageUrl = location.origin + location.pathname;
   const rules = [...box.querySelectorAll('li')].map((li, i) => `${i + 1}. ${li.textContent.trim()}`);
   const text = `${send.dataset.title}\n\n${rules.join('\n')}\n\n${pageUrl}`;
@@ -209,7 +209,7 @@
     catch (e) { if (e.name !== 'AbortError') whatsapp(); }  // AbortError = they closed the share sheet
   });
 
-  box.querySelector('[data-copy-rules]')?.addEventListener('click', async () => {
+  end.querySelector('[data-copy-rules]')?.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(pageUrl); status.textContent = 'Link copied. Paste it into a message to your family.'; }
     catch { status.textContent = `Copy this link: ${pageUrl}`; }
   });

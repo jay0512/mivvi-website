@@ -29,3 +29,15 @@ Yes. **Hang up** and call back.
 :::prompt
 Explain these terms simply.
 :::
+
+## Tom & Jerry's plan
+
+Call back.
+
+:::tip
+Save the number.
+:::
+
+:::warning
+Never send money.
+:::

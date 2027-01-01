@@ -151,11 +151,36 @@ test('home shows the latest guides instead of the Ask box', () => {
   assert.ok((sec[0].match(/<li>/g) || []).length <= 3);
   assert.ok(h.indexOf('id="reels"') < h.indexOf('latest-guides'), 'reel grid comes before the blog');
 });
-test('blog post starts with the article; checklist and share come after it, no contents menu', () => {
+test('post: short checklist first (no buttons), article next, share at the end', () => {
   const h = site.read('blog/full-post/index.html');
-  const body = h.indexOf('<article class="post-body">'), box = h.indexOf('id="for-your-parents"');
-  assert.ok(body > 0 && box > body, 'checklist box after the article');
+  const box = h.indexOf('id="for-your-parents"'), body = h.indexOf('<article class="post-body">'), end = h.indexOf('<section class="post-end"');
+  assert.ok(box > 0 && body > box && end > body, 'checklist, then article, then closing card');
+  const boxHtml = h.slice(box, h.indexOf('</section>', box));
+  assert.ok(!boxHtml.includes('data-share-rules'), 'no share buttons in the top box');
+  assert.ok(h.slice(end).includes('data-share-rules') && h.slice(end).includes('data-copy-rules'), 'share buttons in the closing card');
   assert.ok(!h.includes('class="toc"'), 'no contents menu');
+});
+test('post: step bar has one chip per heading, sections are numbered', () => {
+  const h = site.read('blog/full-post/index.html');
+  const nav = h.match(/<nav class="steps"[^>]*data-steps[^>]*>([\s\S]*?)<\/nav>/);
+  assert.ok(nav, 'step bar');
+  const chips = [...nav[1].matchAll(/<a href="#([^"]+)"/g)].map(m => m[1]);
+  assert.deepEqual(chips, ['can-scammers-copy-a-voice', 'tom-jerrys-plan']);
+  assert.ok(nav[1].includes('Tom &amp; Jerry&#39;s plan') || nav[1].includes("Tom &amp; Jerry's plan"), 'label escaped once');
+  assert.ok(!nav[1].includes('&amp;amp;'), 'not double-escaped');
+  const nums = [...h.matchAll(/<section class="step"[^>]*>\s*<span class="step-num"[^>]*>(\d+)<\/span>/g)].map(m => m[1]);
+  assert.deepEqual(nums, ['1', '2']);
+});
+test('post: tips are said by the topic character, warnings by the rice', () => {
+  const h = site.read('blog/full-post/index.html');
+  const tip = h.match(/<aside class="callout callout-tip say">([\s\S]*?)<\/aside>/);
+  const warn = h.match(/<aside class="callout callout-warning say">([\s\S]*?)<\/aside>/);
+  assert.ok(tip && tip[1].includes('char-electron') && tip[1].includes('Save the number.'), 'AI post tip from the electron');
+  assert.ok(warn && warn[1].includes('char-rice') && warn[1].includes('Never send money.'), 'warning from the rice');
+});
+test('post without headings has no step bar or numbered sections', () => {
+  const h = site.read('blog/minimal-post/index.html');
+  assert.ok(!h.includes('class="steps"') && !h.includes('class="step"'));
 });
 test('reel poster shows the video thumbnail when the reel is on YouTube', () => {
   const h = site.read('reels/bank-fraud-score/index.html');
