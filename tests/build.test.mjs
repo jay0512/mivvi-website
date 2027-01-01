@@ -212,3 +212,8 @@ test('home order: intro, reels, blog, how we make them, follow', () => {
   assert.deepEqual([...at].sort((a, b) => a - b), at);
   assert.ok(h.includes('AI voice and animation'), 'AI disclosure kept');
 });
+test('stylesheet styles the tiles and dialog and drops flip-card and quiz rules', () => {
+  const css = readFileSync('src/styles.css', 'utf8');
+  for (const s of ['.tiles', '.tile-hook', '.tile-time', '.watch::backdrop', '.hero-compact']) assert.ok(css.includes(s), s);
+  for (const s of ['.card-front', '.card-back', '.quiz', '.featured']) assert.ok(!css.includes(s), `no ${s}`);
+});
