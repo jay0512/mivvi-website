@@ -288,3 +288,8 @@ test('watch dialog opens before the video frame is added, so YouTube sizes the p
   const open = js.slice(js.indexOf('const open = (tile)'));
   assert.ok(open.indexOf('showModal()') < open.indexOf("createElement('iframe')"));
 });
+test('every reel on YouTube is linked by its video ID, not guessed from wording', () => {
+  const out = mkdtempSync(join(tmpdir(), 'mivvi-dist-'));
+  const log = execFileSync('node', ['build.mjs'], { env: { ...process.env, OUT_DIR: out }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  assert.ok(!log.includes('Matched reel'), log);
+});
