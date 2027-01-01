@@ -229,3 +229,11 @@ test('tiles with a real video thumbnail come before the Instagram-only ones', ()
   const firstOff = hasVideo.indexOf(false);
   assert.ok(firstOff > 0 && hasVideo.slice(firstOff).every(v => !v), hasVideo.join());
 });
+test('watch dialog: links inside replace the history entry, page behind is locked, full width without the scrollbar', () => {
+  const js = readFileSync('src/app.js', 'utf8'), css = readFileSync('src/styles.css', 'utf8');
+  assert.ok(js.includes('location.replace'), 'Read the story / Instagram replace the watch entry');
+  assert.ok(js.includes('Find it on Instagram') && !js.includes('Watch it on Instagram'), 'button opens the profile, so it says Find');
+  assert.ok(css.includes('html:has(.watch[open])'), 'page behind does not scroll');
+  const watch = css.match(/\n\.watch \{[^}]*\}/)[0];
+  assert.ok(!watch.includes('100vw') && watch.includes('inset: 0'), watch);
+});

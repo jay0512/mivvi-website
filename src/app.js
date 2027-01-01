@@ -44,7 +44,7 @@
         stage.append(p);
         if (igHref) {
           const a = document.createElement('a');
-          a.className = 'btn'; a.href = igHref; a.rel = 'noopener'; a.textContent = 'Watch it on Instagram';
+          a.className = 'btn'; a.href = igHref; a.rel = 'noopener'; a.textContent = 'Find it on Instagram';
           stage.append(a);
         }
       }
@@ -76,7 +76,14 @@
       open(all[(all.indexOf(current) + 1) % all.length]);
     });
     watch.querySelector('[data-watch-close]').addEventListener('click', () => watch.close());
-    watch.addEventListener('click', (e) => { if (e.target === watch) watch.close(); });
+    // Leaving from inside the player: swap the player's history entry for the new page, so Back goes straight home.
+    watch.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href]');
+      if (!link || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      pushed = false;
+      location.replace(link.href);
+    });
   }
 
   // Surprise me: open a random reel page (never the one you're on).
