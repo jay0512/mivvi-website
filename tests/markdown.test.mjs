@@ -64,3 +64,8 @@ test('stat block renders a number panel', () => {
   assert.ok(html.includes('<aside class="stat"><p class="stat-num">70%</p><p>Charge it first.</p></aside>'), html);
   assert.ok(!renderMarkdown(':::stat\nNo number.\n:::').html.includes('class="stat"'));
 });
+test('a ## inside a tip or quote is not a section heading', () => {
+  const r = renderMarkdown(':::tip\n## Inside tip\nText.\n:::\n\n> ## Quoted\n\n## Real');
+  assert.deepEqual(r.headings.map(h => h.id), ['real']);
+  assert.equal((r.html.match(/<h2 /g) || []).length, 1, r.html);
+});

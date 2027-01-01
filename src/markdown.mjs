@@ -36,7 +36,7 @@ export function renderMarkdown(src) {
     return n === 1 ? base : `${base}-${n}`;
   };
 
-  function blocks(text) {
+  function blocks(text, nested = false) {
     const lines = text.replace(/\r\n?/g, '\n').split('\n');
     const out = [];
     let para = [];
@@ -58,19 +58,20 @@ export function renderMarkdown(src) {
         flush();
         const inner = [];
         while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i]);
-        out.push(`<aside class="callout callout-${m[1]}">${blocks(inner.join('\n'))}</aside>`);
+        out.push(`<aside class="callout callout-${m[1]}">${blocks(inner.join('\n'), true)}</aside>`);
         continue;
       }
       if ((m = line.match(/^:::stat\s+(\S.*)$/))) {
         flush();
         const inner = [];
         while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i]);
-        out.push(`<aside class="stat"><p class="stat-num">${inline(m[1].trim())}</p>${blocks(inner.join('\n'))}</aside>`);
+        out.push(`<aside class="stat"><p class="stat-num">${inline(m[1].trim())}</p>${blocks(inner.join('\n'), true)}</aside>`);
         continue;
       }
       if ((m = line.match(/^(#{2,3})\s+(.+)$/))) {
         flush();
-        const level = m[1].length, body = m[2].trim(), id = uniqueId(body);
+        // A ## inside a callout or quote is a small heading there, not a section of the post.
+        const level = nested ? 3 : m[1].length, body = m[2].trim(), id = uniqueId(body);
         if (level === 2) headings.push({ id, text: unescapeHtml(body) });
         out.push(`<h${level} id="${id}">${inline(body)}</h${level}>`);
         continue;
@@ -94,7 +95,7 @@ export function renderMarkdown(src) {
         const quote = [];
         for (; i < lines.length && lines[i].trim().startsWith('&gt;'); i++) quote.push(lines[i].trim().replace(/^&gt;\s?/, ''));
         i--;
-        out.push(`<blockquote>${blocks(quote.join('\n'))}</blockquote>`);
+        out.push(`<blockquote>${blocks(quote.join('\n'), true)}</blockquote>`);
         continue;
       }
       para.push(line);

@@ -153,7 +153,7 @@ test('home shows the latest guides instead of the Ask box', () => {
 });
 test('post: short checklist first (no buttons), article next, share at the end', () => {
   const h = site.read('blog/full-post/index.html');
-  const box = h.indexOf('id="for-your-parents"'), body = h.indexOf('<article class="post-body">'), end = h.indexOf('<section class="post-end"');
+  const box = h.indexOf('id="for-your-parents"'), body = h.indexOf('<article class="post-body'), end = h.indexOf('<section class="post-end"');
   assert.ok(box > 0 && body > box && end > body, 'checklist, then article, then closing card');
   const boxHtml = h.slice(box, h.indexOf('</section>', box));
   assert.ok(!boxHtml.includes('data-share-rules'), 'no share buttons in the top box');
@@ -327,4 +327,15 @@ test('guided post CSS and step bar script', () => {
   assert.match(print.slice(0, print.indexOf('\n}')), /\.steps/, 'step bar hidden in print');
   assert.ok(js.includes('[data-steps]'), 'script hooks the step bar');
   assert.match(css, /prefers-reduced-motion[\s\S]*scroll-behavior/, 'smooth scroll off for reduced motion');
+});
+test('wide section spacing only on guided posts; print keeps stat links; anchors clear the step bar', () => {
+  const css = readFileSync('src/styles.css', 'utf8');
+  assert.ok(!/\n\.post-body \{ gap: clamp/.test(css), 'plain .post-body keeps its paragraph gap');
+  assert.match(css, /\.post-body\.guided \{[^}]*gap: clamp/);
+  assert.ok(site.read('blog/full-post/index.html').includes('<article class="post-body guided">'));
+  assert.ok(site.read('blog/ai-safety/index.html').includes('class="post-body hub-intro"'));
+  assert.ok(!site.read('blog/minimal-post/index.html').includes('post-body guided'));
+  const print = css.slice(css.indexOf('@media print'));
+  assert.match(print.slice(0, print.indexOf('\n}')), /\.stat a \{ color: #000/);
+  assert.match(css, /html:has\(\.steps\) \{ scroll-padding-top/);
 });

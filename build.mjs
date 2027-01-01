@@ -695,7 +695,7 @@ function postPage(p) {
         <h2 id="fp-title">${esc(p.boxTitle)}</h2>
         <ol>${p.forParents.map(x => `<li>${esc(x)}</li>`).join('')}</ol>
       </section>` : ''}
-      <article class="post-body">${guidedBody(p)}</article>
+      <article class="post-body${p.headings.length >= 2 ? ' guided' : ''}">${guidedBody(p)}</article>
       <section class="post-end" aria-labelledby="end-title">
         <div class="post-end-who" aria-hidden="true">${topicChar(p.topic)()}</div>
         <div class="post-end-words">

@@ -420,7 +420,8 @@ a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
 .steps-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; }
 .steps-bar span { display: block; height: 100%; width: 0; background: var(--ink); }
 .steps ~ .reel-body .post-body h2 { scroll-margin-top: 90px; }
-.post-body { gap: clamp(32px, 5vw, 48px); }
+.post-body.guided { gap: clamp(32px, 5vw, 48px); }
+html:has(.steps) { scroll-padding-top: 90px; }
 .post-intro { display: grid; gap: 1.1em; font-size: 1.2rem; }
 .post-intro > p:last-child { font-weight: 800; font-size: 1.3rem; line-height: 1.4; }
 .step { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 18px; align-items: start; padding-block: 0; }
@@ -484,6 +485,7 @@ a.chip-btn { display: inline-flex; align-items: center; text-decoration: none; }
   .say-words::before { display: none; }
   .stat { background: #fff; color: #000; border: 2px solid #000; }
   .stat-num { color: #000; }
+  .stat a { color: #000; }
   a { color: #000; }
   .post-body a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; font-size: .85em; word-break: break-all; }
 }
