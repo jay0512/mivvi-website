@@ -283,3 +283,8 @@ test('watch player video is sized by the space it has, so it never spills past t
   assert.ok(stage.includes('display: flex') && stage.includes('min-height: 0') && stage.includes('overflow: hidden'), stage);
   assert.ok(frame.includes('width: auto') && frame.includes('height: 100%') && frame.includes('aspect-ratio: 9 / 16'), frame);
 });
+test('watch dialog opens before the video frame is added, so YouTube sizes the player correctly', () => {
+  const js = readFileSync('src/app.js', 'utf8');
+  const open = js.slice(js.indexOf('const open = (tile)'));
+  assert.ok(open.indexOf('showModal()') < open.indexOf("createElement('iframe')"));
+});

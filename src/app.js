@@ -28,6 +28,12 @@
 
     const open = (tile) => {
       current = tile;
+      // Open first: YouTube sizes its player when the frame loads, so the frame must already have its real size.
+      if (!watch.open) {
+        watch.showModal();
+        history.pushState({ watch: 1 }, '');
+        pushed = true; // so the phone's back button closes the player instead of leaving
+      }
       stage.replaceChildren();
       if (tile.dataset.video) {
         const frame = document.createElement('iframe');
@@ -50,11 +56,6 @@
       }
       title.textContent = tile.dataset.title || '';
       story.href = tile.getAttribute('href');
-      if (!watch.open) {
-        watch.showModal();
-        history.pushState({ watch: 1 }, '');
-        pushed = true; // so the phone's back button closes the player instead of leaving
-      }
     };
 
     // However it closes (X, Esc, backdrop, back button), clean up here.
