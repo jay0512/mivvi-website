@@ -2,6 +2,13 @@
   "channelId": "UClQm1HzcasBuNWKW66eQZOg",
   "videos": [
     {
+      "id": "RzEU8NikwhE",
+      "title": "Who really makes iPhone chips? Not Apple",
+      "description": "Who makes iPhone chips? Apple designs them, but TSMC in Taiwan builds them. What is TSMC? It's the chip maker behind Apple, Nvidia, AMD and even some Intel chips, and it never sells a chip under its own name. Send this to a friend who argues iPhone vs Android.\n\n#tsmc #iphone #semiconductor",
+      "published": "2027-01-01T00:00:25+00:00",
+      "slug": "who-really-makes-iphone-chips-not-apple"
+    },
+    {
       "id": "hlui6fDTeHE",
       "title": "Why AI needs so many GPUs, explained simply",
       "description": "AI turns your words into tokens, tokens into numbers, and then multiplies those numbers billions of times to pick the next word. A GPU has thousands of simple workers who do that at the same time. By hand, one word would take you about 200 years. #gpu #ai #howaiworks\n\nSubscribe to Mivvi for everyday things, explained simply.",
