@@ -33,7 +33,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 20 | Why does your voice sound weird on recordings? | You normally hear yourself through your skull bones | Everyday | | published: /blog/voice-sounds-weird-on-recordings/ |
 | 21 | Why do your fingers wrinkle in water? | Your nerves do it on purpose, possibly for grip | Everyday | | published: /blog/fingers-wrinkle-in-water/ |
 | 22 | Is cracking your knuckles bad for you? | One doctor cracked one hand for decades to find out | Everyday | | published: /blog/is-cracking-knuckles-bad-for-you/ |
-| 23 | Why do you jerk awake just as you fall asleep? | A "hypnic jerk", and most people get them | Everyday | | todo |
+| 23 | Why do you jerk awake just as you fall asleep? | A "hypnic jerk", and most people get them | Everyday | | published: /blog/hypnic-jerk-falling-asleep/ |
 | 24 | Why do mosquitoes bite some people more? | Your skin's smell (2022 Rockefeller study) | Everyday | | todo |
 | 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | todo |
 | 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | todo |
