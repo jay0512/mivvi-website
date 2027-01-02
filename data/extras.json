@@ -989,6 +989,121 @@
           "a": "No. Those months already existed, called Quintilis (fifth) and Sextilis (sixth). They were renamed July and August to honor Julius Caesar and Augustus. The emperor Domitian also renamed September after himself, but it was changed back after he was killed."
         }
       ]
+    },
+    {
+      "num": "13",
+      "slug": "is-expensive-gas-really-better",
+      "title": "Is expensive gas really better?",
+      "hook": "The fancy gas and the cheap gas might come out of the same pipe.",
+      "description": "Gas from different brands often shares the same pipes. The real difference is a small splash of cleaning additive, and some cheap gas has the extra too. Look for the Top Tier sign.",
+      "topic": "Everyday",
+      "seconds": 51,
+      "youtubeId": "kC_PpRYyBeU",
+      "script": [
+        {
+          "t": "0:00",
+          "text": "The fancy gas and the cheap gas might come out of the same pipe."
+        },
+        {
+          "t": "0:03",
+          "speaker": "Fancy",
+          "text": "Excuse me?!"
+        },
+        {
+          "t": "0:04",
+          "speaker": "Budget",
+          "text": "Hi, cousin!"
+        },
+        {
+          "t": "0:06",
+          "text": "Gas from different companies often shares one long pipe, and some of it even mixes on the way."
+        },
+        {
+          "t": "0:11",
+          "text": "It has no brand yet. It's just... gas."
+        },
+        {
+          "t": "0:14",
+          "speaker": "Budget",
+          "text": "So why do you cost more?"
+        },
+        {
+          "t": "0:15",
+          "speaker": "Fancy",
+          "text": "I have... a secret."
+        },
+        {
+          "t": "0:18",
+          "text": "He does. When the truck fills up, each brand adds its own little splash."
+        },
+        {
+          "t": "0:22",
+          "speaker": "Budget",
+          "text": "A splash of what?"
+        },
+        {
+          "t": "0:23",
+          "speaker": "Fancy",
+          "text": "It's... soap."
+        },
+        {
+          "t": "0:26",
+          "text": "Sort of. Gas leaves sticky gunk in your engine, and this helps wash it off."
+        },
+        {
+          "t": "0:30",
+          "text": "Every station must use a little. Some add extra."
+        },
+        {
+          "t": "0:33",
+          "text": "In one test, gas without the extra left nineteen times more gunk."
+        },
+        {
+          "t": "0:37",
+          "speaker": "Fancy",
+          "text": "Ha! You get what you pay for!"
+        },
+        {
+          "t": "0:40",
+          "speaker": "Budget",
+          "text": "Um... I have the extra soap too."
+        },
+        {
+          "t": "0:43",
+          "text": "Yep. Some cheap gas has it. Even Costco's."
+        },
+        {
+          "t": "0:46",
+          "text": "So don't trust the price. Look for this sign: Top Tier."
+        },
+        {
+          "t": "0:49",
+          "text": "Does your gas station have it?"
+        }
+      ],
+      "goodToKnow": "This is about gas in the US, comparing the same grade (regular with regular). The \"nineteen times\" comes from a 2016 AAA lab test, and it measured deposits on the engine's intake valves after 4,000 simulated miles, not how long engines last. The \"soap\" is really a detergent additive. Every US station must use a minimum amount, and Top Tier gas has more.",
+      "sources": [
+        "US Energy Information Administration, Where our gasoline comes from",
+        "NACS, How branded gasoline stations work",
+        "AAA, Not all gasoline is created equal (2016)",
+        "AAA, Fuel quality full report (2016)",
+        "Costco, Kirkland Signature gasoline",
+        "TOP TIER, history and station finder"
+      ],
+      "faq": [
+        {
+          "q": "Do expensive gas and cheap gas come from the same place?",
+          "a": "Often, yes. The US Energy Information Administration says gas from different refineries is often sent through shared pipelines in batches, with some mixing on the way. According to the trade group NACS, gas doesn't become a specific brand until it's delivered to the station. The main difference between brands is the small amount of additives each one blends in before delivery."
+        },
+        {
+          "q": "Is cheap gas bad for your car?",
+          "a": "Not necessarily. All gas sold in the US must contain a minimum amount of cleaning detergent. What matters more is whether it's Top Tier, a standard with extra detergent. In a 2016 AAA test, gas that wasn't Top Tier left about 19 times more intake-valve deposits after 4,000 simulated miles. Some cheap gas, such as Costco's, is Top Tier."
+        },
+        {
+          "q": "How do I know if my gas station is Top Tier?",
+          "a": "Look for the Top Tier sign at the pump, or check the brand in the station finder on toptiergas.com. Among Top Tier stations, you can simply pick the cheaper one, and use the grade your car's manual asks for."
+        }
+      ]
     }
   ]
 }
