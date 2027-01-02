@@ -60,7 +60,7 @@ Jay approved publishing all 10 one by one, each with a diagram. #34 first (Quitt
 | 40 | Should you put a wet phone in rice? | Apple says don't, and says what to do instead | Phones | | published: /blog/wet-phone-in-rice/ |
 | 41 | Does hot water freeze faster than cold? | A real, disputed effect that began with a student's question in the 1960s | Everyday | | published: /blog/does-hot-water-freeze-faster/ |
 | 42 | Why is ice so slippery, especially near 32°F? | Scientists still argue about why ice is slippery at all | Everyday | | published: /blog/why-is-ice-slippery/ |
-| 43 | What causes brain freeze, and how do you stop it? | A blood-vessel reaction in your mouth, not your brain | Everyday | | planned |
+| 43 | What causes brain freeze, and how do you stop it? | A blood-vessel reaction in your mouth, not your brain | Everyday | | published: /blog/what-causes-brain-freeze/ |
 
 ## How each post is written
 

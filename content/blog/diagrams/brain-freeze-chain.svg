@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 582" role="img" aria-labelledby="brain-freeze-chain-t brain-freeze-chain-d" font-weight="700" fill="#1E1716">
+<title id="brain-freeze-chain-t">How brain freeze happens</title>
+<desc id="brain-freeze-chain-d">Four steps. One: very cold food, drink or air touches the roof of your mouth. Two: blood vessels widen, and an artery at the front of the brain fills with blood. Three: pain shows up in your forehead or temples, through the trigeminal nerve. Four: warm the spot by pressing your tongue to the roof of your mouth or sipping a lukewarm drink. The pain usually fades in a few seconds to 2 minutes.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">How brain freeze happens</text>
+<rect x="40" y="70" width="640" height="92" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="116.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="125.0" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="108" font-size="22" text-anchor="start" font-weight="900">Very cold food, drink or air</text>
+<text x="124" y="140" font-size="20" text-anchor="start" font-weight="700">touches the roof of your mouth.</text>
+<line x1="360" y1="164" x2="360.0" y2="168.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,186 L349.0,168.0 L371.0,168.0 z" fill="#1E1716"/>
+<rect x="40" y="188" width="640" height="92" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="234.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="243.0" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="226" font-size="22" text-anchor="start" font-weight="900">Blood vessels widen.</text>
+<text x="124" y="258" font-size="20" text-anchor="start" font-weight="700">An artery at the front of the brain fills up.</text>
+<line x1="360" y1="282" x2="360.0" y2="286.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,304 L349.0,286.0 L371.0,286.0 z" fill="#1E1716"/>
+<rect x="40" y="306" width="640" height="92" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="352.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="361.0" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="344" font-size="22" text-anchor="start" font-weight="900">Pain shows up in your forehead</text>
+<text x="124" y="376" font-size="20" text-anchor="start" font-weight="700">or temples, through the trigeminal nerve.</text>
+<line x1="360" y1="400" x2="360.0" y2="404.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,422 L349.0,404.0 L371.0,404.0 z" fill="#1E1716"/>
+<rect x="40" y="424" width="640" height="92" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="470.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="479.0" font-size="24" text-anchor="middle" font-weight="900">4</text>
+<text x="124" y="462" font-size="22" text-anchor="start" font-weight="900">Warm the spot: press your tongue up</text>
+<text x="124" y="494" font-size="20" text-anchor="start" font-weight="700">or sip a lukewarm drink.</text>
+<text x="40" y="558" font-size="20" text-anchor="start" font-weight="800">The pain usually fades in a few seconds to 2 minutes.</text>
+</svg>
