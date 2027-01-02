@@ -51,6 +51,10 @@ That doesn't mean there's no protection. The code your card sends with each tap 
 
 Your card's chip creates a one-time code for that payment and sends it to the reader along with your account details. [EMVCo](https://www.emvco.com/emv-technologies/contactless/), the industry group that writes the standards for chip cards, says "a one-time use security code is generated for every transaction to safeguard against fraud." The technical name for it is a cryptogram. Think of it as a ticket that's torn up the moment it's used.
 
+:::diagram tap-vs-swipe
+A stripe gives the same data every time. A tap sends a new code for each payment, so copying it is useless.
+:::
+
 [Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) the code is made "every time a contactless card or payment-enabled mobile/wearable device is used", and that it's "different than the code encoded on the magnetic stripe."
 
 A few other details from Visa:

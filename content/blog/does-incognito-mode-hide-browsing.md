@@ -54,6 +54,10 @@ One catch in Chrome: [you must close all Incognito windows](https://support.goog
 
 The websites you visit, and whoever runs the network you're on. Google's help page puts it plainly: Incognito "doesn't make you invisible." It says the sites you visit and "organizations that manage your network, like your school, employer, or internet service provider" may be able to observe your activity.
 
+:::diagram incognito-who-sees
+Private mode hides your browsing from people who share your device, not from websites or your network.
+:::
+
 Google itself is on that list. Its [help page on private browsing](https://support.google.com/chrome/answer/9845881) says Incognito "won't change how data is collected by the websites you visit and the services they use, including Google." It adds that websites that use Google services share information about your activity on their sites with Google.
 
 The [FTC](https://consumer.ftc.gov/articles/how-protect-your-privacy-online) says the same about private modes in general: they delete your browsing history after the session, "but it doesn't block websites from seeing your online activity."

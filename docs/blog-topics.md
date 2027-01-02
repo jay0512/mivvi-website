@@ -83,13 +83,13 @@ One diagram per post, drawn only from what the post says, plus a 1200px PNG for 
 | 3 Phones | how-shazam-recognizes-songs | Song to fingerprint to match | done |
 | 3 Phones | airplane-mode-why-airlines-still-ask | Phone searching for towers from the sky | done |
 | 3 Phones | before-you-sell-your-old-phone | The order of the steps | done |
-| 4 Money & safety | tap-to-pay-without-pin-safe | Card number vs. the stand-in number the shop sees | todo |
-| 4 Money & safety | qr-code-scan-when-damaged | Built-in spare data, and a fake sticker over a real code | todo |
-| 4 Money & safety | does-incognito-mode-hide-browsing | Who can still see what | todo |
-| 4 Money & safety | captcha-traffic-lights-crosswalks | What the test checks besides the pictures | todo |
-| 4 Money & safety | key-fob-range-hold-to-chin | Your head helping the fob reach farther | todo |
-| 4 Money & safety | is-cheap-gas-worse | Top Tier: what the extra additives do | todo |
-| 4 Money & safety | protect-parents-ai-voice-scams | The call: hang up, call back, ask the code word | todo |
+| 4 Money & safety | tap-to-pay-without-pin-safe | Card number vs. the stand-in number the shop sees | done |
+| 4 Money & safety | qr-code-scan-when-damaged | Built-in spare data, and a fake sticker over a real code | done |
+| 4 Money & safety | does-incognito-mode-hide-browsing | Who can still see what | done |
+| 4 Money & safety | captcha-traffic-lights-crosswalks | What the test checks besides the pictures | done |
+| 4 Money & safety | key-fob-range-hold-to-chin | Your head helping the fob reach farther | done |
+| 4 Money & safety | is-cheap-gas-worse | Top Tier: what the extra additives do | done |
+| 4 Money & safety | protect-parents-ai-voice-scams | The call: hang up, call back, ask the code word | done |
 | 5 AI & more | should-you-let-ai-shop-for-you | What the AI does vs. what you do | todo |
 | 5 AI & more | ai-toys-for-kids-what-to-check | Where a toy's words go | todo |
 | 5 AI & more | chatgpt-blood-test-report | What to cover before sharing a report | todo |

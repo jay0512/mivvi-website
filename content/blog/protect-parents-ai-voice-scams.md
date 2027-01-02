@@ -70,6 +70,10 @@ The number on the screen can be faked too. The US Federal Communications Commiss
 
 Hang up, and call the person back on the number already saved in the phone. This is the FTC's main advice, and it works because a scammer can copy a voice but can't answer your child's real phone.
 
+:::diagram voice-scam-steps
+A scammer can copy a voice but can't answer your child's real phone. Hang up and call back.
+:::
+
 1. **Stay calm and end the call.** It's fine to say "I'll call you right back."
 2. **Call back on the saved number.** Not a number the caller gives you.
 3. **Can't reach them?** Call someone else who would know: a spouse, a sibling, a friend.

@@ -51,6 +51,10 @@ An engineering simulation found the same thing. A team using electromagnetic sim
 
 Your head is mostly water, and water conducts electricity, so pressed against the key it acts like part of the antenna. Dr Ziri-Castro explains it this way: "The human head acts an antenna because you are basically building a capacitor with the water content inside your head."
 
+:::diagram key-fob-head
+Pressed to your chin, the key couples its signal to your head, which helps send it on.
+:::
+
 A capacitor is two conductors close together with a thin gap between them. Here, the key's antenna is one side and the water in your head is the other. The radio signal crosses that gap, and your head, which is far bigger than the key, helps send it on.
 
 The simulation on the [Simcenter blog](https://blogs.sw.siemens.com/simcenter/digital-debunking-using-your-head-to-extend-your-car-remote-range/) puts it the same way: "You capacitively couple the signal to your head, which is filled with fluids that act as a conductor for the signal." It also found the body made the signal "more directive." Instead of spreading evenly in every direction, more of it went forward toward the car.

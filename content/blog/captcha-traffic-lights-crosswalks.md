@@ -78,6 +78,10 @@ By 2014, Google said [its own software could read](https://security.googleblog.c
 
 Mostly how you behaved before you clicked it. Google says the checkbox uses an "Advanced Risk Analysis" system that looks at your "entire engagement with the CAPTCHA—before, during, and after", [according to its 2014 announcement](https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html). If it's confident you're human, you're through. If it "can't confidently predict" that, you get a puzzle.
 
+:::diagram captcha-checks
+The click is the last step. Most of the check happens before it, from how you use the page.
+:::
+
 Google's [developer page](https://developers.google.com/recaptcha/docs/versions) says the checkbox will "either pass the user immediately" or challenge them. Other versions skip the checkbox:
 
 - **Invisible reCAPTCHA:** runs when you press one of the site's own buttons, such as submit. By default, "only the most suspicious traffic will be prompted to solve a captcha."

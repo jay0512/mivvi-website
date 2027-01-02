@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="gas-top-tier-t gas-top-tier-d" font-weight="700" fill="#1E1716">
+<title id="gas-top-tier-t">Is cheap gas worse? What makes brands differ</title>
+<desc id="gas-top-tier-d">Gas from different refineries is sent through shared pipelines where batches mix, and each brand adds its own additives at the end. In AAA's 2016 test, after 4,000 test miles, gas that wasn't Top Tier left about 19 times more intake-valve deposits than Top Tier gas. Top Tier means more detergent than the legal minimum. Price doesn't tell you; look for the Top Tier sign.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Same gas, different additives</text>
+<rect x="40" y="80" width="200" height="110" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="140" y="130" font-size="22" text-anchor="middle" font-weight="900">Refinery</text>
+<text x="140" y="160" font-size="18" text-anchor="middle" font-weight="700">batches mix</text>
+<line x1="244" y1="135" x2="282.0" y2="135.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M300,135 L282.0,146.0 L282.0,124.0 z" fill="#1E1716"/>
+<rect x="304" y="80" width="170" height="110" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="389" y="130" font-size="21" text-anchor="middle" font-weight="900">Shared</text>
+<text x="389" y="158" font-size="21" text-anchor="middle" font-weight="900">pipelines</text>
+<line x1="478" y1="135" x2="512.0" y2="135.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M530,135 L512.0,146.0 L512.0,124.0 z" fill="#1E1716"/>
+<rect x="534" y="80" width="146" height="110" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="607" y="122" font-size="18" text-anchor="middle" font-weight="900">Each brand</text>
+<text x="607" y="148" font-size="18" text-anchor="middle" font-weight="800">adds its own</text>
+<text x="607" y="172" font-size="18" text-anchor="middle" font-weight="800">additives</text>
+<text x="40" y="244" font-size="20" text-anchor="start" font-weight="900">Intake-valve deposits after 4,000 test miles (AAA, 2016)</text>
+<rect x="40" y="264" width="30" height="50" rx="6" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="84" y="298" font-size="21" text-anchor="start" font-weight="900">Top Tier gas</text>
+<rect x="40" y="330" width="570" height="50" rx="6" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="58" y="364" font-size="21" text-anchor="start" font-weight="900">Gas that wasn't Top Tier: about 19 times more</text>
+<rect x="40" y="404" width="640" height="96" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="440" font-size="21" text-anchor="start" font-weight="900">Top Tier = more detergent than the legal minimum.</text>
+<text x="64" y="472" font-size="21" text-anchor="start" font-weight="800">Price doesn't tell you. Look for the Top Tier sign.</text>
+</svg>

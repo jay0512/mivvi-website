@@ -568,3 +568,120 @@ b.append(box(40,end+24,640,66,RED)); b.append(T(64,end+66,'Never give a buyer a 
 svg('sell-phone-steps',720,end+110,'Steps before you sell your old phone',
  'Six steps in order: keep the old phone for a few days; check everything arrived on the new one; move login codes and WhatsApp chats yourself; sign out of your Apple or Google account; erase it from Settings; take out the SIM and any memory card. And never give a buyer a code texted to your phone.','\n'.join(b))
 print('batch 3 done')
+
+# ---------- Batch 4: money and safety ----------
+# 1. Tap to pay
+b=[T(40,44,'Swipe vs. tap',26,weight=900)]
+def card(x,y,fill):
+    return f'<rect x="{x}" y="{y}" width="150" height="96" rx="12" fill="{fill}" stroke="{INK}" stroke-width="3"/><rect x="{x+18}" y="{y+30}" width="30" height="24" rx="4" fill="{Y}" stroke="{INK}" stroke-width="2"/>'
+b.append(box(40,74,310,300,WHITE)); b.append(T(195,110,'Magnetic stripe',22,'middle',900))
+b.append(card(120,130,CREAM)); b.append(f'<rect x="120" y="150" width="150" height="18" fill="{INK}"/>')
+for i in range(3): b.append(box(70,236+i*32,250,26,PINK,8,2)+T(195,255+i*32,'Same data every time',16,'middle',800))
+b.append(T(195,358,'A copy works again',19,'middle',900))
+b.append(box(370,74,310,300,WHITE)); b.append(T(525,110,'Chip tap',22,'middle',900))
+b.append(card(450,130,TEAL)); b.append(waves_from(610,178,ang=0,r0=10,step=10))
+for i,c in enumerate(['1st','2nd','3rd']): b.append(box(400,236+i*32,250,26,Y,8,2)+T(525,255+i*32,f'{c} tap: a new one-time code',16,'middle',800))
+b.append(T(525,358,'A copied code is useless',19,'middle',900))
+b.append(box(40,396,640,118,CREAM))
+b.append(T(64,432,'Phone or watch? It pays with a stand-in number,',21,weight=900)); b.append(T(64,458,'not your real card number.',21,weight=800))
+b.append(T(64,494,'Within 2 inches. One card at a time. No double charge.',19,weight=700))
+svg('tap-vs-swipe',720,534,'Why tapping a card is safer than swiping',
+ "Left: a magnetic stripe sends the same data every time, so a copy works again. Right: a chip tap sends a new one-time code for every payment, so a copied code is useless. A phone or watch pays with a stand-in number, not your real card number. The card must be within 2 inches, the reader talks to one card at a time, and a double tap won't charge you twice.",'\n'.join(b))
+
+# 2. QR code
+b=[T(40,44,'Why a damaged QR code still works',26,weight=900)]
+random.seed(3)
+def qr(x,y,s=200,damage=None):
+    o=[f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>']
+    n=21; c=s/n
+    for i in range(n):
+        for j in range(n):
+            corner=(i<7 and j<7) or (i>=n-7 and j<7) or (i<7 and j>=n-7)
+            if corner: continue
+            if random.random()<.45: o.append(f'<rect x="{x+i*c:.1f}" y="{y+j*c:.1f}" width="{c:.1f}" height="{c:.1f}" fill="{INK}"/>')
+    for (i,j) in [(0,0),(n-7,0),(0,n-7)]:
+        o.append(f'<rect x="{x+i*c+c/2:.1f}" y="{y+j*c+c/2:.1f}" width="{6*c:.1f}" height="{6*c:.1f}" fill="none" stroke="{INK}" stroke-width="{c:.1f}"/><rect x="{x+(i+2)*c:.1f}" y="{y+(j+2)*c:.1f}" width="{3*c:.1f}" height="{3*c:.1f}" fill="{INK}"/>')
+    if damage: o.append(damage)
+    return ''.join(o)
+b.append(qr(60,90,220,f'<path d="M200,220 q40,-30 80,10 v70 h-90 q-20,-40 10,-80 z" fill="{CREAM}" stroke="{INK}" stroke-width="3" stroke-dasharray="6 5"/>'))
+b.append(T(170,344,'Torn or dirty?',20,'middle',900)); b.append(T(170,368,'Spare data fills the gap',19,'middle',700))
+b.append(T(370,110,'How much can be lost',21,weight=900))
+for i,(lv,pc) in enumerate([('L',7),('M',15),('Q',25),('H',30)]):
+    y=130+i*56
+    b.append(T(370,y+30,lv,22,weight=900)); b.append(f'<rect x="400" y="{y}" width="{pc*6}" height="40" rx="6" fill="{TEAL if lv!="M" else Y}" stroke="{INK}" stroke-width="3"/>'); b.append(T(410+pc*6,y+28,f'about {pc}%',19,weight=800))
+b.append(T(370,370,'M is the most common.',18,weight=700,fill=GREY))
+b.append(box(40,400,640,130,PINK))
+b.append(T(64,440,'Scam to watch for: a sticker over the real code',21,weight=900))
+b.append(T(64,470,'on a parking meter. Check the link before you pay.',21,weight=800))
+b.append(T(64,506,'Scammers call it quishing: QR code phishing.',19,weight=700))
+svg('qr-error-correction',720,550,'Why a damaged QR code still scans, and the scam to watch for',
+ 'A QR code with a torn patch still scans, because spare data fills the gap. How much can be lost depends on the level: L about 7%, M about 15%, the most common, Q about 25%, and H about 30%. The scam to watch for: a sticker over the real code on a parking meter, called quishing, or QR code phishing. Check the link before you pay.','\n'.join(b))
+
+# 3. Incognito
+b=[T(40,44,'What a private window hides, and from whom',26,weight=900)]
+b.append(box(40,76,310,250,TEAL)); b.append(T(195,114,'Hidden from people',21,'middle',900)); b.append(T(195,140,'who use this device',21,'middle',900))
+for i,t in enumerate(['History','Cookies','Form entries']): b.append(T(195,186+i*36,'✓ '+t,21,'middle',800))
+b.append(box(370,76,310,250,PINK)); b.append(T(525,114,'Still can see',21,'middle',900)); b.append(T(525,140,'what you do',21,'middle',900))
+for i,t in enumerate(['Websites you visit','Google and other services','Your school or employer','Your internet provider']): b.append(T(525,186+i*34,t,19,'middle',800))
+b.append(box(40,346,640,90,Y)); b.append(T(64,382,'Still on the device after you close it:',21,weight=900)); b.append(T(64,414,'downloads and bookmarks.',21,weight=800))
+svg('incognito-who-sees',720,456,'What private browsing hides and who can still see',
+ 'Hidden from people who use this device: history, cookies and form entries. Still can see what you do: websites you visit, Google and other services, your school or employer, and your internet provider. Still on the device after you close the window: downloads and bookmarks.','\n'.join(b))
+
+# 4. CAPTCHA
+b=[T(40,44,'What the "I\'m not a robot" box checks',26,weight=900)]
+b.append(box(40,80,300,90,WHITE)); b.append(f'<rect x="64" y="108" width="34" height="34" rx="4" fill="{WHITE}" stroke="{INK}" stroke-width="3"/><path d="M70,125 l9,9 l16,-18" fill="none" stroke="{TEAL}" stroke-width="6" stroke-linecap="round"/>')
+b.append(T(114,133,"I'm not a robot",21,weight=800))
+b.append(T(370,104,'Google looks at how you behave',20,weight=900)); b.append(T(370,130,'before, during and after the click,',19,weight=700)); b.append(T(370,156,'plus your device and connection.',19,weight=700))
+b.append(arrow(190,176,190,214,4))
+b.append(box(40,220,300,84,TEAL)); b.append(T(190,256,'Sure you\'re human?',20,'middle',900)); b.append(T(190,284,"You're through",20,'middle',800))
+b.append(box(370,220,310,84,PINK)); b.append(T(525,256,'Not sure?',20,'middle',900)); b.append(T(525,284,'You get the picture puzzle',19,'middle',800))
+b.append(box(40,326,640,120,CREAM))
+b.append(T(64,362,'Some sites never show a puzzle (reCAPTCHA v3).',21,weight=900))
+b.append(T(64,392,'Each visit gets a score from 0.0 (likely a bot)',20,weight=700)); b.append(T(64,420,'to 1.0 (likely a person).',20,weight=700))
+b.append(T(40,480,'The photos were a "classic" hard problem for computers in 2014.',18,weight=600,fill=GREY))
+svg('captcha-checks',720,500,'What the I am not a robot checkbox actually checks',
+ "An I'm not a robot checkbox. Google looks at how you behave before, during and after the click, plus your device and connection. If it's sure you're human, you're through. If not, you get the picture puzzle. Some sites never show a puzzle: reCAPTCHA v3 gives each visit a score from 0.0, likely a bot, to 1.0, likely a person. In 2014 the photos were a classic hard problem for computers.",'\n'.join(b))
+
+# 5. Key fob chin
+b=[T(40,44,'Using your head as an antenna',26,weight=900)]
+b.append(f'<circle cx="170" cy="200" r="90" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>')
+b.append(f'<circle cx="200" cy="180" r="8" fill="{INK}"/><path d="M230,236 q-20,14 -44,6" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+b.append(f'<rect x="226" y="268" width="36" height="58" rx="12" fill="{INK}"/><circle cx="244" cy="290" r="8" fill="{Y}"/>')
+b.append(T(120,340,'Key fob to your chin',19,'middle',900))
+b.append(T(165,272,'mostly water',17,'middle',800,fill=GREY))
+b.append(waves_from(260,200,n=4,r0=60,step=26,ang=0,spread=40))
+b.append(T(490,120,'Your head helps pass',20,weight=900)); b.append(T(490,146,'the signal on',20,weight=900))
+b.append(f'<path d="M560,330 h120 v-40 l-20,-30 h-80 l-20,30 z" fill="{TEAL}" stroke="{INK}" stroke-width="4"/><circle cx="580" cy="332" r="14" fill="{INK}"/><circle cx="660" cy="332" r="14" fill="{INK}"/>')
+b.append(box(40,370,640,120,Y))
+b.append(T(64,408,'One test: at least 20 m (about 65 ft) more range.',21,weight=900))
+b.append(T(64,438,"Experts don't fully agree: part of it may be",20,weight=700)); b.append(T(64,464,'how you hold the key.',20,weight=700))
+svg('key-fob-head',720,510,'Why holding a key fob to your chin can add range',
+ "A head with a key fob held to the chin. The head is mostly water, and it helps pass the radio signal on toward a car. One test found at least 20 meters, about 65 feet, more range. Experts don't fully agree: part of it may be how you hold the key.",'\n'.join(b))
+
+# 6. Cheap gas
+b=[T(40,44,'Same gas, different additives',26,weight=900)]
+b.append(box(40,80,200,110,WHITE)); b.append(T(140,130,'Refinery',22,'middle',900)); b.append(T(140,160,'batches mix',18,'middle',700))
+b.append(arrow(244,135,300,135,4))
+b.append(box(304,80,170,110,CREAM)); b.append(T(389,130,'Shared',21,'middle',900)); b.append(T(389,158,'pipelines',21,'middle',900))
+b.append(arrow(478,135,530,135,4))
+b.append(box(534,80,146,110,TEAL)); b.append(T(607,122,'Each brand',18,'middle',900)); b.append(T(607,148,'adds its own',18,'middle',800)); b.append(T(607,172,'additives',18,'middle',800))
+b.append(T(40,244,'Intake-valve deposits after 4,000 test miles (AAA, 2016)',20,weight=900))
+b.append(f'<rect x="40" y="264" width="30" height="50" rx="6" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>'); b.append(T(84,298,'Top Tier gas',21,weight=900))
+b.append(f'<rect x="40" y="330" width="570" height="50" rx="6" fill="{PINK}" stroke="{INK}" stroke-width="3"/>'); b.append(T(58,364,'Gas that wasn\'t Top Tier: about 19 times more',21,weight=900))
+b.append(box(40,404,640,96,CREAM))
+b.append(T(64,440,'Top Tier = more detergent than the legal minimum.',21,weight=900)); b.append(T(64,472,'Price doesn\'t tell you. Look for the Top Tier sign.',21,weight=800))
+svg('gas-top-tier',720,520,'Is cheap gas worse? What makes brands differ',
+ "Gas from different refineries is sent through shared pipelines where batches mix, and each brand adds its own additives at the end. In AAA's 2016 test, after 4,000 test miles, gas that wasn't Top Tier left about 19 times more intake-valve deposits than Top Tier gas. Top Tier means more detergent than the legal minimum. Price doesn't tell you; look for the Top Tier sign.",'\n'.join(b))
+
+# 7. AI voice scam
+b=[T(40,44,'If a call sounds like family asking for money',26,weight=900)]
+b.append(T(40,92,'Warning signs',22,weight=900))
+for i,t in enumerate(['A crisis','Hurry','Secrecy','Odd way to pay']):
+    cx,cy=40+(i%2)*320,108+(i//2)*54
+    b.append(f'<rect x="{cx}" y="{cy}" width="300" height="42" rx="21" fill="{PINK}" stroke="{INK}" stroke-width="3"/>'+T(cx+150,cy+28,t,17 if len(t)>20 else 20,'middle',800))
+end=steps_list(b,['Hang up','Call back on the number saved in your phone','Or ask for the family code word'],y0=246,h=58,gap=16,fs=21,colors=(Y,TEAL,WHITE))
+b.append(box(40,end+22,640,124,CREAM))
+b.append(T(64,end+58,'Odd ways to pay: gift cards, crypto, wire transfers.',20,weight=900)); b.append(T(64,end+88,'About 3 seconds of audio can be enough to clone',20,weight=800)); b.append(T(64,end+114,'a voice. The caller ID can be faked too.',20,weight=800))
+svg('voice-scam-steps',720,end+166,'What to do if a call sounds like family asking for money',
+ 'Warning signs: a crisis, hurry, secrecy, and an odd way to pay, like gift cards, cryptocurrency or a wire transfer. What to do: hang up, call back on the number saved in your phone, or ask for the family code word. About 3 seconds of audio can be enough to clone a voice, and the caller ID can be faked too.','\n'.join(b))
+print('batch 4 done')

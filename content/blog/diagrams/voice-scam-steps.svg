@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 618" role="img" aria-labelledby="voice-scam-steps-t voice-scam-steps-d" font-weight="700" fill="#1E1716">
+<title id="voice-scam-steps-t">What to do if a call sounds like family asking for money</title>
+<desc id="voice-scam-steps-d">Warning signs: a crisis, hurry, secrecy, and an odd way to pay, like gift cards, cryptocurrency or a wire transfer. What to do: hang up, call back on the number saved in your phone, or ask for the family code word. About 3 seconds of audio can be enough to clone a voice, and the caller ID can be faked too.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">If a call sounds like family asking for money</text>
+<text x="40" y="92" font-size="22" text-anchor="start" font-weight="900">Warning signs</text>
+<rect x="40" y="108" width="300" height="42" rx="21" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="190" y="136" font-size="20" text-anchor="middle" font-weight="800">A crisis</text>
+<rect x="360" y="108" width="300" height="42" rx="21" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="510" y="136" font-size="20" text-anchor="middle" font-weight="800">Hurry</text>
+<rect x="40" y="162" width="300" height="42" rx="21" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="190" y="190" font-size="20" text-anchor="middle" font-weight="800">Secrecy</text>
+<rect x="360" y="162" width="300" height="42" rx="21" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="510" y="190" font-size="20" text-anchor="middle" font-weight="800">Odd way to pay</text>
+<rect x="40" y="246" width="640" height="58" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="275.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="284.0" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="283.0" font-size="21" text-anchor="start" font-weight="800">Hang up</text>
+<line x1="360" y1="305" x2="360.0" y2="301.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,319 L349.0,301.0 L371.0,301.0 z" fill="#1E1716"/>
+<rect x="40" y="320" width="640" height="58" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="349.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="358.0" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="357.0" font-size="21" text-anchor="start" font-weight="800">Call back on the number saved in your phone</text>
+<line x1="360" y1="379" x2="360.0" y2="375.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,393 L349.0,375.0 L371.0,375.0 z" fill="#1E1716"/>
+<rect x="40" y="394" width="640" height="58" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="423.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="432.0" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="431.0" font-size="21" text-anchor="start" font-weight="800">Or ask for the family code word</text>
+<rect x="40" y="474" width="640" height="124" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="510" font-size="20" text-anchor="start" font-weight="900">Odd ways to pay: gift cards, crypto, wire transfers.</text>
+<text x="64" y="540" font-size="20" text-anchor="start" font-weight="800">About 3 seconds of audio can be enough to clone</text>
+<text x="64" y="566" font-size="20" text-anchor="start" font-weight="800">a voice. The caller ID can be faked too.</text>
+</svg>

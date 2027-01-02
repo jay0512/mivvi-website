@@ -51,6 +51,10 @@ Since 1996, [the US Environmental Protection Agency has required](https://www.aa
 
 Top Tier is a standard for gas with more detergent than the legal minimum. It was developed by [GM, with the support of BMW, Toyota and Honda](https://www.toptiergas.com/history/), who wanted their engines kept cleaner than the minimum allowed. NACS says it has been around since 2004, and stations that sell it must be certified.
 
+:::diagram gas-top-tier
+Brands share a lot of the same gas. The detergent added at the end is what made the difference in AAA's test.
+:::
+
 Does the extra detergent matter? In 2016, [AAA had an independent lab test](https://www.aaa.com/autorepair/articles/not-all-gasoline-is-created-equal) gas from several brands. After 4,000 miles of simulated driving, the gas that wasn't Top Tier left far more deposits on the engine's intake valves. On average, [AAA found](https://AAA.COM/AAA/common/AAR/files/Fuel-Quality-Full-Report.pdf) about 660 milligrams of deposits on each intake valve with the non-Top Tier gas, against 34 milligrams with Top Tier. At the time, AAA said Top Tier gas cost only about three cents more per gallon on average.
 
 :::stat 19x

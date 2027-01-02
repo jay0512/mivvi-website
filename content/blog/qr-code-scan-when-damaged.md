@@ -45,6 +45,10 @@ At the highest setting, about 30% of a QR code can be damaged or covered and it 
 
 Because it's built with error correction, extra data that lets the reader fill in what it can't see. [Denso Wave](https://www.qrcode.com/en/about/error_correction.html), the company that invented the QR code, says it "has error correction capability to restore data if the code is dirty or damaged."
 
+:::diagram qr-error-correction
+Spare data lets a damaged code still scan. A sticker over a real code is the scam to check for.
+:::
+
 The extra data comes from something called a Reed-Solomon code. That's a piece of math that adds carefully calculated spare information alongside the real message. If some squares are smudged or torn away, the reader uses the spares to work out what the missing part said. Denso Wave notes it's the same kind of method used for music CDs.
 
 [Keyence](https://www.keyence.com/ss/products/auto_id/codereader/basic_2d/qr.jsp), a maker of code readers, puts it simply: the Reed-Solomon code "is applied to restore the data when a part of QR code is missing or damaged."
