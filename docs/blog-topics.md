@@ -40,7 +40,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | published: /blog/why-prices-end-in-99/ |
 | 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | todo |
 | 29 | Why does the new year start on January 1? | Roman politics; not everyone has always used it | History | | todo |
-| 30 | Why are school buses yellow? | A 1939 meeting picked the color to be easy to see | History | | todo |
+| 30 | Why are school buses yellow? | A 1939 meeting picked the color to be easy to see | History | | published: /blog/why-school-buses-are-yellow/ |
 | 31 | Why does airplane food taste bland? | Dry, low-pressure cabins dull taste and smell | Everyday | | todo |
 | 32 | Why does cold weather make your nose run? | Your nose warms and wets the air, and overdoes it | Everyday | | todo |
 | 33 | Why do cats knead? | A kitten habit from nursing | Everyday | | todo |
