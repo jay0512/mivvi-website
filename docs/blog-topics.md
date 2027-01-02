@@ -82,7 +82,7 @@ Jay asked for the best 15 topics across many areas, researched and published ("m
 | 55 | Why are some tax refunds held until late February? | A 2015 anti-fraud law for EITC/ACTC claims | Money | | published: /blog/tax-refund-held-until-late-february/ |
 | 56 | Why are planes sprayed orange and green in winter? | Orange removes ice, green stops new ice | Everyday | | published: /blog/planes-sprayed-orange-green-deicing/ |
 | 57 | Flight canceled in a snowstorm: are you owed a refund? | Yes, in cash, if you decline rebooking, even for weather | Money | | published: /blog/flight-canceled-snowstorm-refund/ |
-| 58 | Why can't teenagers fall asleep early? | Puberty shifts the body clock later | Everyday | | planned |
+| 58 | Why can't teenagers fall asleep early? | Puberty shifts the body clock later | Everyday | | published: /blog/teenagers-cant-fall-asleep-early/ |
 
 ## How each post is written
 

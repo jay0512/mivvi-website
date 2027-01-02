@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 594" role="img" aria-labelledby="teen-sleep-clock-t teen-sleep-clock-d" font-weight="700" fill="#1E1716">
+<title id="teen-sleep-clock-t">Why teens can't fall asleep early</title>
+<desc id="teen-sleep-clock-d">Three steps. One: at puberty, melatonin comes later; the sleep hormone is released and peaks later. Two: teens feel sleepy later at night, and evening light and screens push it later still. Three: the school bell stays early, so teens get less sleep than they need. Below: the CDC says teens 13 to 18 need 8 to 10 hours. The American Academy of Pediatrics said in 2014 that middle and high schools should start at 8:30 a.m. or later.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">Why teens can't fall asleep early</text>
+<rect x="40" y="72" width="640" height="96" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="120.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="129.0" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="112" font-size="23" text-anchor="start" font-weight="900">At puberty, melatonin comes later</text>
+<text x="124" y="144" font-size="20" text-anchor="start" font-weight="700">The sleep hormone is released and peaks later.</text>
+<line x1="360" y1="170" x2="360.0" y2="174.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,192 L349.0,174.0 L371.0,174.0 z" fill="#1E1716"/>
+<rect x="40" y="194" width="640" height="96" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="242.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="251.0" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="234" font-size="23" text-anchor="start" font-weight="900">Teens feel sleepy later at night</text>
+<text x="124" y="266" font-size="20" text-anchor="start" font-weight="700">Evening light and screens push it later still.</text>
+<line x1="360" y1="292" x2="360.0" y2="296.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,314 L349.0,296.0 L371.0,296.0 z" fill="#1E1716"/>
+<rect x="40" y="316" width="640" height="96" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="364.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="373.0" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="356" font-size="23" text-anchor="start" font-weight="900">The school bell stays early</text>
+<text x="124" y="388" font-size="20" text-anchor="start" font-weight="700">So teens get less sleep than they need.</text>
+<rect x="40" y="444" width="310" height="124" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="370" y="444" width="310" height="124" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="195" y="484" font-size="20" text-anchor="middle" font-weight="800">Teens 13 to 18 need</text>
+<text x="195" y="522" font-size="28" text-anchor="middle" font-weight="900">8 to 10 hours</text>
+<text x="195" y="552" font-size="18" text-anchor="middle" font-weight="700">CDC</text>
+<text x="525" y="484" font-size="20" text-anchor="middle" font-weight="800">Middle and high school start</text>
+<text x="525" y="522" font-size="28" text-anchor="middle" font-weight="900">8:30 a.m. or later</text>
+<text x="525" y="552" font-size="18" text-anchor="middle" font-weight="700">AAP, 2014</text>
+</svg>
