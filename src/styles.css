@@ -243,6 +243,10 @@ html:has(.watch[open]) { overflow: hidden; }
 .follow .lede { margin: 18px auto 36px; }
 .platforms { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
 .platforms .btn { min-height: 64px; padding-inline: 1.6em; font-size: 1.15rem; box-shadow: var(--pop); }
+@media (max-width: 600px) {
+  .platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .platforms .btn { padding-inline: 0.8em; font-size: 1.05rem; justify-content: center; }
+}
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: var(--cream); padding-block: 40px; }

@@ -124,8 +124,7 @@ Write each `##` heading as a question people would ask, and answer it in the fir
 ## Still to do
 
 - Pick a custom domain (optional). Nothing in the code needs to change.
-- Add the Facebook Page link (`PLATFORMS` in `build.mjs`).
-- Add a contact email, then a "Suggest a topic" form.
+- Maybe add a "Suggest a topic" form. Until then, topic ideas come in by email (`EMAIL` in `build.mjs`).
 - Reel 01's transcript comes from the production script. Check it against the video.
 
 ## Notes

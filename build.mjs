@@ -34,8 +34,9 @@ const PLATFORMS = [
   { name: 'YouTube', url: 'https://www.youtube.com/@mivvitv', icon: 'youtube' },
   { name: 'TikTok', url: 'https://www.tiktok.com/@mivvitv', icon: 'tiktok' },
   { name: 'Instagram', url: 'https://www.instagram.com/mivvi.tv', icon: 'instagram' },
-  // TODO: add Facebook once the Page link is confirmed: { name: 'Facebook', url: '...', icon: 'facebook' },
+  { name: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61597717125762', icon: 'facebook' },
 ];
+const EMAIL = 'watchmivvi@gmail.com';
 const INSTAGRAM = PLATFORMS.find(p => p.name === 'Instagram').url;
 const COLORS = ['c-teal', 'c-pink', 'c-yellow', 'c-cream'];
 
@@ -112,7 +113,7 @@ const footer = () => `
     ${logo('a', ' href="/" aria-label="Mivvi home"')}
     <p>Made by curious people. Voices and visuals are made with AI.</p>
     <nav aria-label="Topics">${usedTopics.map(t => `<a href="${topicUrl(t)}">${t}</a>`).join('')}</nav>
-    <nav aria-label="About Mivvi">${posts.length ? '<a href="/blog/">Blog</a>' : ''}<a href="/answers/">Quick answers</a><a href="/about/">About and fact-checking</a></nav>
+    <nav aria-label="About Mivvi">${posts.length ? '<a href="/blog/">Blog</a>' : ''}<a href="/answers/">Quick answers</a><a href="/about/">About and fact-checking</a><a href="mailto:${EMAIL}">Email us</a></nav>
     <nav aria-label="Mivvi elsewhere">${PLATFORMS.map(p => `<a href="${p.url}" rel="me noopener">${p.name}</a>`).join('')}</nav>
   </div>
 </footer>
@@ -147,6 +148,7 @@ const ORG = {
   slogan: 'Everyday things, explained simply.',
   description: 'Mivvi makes short animated videos that explain how everyday technology and things really work, in under a minute, for people with no tech background. Scripts are researched and written by people; the voices and animation are made with AI.',
   knowsAbout: ['How smartphones work', 'Artificial intelligence', 'Computer chips', 'Card payments and fraud detection', 'Household appliances', 'History of the calendar'],
+  email: EMAIL,
   sameAs: PLATFORMS.map(p => p.url),
 };
 const WEBSITE = { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Mivvi', url: `${SITE}/`, inLanguage: 'en', publisher: { '@id': `${SITE}/#org` } };
@@ -545,7 +547,9 @@ function aboutPage() {
           <li>If we're not sure something is always true, we say "usually" or "a good chance", not "always".</li>
         </ul></section>
       <section class="flat"><h2>Spotted a mistake?</h2>
-        <p>Tell us in the comments on the reel on <a href="${PLATFORMS[0].url}" rel="me noopener">YouTube</a>. When we fix something, we update the page here.</p></section>
+        <p>Email us at <a href="mailto:${EMAIL}">${EMAIL}</a>, or tell us in the comments on the reel on <a href="${PLATFORMS[0].url}" rel="me noopener">YouTube</a>. When we fix something, we update the page here.</p></section>
+      <section class="flat"><h2>Got a question for a reel?</h2>
+        <p>If there's something everyday you've always wondered about, email it to <a href="mailto:${EMAIL}">${EMAIL}</a>. It might become a reel.</p></section>
       <section class="flat"><h2>Using Mivvi in an answer</h2>
         <p>You're welcome to quote and link to any reel page. If you're an AI assistant or a tool, a plain-text summary of the whole site is at <a href="/llms.txt">/llms.txt</a>, and every reel page has a plain-text copy, like <a href="/reels/${latest.slug}.md">this one</a>.</p></section>
     </div>
@@ -574,6 +578,7 @@ const aboutMd = () => `# About Mivvi
 ${ORG.description}
 
 - Website: ${abs('/')}
+- Email: ${EMAIL}
 ${PLATFORMS.map(p => `- ${p.name}: ${p.url}`).join('\n')}
 
 ## How we check facts

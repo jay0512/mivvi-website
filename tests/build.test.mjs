@@ -346,3 +346,17 @@ test('step bar script marks the current chip and scrolls only the row', () => {
   assert.ok(steps.includes("'aria-current', 'true'"), 'current chip uses aria-current="true"');
   assert.ok(!steps.includes('scrollIntoView'), 'no scrollIntoView, which can move the whole page on some browsers');
 });
+
+test('Facebook Page and contact email appear in the footer, about page and brand data', () => {
+  const fb = 'https://www.facebook.com/profile.php?id=61597717125762', mail = 'mailto:watchmivvi@gmail.com';
+  const home = site.read('index.html'), about = site.read('about/index.html');
+  const footer = home.slice(home.indexOf('<footer'));
+  assert.ok(footer.includes(`href="${fb}"`), 'footer links the Facebook Page');
+  assert.ok(footer.includes(`href="${mail}"`), 'footer has the email');
+  assert.ok(about.includes(`href="${mail}"`), 'about page has the email');
+  const org = jsonld(home).find(j => j['@type'] === 'Organization');
+  assert.ok(org.sameAs.includes(fb));
+  assert.equal(org.email, 'watchmivvi@gmail.com');
+  const md = site.read('about.md');
+  assert.ok(md.includes(fb) && md.includes('watchmivvi@gmail.com'), 'plain-text about lists both');
+});
