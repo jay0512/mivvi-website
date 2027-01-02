@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 690" role="img" aria-labelledby="bird-leg-heat-swap-t bird-leg-heat-swap-d" font-weight="700" fill="#1E1716">
+<title id="bird-leg-heat-swap-t">How a bird's legs keep the heat in</title>
+<desc id="bird-leg-heat-swap-d">A duck or gull's body at about 104 degrees Fahrenheit, with two blood vessels running side by side down its leg to a foot standing on ice. Warm blood goes down to the feet in one. Cold blood comes back up in the other. Small arrows show heat moving across from the warm vessel into the returning blood, so the blood coming back gets warmed and the heat stays in the body. The feet stay just above freezing.</desc>
+<text x="40" y="44" font-size="25" text-anchor="start" font-weight="900">How a bird's legs keep the heat in</text>
+<text x="40" y="74" font-size="19" text-anchor="start" font-weight="700" fill="#5c4c45">Countercurrent heat exchange</text>
+<ellipse cx="190" cy="180" rx="120" ry="72" fill="#FFC400" stroke="#1E1716" stroke-width="4"/>
+<text x="190" y="172" font-size="24" text-anchor="middle" font-weight="900">Body</text>
+<text x="190" y="202" font-size="21" text-anchor="middle" font-weight="800">about 104°F</text>
+<line x1="172" y1="250" x2="172" y2="520" stroke="#FF4D4D" stroke-width="14" stroke-linecap="round"/>
+<line x1="208" y1="250" x2="208" y2="520" stroke="#63BFB3" stroke-width="14" stroke-linecap="round"/>
+<line x1="172" y1="250" x2="172" y2="520" stroke="#1E1716" stroke-width="2"/>
+<line x1="208" y1="250" x2="208" y2="520" stroke="#1E1716" stroke-width="2"/>
+<line x1="140" y1="300" x2="140.0" y2="362.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M140,380 L129.0,362.0 L151.0,362.0 z" fill="#1E1716"/>
+<line x1="240" y1="460" x2="240.0" y2="398.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M240,380 L251.0,398.0 L229.0,398.0 z" fill="#1E1716"/>
+<path d="M181,300 h18" stroke="#1E1716" stroke-width="3"/><path d="M200,300 l-9,-6 v12 z" fill="#1E1716"/>
+<path d="M181,360 h18" stroke="#1E1716" stroke-width="3"/><path d="M200,360 l-9,-6 v12 z" fill="#1E1716"/>
+<path d="M181,420 h18" stroke="#1E1716" stroke-width="3"/><path d="M200,420 l-9,-6 v12 z" fill="#1E1716"/>
+<path d="M181,480 h18" stroke="#1E1716" stroke-width="3"/><path d="M200,480 l-9,-6 v12 z" fill="#1E1716"/>
+<path d="M190,530 L110,590 M190,530 L190,600 M190,530 L270,590" stroke="#1E1716" stroke-width="10" stroke-linecap="round" fill="none"/>
+<rect x="60" y="604" width="260" height="22" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="190" y="660" font-size="22" text-anchor="middle" font-weight="900">Ice</text>
+<rect x="340" y="250" width="340" height="80" rx="14" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="360" y="284" font-size="21" text-anchor="start" font-weight="900">Warm blood goes down</text>
+<text x="360" y="312" font-size="19" text-anchor="start" font-weight="700">to the feet</text>
+<rect x="340" y="350" width="340" height="80" rx="14" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="360" y="384" font-size="21" text-anchor="start" font-weight="900">Heat moves across</text>
+<text x="360" y="412" font-size="19" text-anchor="start" font-weight="700">into the returning blood</text>
+<rect x="340" y="450" width="340" height="80" rx="14" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="360" y="484" font-size="21" text-anchor="start" font-weight="900">Cold blood comes back</text>
+<text x="360" y="512" font-size="19" text-anchor="start" font-weight="700">and gets warmed</text>
+<rect x="340" y="550" width="340" height="80" rx="14" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="360" y="584" font-size="21" text-anchor="start" font-weight="900">Feet: just above</text>
+<text x="360" y="612" font-size="21" text-anchor="start" font-weight="900">freezing</text>
+</svg>
