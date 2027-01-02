@@ -73,7 +73,7 @@ Jay asked for the best 15 topics across many areas, researched and published ("m
 | 46 | Why don't birds' feet freeze on ice? | A heat swap in their legs keeps feet just above freezing | Everyday | | published: /blog/why-dont-birds-feet-freeze/ |
 | 47 | Why do frozen pipes burst where there's no ice? | Ice squeezes trapped water to huge pressure | Home | | published: /blog/frozen-pipes-burst-where-no-ice/ |
 | 48 | Why does a smoke alarm chirp in the middle of the night? | Weak batteries fail when the house is coldest | Home | | published: /blog/smoke-alarm-chirps-at-night/ |
-| 49 | Why does the tire pressure light come on when it's cold? | About 1 psi lost per 10°F, no leak needed | Everyday | | planned |
+| 49 | Why does the tire pressure light come on when it's cold? | About 1 psi lost per 10°F, no leak needed | Everyday | | published: /blog/tire-pressure-light-cold-weather/ |
 | 50 | Does alcohol cook off? | A lot stays in: USDA retention table | Home | | planned |
 | 51 | Why do Americans refrigerate eggs and Europeans don't? | US washing rules remove the egg's coating | Home | | planned |
 | 52 | Why doesn't the heart symbol look like a real heart? | Nobody is sure; seed pod and old anatomy theories | History | | planned |
