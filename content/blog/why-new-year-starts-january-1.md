@@ -1,7 +1,7 @@
 ---
 title: Why does the new year start on January 1?
 seoTitle: "Why does the new year start on January 1?"
-description: January 1 goes back to ancient Rome, where officials started their year on that day from 153 BC. But England and its American colonies began the year on March 25 until 1752.
+description: January 1 goes back to ancient Rome, where officials started their year on that day from 153 BC. England and its colonies began the year on March 25 until 1752.
 published: 2027-01-02
 topic: History
 tags:
@@ -12,15 +12,15 @@ relatedReels:
 forParents:
   - Look for a double year like 1748/9 on English or colonial papers dated January to March before 1752.
   - If an old date has "O.S." next to it, read it as Old Style, the calendar England used before 1752.
-  - If an old letter says "Xbre", read it as December, not October. March was once month one.
+  - If an old letter says "Xbre," read it as December, not October. March was once month one.
   - Check both dates for George Washington's birthday. He was born February 11, 1731 (Old Style), which is February 22, 1732 (New Style).
 faq:
   - q: Why does the new year start on January 1?
     a: Because of ancient Rome. From 153 BC, Rome's two top officials, the consuls, began their year in office on January 1, and Julius Caesar's calendar kept that start. The Gregorian calendar of 1582 carried January 1 into the calendar most of the world uses today.
   - q: When did England start the year on January 1?
-    a: In 1752. Before that, the legal year in England and Wales began on March 25, Lady Day. Parliament's calendar act made 1751 end on December 31, so January 1, 1752 was the first legal New Year's Day on that date. The same change applied in Britain's American colonies.
+    a: In 1752. Before that, the legal year in England and Wales began on March 25, Lady Day. Parliament's calendar act made 1751 end on December 31, so January 1, 1752, was the first legal New Year's Day on that date. The same change applied in Britain's American colonies.
   - q: Why do old documents show two years, like 1748/9?
-    a: Before 1752, England's legal year began on March 25, so dates from January 1 to March 24 could belong to either year. Writers and historians show both numbers to avoid confusion. The University of Nottingham suggests writing such a date as "25th January 1748/9", with the historical year after the slash.
+    a: Before 1752, England's legal year began on March 25, so dates from January 1 to March 24 could belong to either year. Writers and historians show both numbers to avoid confusion. The University of Nottingham suggests writing such a date as "25th January 1748/9," with the historical year after the slash.
 sources:
   - University of Chicago (Encyclopaedia Romana), The Consular Year | https://penelope.uchicago.edu/~grout/encyclopaedia_romana/calendar/consuls.html
   - History.com, Why the new year once started in March in ancient Rome (2026) | https://www.history.com/articles/new-year-march-ancient-rome
@@ -66,22 +66,22 @@ March 25 is Lady Day, the Feast of the Annunciation. It's when Christians rememb
 
 It wasn't as simple as it sounds. The [Folger Shakespeare Library](https://www.folger.edu/blogs/collation/2019/02/untangling-dating/) says that even while the year number changed on March 25, "1 January remained the first day of the calendar when reciting the months."
 
-Scotland broke away first. The [University of Nottingham's manuscripts guide](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/datingdocuments/historicalandcivil.aspx) says Scotland celebrated New Year on January 1 "in 1600 for the first time," which left it out of step with England until 1751.
+Scotland broke away first. The [University of Nottingham's manuscripts guide](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/datingdocuments/historicalandcivil.aspx) says Scotland celebrated New Year on January 1 "in 1600 for the first time," which left it out of step with England until 1752.
 
 ## How did January 1 come back?
 
-The Pope's calendar reform of 1582 helped January 1 stick on much of the continent. Pope Gregory XIII fixed Caesar's leap-year error: [NPR explains](https://www.npr.org/2025/12/29/nx-s1-5624238/new-year-calendar-january-history) that a century year, like 2000, counts as a leap year only if it divides by 400. [National Geographic](https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why) says that "only with Gregory's 1582 reform did January 1 really stick as the beginning of the new year—for many."
+The Pope's calendar reform of 1582 helped January 1 stick on much of the continent. Pope Gregory XIII fixed Caesar's leap-year error: [NPR explains](https://www.npr.org/2025/12/29/nx-s1-5624238/new-year-calendar-january-history) that a century year, like 2000, counts as a leap year only if it is divisible by 400. [National Geographic](https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why) says that "only with Gregory's 1582 reform did January 1 really stick as the beginning of the new year—for many."
 
 :::diagram new-year-timeline
 Rome picked January 1 for political reasons. Europe drifted away from it and came back over centuries.
 :::
 
-To line the calendar back up, Gregory also skipped 10 days. The [Folger](https://www.folger.edu/blogs/collation/2019/02/untangling-dating/) says Thursday, October 4, 1582 was followed by Friday, October 15. Roughly speaking, it adds, Catholic areas took up the reform and Protestant areas did not.
+To line the calendar back up, Gregory also skipped 10 days. The [Folger](https://www.folger.edu/blogs/collation/2019/02/untangling-dating/) says Thursday, October 4, 1582, was followed by Friday, October 15. Roughly speaking, it adds, Catholic areas took up the reform and Protestant areas did not.
 
 Britain waited 170 years. Parliament passed its calendar act in 1751, after Lord Chesterfield brought a bill into the House of Lords that February, [the History of Parliament says](https://historyofparliament.com/2017/04/12/calendar-change-1752/). The act did two things:
 
-- **It moved New Year's Day.** [The Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/new-new-year-1752) explains that the act made December 31, 1751 the last day of the year, so 1752 began on January 1. The American colonies followed English practice, so the change applied there too.
-- **It dropped 11 days.** To match continental Europe, Wednesday, September 2, 1752 was followed by Thursday, September 14.
+- **It moved New Year's Day.** [The Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/new-new-year-1752) explains that the act made December 31, 1751, the last day of the year, so 1752 began on January 1. The American colonies followed English practice, so the change applied there too.
+- **It dropped 11 days.** To match continental Europe, Wednesday, September 2, 1752, was followed by Thursday, September 14.
 
 :::stat 282
 That's how many days 1751 had in South Carolina, [according to the Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/new-new-year-1752), because the year started on March 25 and ended on December 31.
@@ -93,9 +93,9 @@ You may have heard that crowds rioted shouting "Give us our eleven days." The [H
 
 Because, before 1752, a date between January 1 and March 24 could belong to two different years. Writers often showed both. The [University of Nottingham](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/datingdocuments/historicalandcivil.aspx) advises writing such a date as "25th January 1748/9," with the historical year after the slash.
 
-The guide gives a striking example: a tombstone in Salisbury Cathedral records a birth on May 13, 1683 and a death on February 19 of the same year. That only makes sense if the year ran from March to March.
+The guide gives a striking example: a tombstone in Salisbury Cathedral records a birth on May 13, 1683, and a death on February 19 of the same year. That only makes sense if the year ran from March to March.
 
-George Washington's birthday is the best-known case. The [Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/new-new-year-1752) says he was born on February 11, 1731 in the Old Style calendar, which is February 22, 1732 in the New Style. Both are correct, as long as you say which calendar you mean.
+George Washington's birthday is the best-known case. The [Charleston County Public Library](https://www.ccpl.org/charleston-time-machine/new-new-year-1752) says he was born on February 11, 1731, in the Old Style calendar, which is February 22, 1732, in the New Style. Both are correct, as long as you say which calendar you mean.
 
 :::tip
 If an old letter writes a month like "Xbre," it means December, not October. The [Nottingham guide](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/datingdocuments/historicalandcivil.aspx) explains that March was counted as the first month, so "Xbre" in a 1688 letter means December.

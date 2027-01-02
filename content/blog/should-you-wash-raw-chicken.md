@@ -1,7 +1,7 @@
 ---
 title: Should you wash raw chicken before cooking it?
 seoTitle: "Should you wash raw chicken before cooking?"
-description: No. Food safety agencies in the US and UK say rinsing raw chicken doesn't make it safe and can splash germs around your kitchen. Cooking it to 165°F (74°C) is what makes it safe.
+description: No. US and UK food safety agencies say rinsing raw chicken doesn't make it safe and can splash germs around your kitchen. Cooking it to 165°F (74°C) does.
 published: 2027-01-02
 topic: Home
 tags:
@@ -74,7 +74,7 @@ NC State researchers, working with support from the USDA's Food Safety and Inspe
 The researcher Ellen Shumaker said: "We think the salad contamination stems from people doing a poor job of washing their hands after handling the raw chicken." She also said "the sink itself was becoming contaminated, even when the chicken wasn't being washed." Her team said the lesson is to focus on keeping sinks clean, and on "hand-washing and cleaning and sanitizing surfaces."
 
 :::warning
-Not washing your chicken is only half the job. The study found salads still picked up chicken bacteria when cooks didn't wash their hands well after touching raw chicken.
+Not washing your chicken is only half the job. The NC State study found salads still picked up chicken bacteria when cooks didn't wash their hands well after touching raw chicken.
 :::
 
 ## How do I make chicken safe to eat?
@@ -99,4 +99,4 @@ Keep raw chicken, your hands and your other food apart, and clean up right after
 
 Often it's simply how people were taught. "Just because your mom did it doesn't mean you have to do it," the USDA's Brashears [told NBC](https://www.nbcnews.com/health/health-news/washing-raw-chicken-won-t-clean-it-it-could-make-n1043706).
 
-The study also showed that habits can change. In the NC State study, 93 percent of the cooks who got food safety tips by email didn't wash their chicken, compared with 39 percent of those who got none. If someone in your family still rinses their chicken, a quick word might be all it takes.
+The NC State study also showed that habits can change: 93 percent of the cooks who got food safety tips by email didn't wash their chicken, compared with 39 percent of those who got none. If someone in your family still rinses their chicken, a quick word might be all it takes.

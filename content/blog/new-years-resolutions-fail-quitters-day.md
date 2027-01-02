@@ -1,7 +1,7 @@
 ---
 title: Why do most New Year's resolutions fail by February?
-seoTitle: "Why do New Year's resolutions fail? Quitter's Day and what helps"
-description: Many resolutions slip in the first weeks of January, and Strava even names a Quitter's Day. But studies show resolvers do better than you'd think, and how you word the goal matters.
+seoTitle: "Why do New Year's resolutions fail? Quitter's Day explained"
+description: Many resolutions slip in early January, around what Strava calls Quitter's Day. But resolvers do better than you'd think, and how you word the goal matters.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -38,11 +38,11 @@ But the story that "nearly everyone fails" is too gloomy. Here's what the resear
 
 ## What is Quitter's Day?
 
-Quitter's Day is the day in January when people are most likely to drop their new fitness habits. Strava, the exercise-tracking app, [first coined the name in January 2018](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/). It describes "the point in the calendar when people are statistically most likely to break their New Year fitness routines."
+Quitter's Day is the day in January when people are most likely to drop their new fitness habits. Strava, the exercise-tracking app, [coined the name in January 2018](https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/). It describes "the point in the calendar when people are statistically most likely to break their New Year fitness routines."
 
 The exact day has moved over the years. In 2020, [Strava predicted](https://www.bikeradar.com/news/strava-2020-quitters-day) it would be Sunday, January 19. Strava and Runna, the running app Strava bought in 2025, now place it on the second Tuesday of January. For 2027, that's **Tuesday, January 12**.
 
-Their data also has some good news. Athletes who kept going past Quitter's Day were 21% more likely to still be uploading workouts in June. People who set an explicit goal at the start of January were 15% more likely to stay committed through "Quitter's Week.". Strava's numbers track workouts, not every kind of resolution. Still, they show the first two weeks are the hard part.
+Their data also has some good news. Athletes who kept going past Quitter's Day were 21% more likely to still be uploading workouts in June. People who set an explicit goal at the start of January were 15% more likely to stay committed through "Quitter's Week." Strava's numbers track workouts, not every kind of resolution. Still, they show the first two weeks are the hard part.
 
 ## Do most New Year's resolutions really fail?
 
@@ -80,7 +80,7 @@ The most common resolutions in that study were about physical health (33%), weig
 
 ## Do specific goals and support help?
 
-They may help, but the evidence is mixed. In the 2020 study, the group that got a little support did best. That support included naming one person to back them up and getting tips and exercises by email. A group that also got extra help with goal setting, including SMART goals (specific, measurable, realistic and time-bound), did slightly worse. The gap was 6.4%, which the authors call a small effect.
+They may help, but the evidence is mixed. In the 2020 study, the group that got a little support did best. That support included naming one person to back them up and getting tips and exercises by email. A group that also got extra help with goal setting, including SMART goals, did slightly worse. The gap was 6.4%, which the authors call a small effect.
 
 A [2026 PLOS ONE trial](https://doi.org/10.1371/journal.pone.0356164) in Sweden tested three one-time prompts: social support, smaller subgoals, and SMART goal setting. At 12 months, 70.1% of the SMART group met the success mark, compared with 57.8% of the control group. But the difference was not statistically significant. The authors say this doesn't show the strategies don't work, only that a single prompt added no clear benefit.
 

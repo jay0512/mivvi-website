@@ -1,7 +1,7 @@
 ---
 title: Should you let AI shop for you? How to use AI shopping agents safely
-seoTitle: "Should you let AI shop for you? AI shopping agents, safely"
-description: AI browsers and assistants can now find a product, fill in your details and pay. They're great for comparing prices, but they can be fooled by fake shops and hidden instructions. Let AI do the searching, and make the final purchase yourself.
+seoTitle: "Should you let AI shop for you? Using AI agents safely"
+description: AI agents can find a product, fill in your details and pay, but fake shops and hidden instructions can fool them. Let AI search, then buy it yourself.
 published: 2026-12-31
 topic: AI
 tags:
@@ -16,7 +16,7 @@ forParents:
   - "Let the AI search and compare. Tap \"buy\" yourself."
   - "Go to the shop yourself to pay. Don't use the AI's links."
   - "Before you pay, check the shop's web address."
-  - "Give the AI one clear job. Never tell it to \"do whatever is needed\"."
+  - "Give the AI one clear job. Never tell it to \"do whatever is needed.\""
   - "In any browser an AI agent uses, turn off saved cards."
 faq:
   - q: Is it safe to let an AI agent buy things for me?
@@ -24,7 +24,7 @@ faq:
   - q: What is prompt injection?
     a: It's when a web page, email or document hides instructions meant for the AI rather than for you. An agent reading the page may follow them. In one test, a hidden instruction made an AI browser download a file. OpenAI says this kind of attack is unlikely to ever be fully solved.
   - q: Can an AI shopping agent be tricked by a fake website?
-    a: Yes. In 2025 tests by the security company Guardio, Perplexity's Comet AI browser, asked to buy a smartwatch, sometimes completed the purchase on a fake "Walmart" shop, using saved address and card details, without asking for confirmation.
+    a: Yes. In 2025 tests by the security company Guardio, Perplexity's Comet AI browser, asked to buy an Apple Watch, sometimes completed the purchase on a fake "Walmart" shop, using saved address and card details, without asking for confirmation.
   - q: Who is responsible if an AI agent makes a wrong purchase?
     a: That's still being worked out. A group of major banks warned in 2026 that AI shopping risks outpacing consumer protections, and said shoppers aren't sure "whether they will be protected or who they will need to go to if things go wrong." Until the rules catch up, keep the final payment step in your own hands.
 sources:
@@ -39,7 +39,7 @@ AI can now do your shopping. Some browsers and assistants will find a product, a
 
 It's an AI that doesn't just answer questions but takes actions for you on websites: searching, clicking, filling in forms and checking out. You'll find it in AI browsers and in chat assistants with an "agent" mode, a setting that lets the AI use websites for you.
 
-The pitch is simple: say "buy me running shoes under 5,000 rupees" or "reorder my printer ink", and it does the rest.
+The pitch is simple: say "buy me running shoes under 5,000 rupees" or "reorder my printer ink," and it does the rest.
 
 ## What can go wrong?
 
@@ -74,7 +74,7 @@ Let the AI do the research. Keep the paying part for yourself.
 - **Let it search, you buy.** Ask it to find options, compare prices and read reviews. Then go to the shop yourself, by typing its address or using its official app, rather than clicking the AI's links.
 - **Check the web address** before any payment. Look at the address bar: it should be the shop's real name, such as walmart.com, not something like walmart-deals.shop.
 - **Read any confirmation screen.** OpenAI says its agents are designed to ask before certain important actions, such as completing a purchase. Not every agent does. If one asks, check what's being bought, from whom, and what details are being shared.
-- **Give it one clear job.** OpenAI advises against overly broad prompts like "review my emails and take whatever action is needed", because wide freedom makes it easier for hidden instructions to steer the agent.
+- **Give it one clear job.** OpenAI advises against overly broad prompts like "review my emails and take whatever action is needed," because wide freedom makes it easier for hidden instructions to steer the agent.
 - **Keep it signed out** of accounts it doesn't need. OpenAI recommends its agent's logged-out mode whenever being signed in isn't necessary for the task.
 - **Turn off saved cards.** In the settings of any browser an AI agent uses, turn off payment autofill or delete saved cards, so the agent can't pay without you.
 

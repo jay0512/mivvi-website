@@ -1,7 +1,7 @@
 ---
 title: Why does airplane food taste bland? It's mostly your nose, not the chef
 seoTitle: "Why does airplane food taste bland?"
-description: At cruising altitude, low cabin pressure, very dry air and engine noise dull your sense of smell and your taste for salt and sugar. The food is often seasoned more, not less.
+description: At cruising altitude, low pressure, dry air and engine noise dull your smell and your taste for salt and sugar. The food is often seasoned more, not less.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -97,7 +97,7 @@ The tests also showed which foods survive the trip:
 You can't change the cabin air, but you can choose foods that fight back. These tips follow what the research found:
 
 - **Choose strong flavors.** If there's a spicy or Asian-style option, pick it. Fraunhofer found those dishes held up best.
-- **Skip the mild dishes.** Plain fish or chicken loses the most flavor.
+- **Skip the mild dishes.** Mild fish or chicken dishes needed extra salt and herbs in testing.
 - **Try tomato juice.** It's one of the few drinks that tastes better in the air.
 - **Drink fluids.** The [MSD Manual](https://www.msdmanuals.com/professional/special-subjects/medical-aspects-of-travel/air-travel) says very low cabin humidity can dehydrate you, and that "adequate fluid intake and alcohol avoidance" can prevent it.
 - **Pack dry spices.** [TSA says](https://www.tsa.gov/travel/security-screening/whatcanibring/items/spices-dry) dry spices are allowed in carry-on and checked bags. Officers may ask you to take out foods and powders for screening.

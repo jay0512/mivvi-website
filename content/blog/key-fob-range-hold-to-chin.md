@@ -1,7 +1,7 @@
 ---
 title: Does holding a car key fob to your chin really make it reach farther?
 seoTitle: "Does holding a key fob to your chin boost its range?"
-description: Often, a little. The water in your head can couple with the fob's tiny antenna and steer its signal toward the car. Tests and a simulation found a real but modest effect.
+description: Often it does, a little. The water in your head can couple with the fob's antenna and steer its signal toward the car. Tests found a real but modest effect.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -11,7 +11,7 @@ tags:
 boxTitle: Next time the car won't answer
 forParents:
   - "Hold the key fob against your chin or the side of your head. Then press the button."
-  - "If the car doesn't respond, turn the fob a little and try again. Simulations found the boost depends on which way it faces."
+  - "If the car doesn't respond, turn the fob a little and try again. The simulation found the boost depends on which way it faces."
   - "Expect a small gain. One test found at least 20 meters (about 65 feet) of extra range."
   - "If your car unlocks without a button press, keep the key away from your front door."
   - "At night, keep that key in a signal-blocking pouch."
@@ -33,7 +33,7 @@ sources:
 ---
 You press the button on your car key from across the parking lot and nothing happens. Then you hold the key against your chin, press again, and the car beeps. It looks like a silly trick, but it often works, and engineers have tested why.
 
-The short version: the water in your head seems to work with the key's small antenna, and it can steer more of the signal toward the car. Not every test agrees on how much it helps. Here's what's going on, how much it helps, and how thieves use a related trick on keyless cars.
+The short version: the water in your head seems to work with the key's small antenna, and it can steer more of the signal toward the car. Not every test agrees on the size of the effect. Here's what's going on, how much it helps, and how thieves use a related trick on keyless cars.
 
 ## Does holding a key fob to your chin really make it reach farther?
 
@@ -43,13 +43,13 @@ Yes, usually by a modest amount. [CarsGuide tested it](https://www.carsguide.com
 is the minimum extra range, about 65 feet, that [CarsGuide found](https://www.carsguide.com.au/car-news/mythbusters-17974) when it tested the head trick on several cars.
 :::
 
-The same article quotes Dr Karla Ziri-Castro, a telecommunications expert at Queensland University of Technology, who says she uses her head "all the time." Her verdict: "I've tried it on my crappy Corolla and it works."
+The same article quotes Dr. Karla Ziri-Castro, a telecommunications expert at Queensland University of Technology, who says she uses her head "all the time." Her verdict: "I've tried it on my crappy Corolla and it works."
 
 An engineering simulation found the same thing. A team using electromagnetic simulation software, writing on [Siemens' Simcenter blog](https://blogs.sw.siemens.com/simcenter/digital-debunking-using-your-head-to-extend-your-car-remote-range/) (the post was originally published by Altair), modeled a 315 MHz key fob three ways: on its own, held out at arm's length by a human model, and held against the model's head. Adding the body increased the range, and holding the key to the head did best. Their conclusion: "It turns out this hack really does work!"
 
 ## Why would your head help a radio signal?
 
-Your head is mostly water, and water conducts electricity, so pressed against the key it acts like part of the antenna. Dr Ziri-Castro explains it this way: "The human head acts an antenna because you are basically building a capacitor with the water content inside your head."
+Your head is mostly water, and water conducts electricity, so pressed against the key it acts like part of the antenna. Dr. Ziri-Castro explains it this way: "The human head acts an antenna because you are basically building a capacitor with the water content inside your head."
 
 :::diagram key-fob-head
 Pressed to your chin, the key couples its signal to your head, which helps send it on.
@@ -71,7 +71,7 @@ On [The Naked Scientists](https://thenakedscientists.com/articles/questions/does
 
 When you press a button, the fob sends a short radio message that the car is listening for. In the US, [Linx Technologies explains](https://www.digikey.com/es/ptm/l/linx-technologies-inc/understanding-remote-control-and-remote-keyless-entry/tutorial?slide=3), the FCC has set aside the 260 to 470 MHz band for this kind of "command and control data." Europe uses a narrow band from 433.05 to 434.79 MHz, and designers usually pick the middle of it, 433.92 MHz.
 
-Dr Ziri-Castro told CarsGuide that key fobs work at about 300 to 400 MHz, a lower frequency than mobile phones. They are also far weaker. As Cowley put it, "the transmitted power from a little keyless remote is massively less than mobile phones." That weak signal is why a little help from your head can make a difference.
+Dr. Ziri-Castro told CarsGuide that key fobs work at about 300 to 400 MHz, a lower frequency than mobile phones. They are also far weaker. As Cowley put it, "the transmitted power from a little keyless remote is massively less than mobile phones." That weak signal is why a little help from your head can make a difference.
 
 ## What's the best way to try the trick?
 

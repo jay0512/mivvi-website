@@ -1,7 +1,7 @@
 ---
 title: How to protect your parents from AI voice scam calls
 seoTitle: "How to protect your parents from AI voice scams"
-description: Scammers can now copy a family member's voice from a few seconds of audio. The defense is simple: hang up, call back on the number you already have, and agree on a family code word.
+description: Scammers can copy a family member's voice from a few seconds of audio. Hang up, call back on the number you already have, and agree on a family code word.
 published: 2026-12-31
 topic: AI
 tags:
@@ -82,7 +82,7 @@ A scammer can copy a voice but can't answer your child's real phone. Hang up and
 
 ## How does a family code word help?
 
-A family code word is the simplest protection there is: a word or phrase that only your close family knows, agreed in person. If someone calls claiming to be family and asking for help, your parents ask for the word. A cloned voice won't know it.
+A family code word is the simplest protection there is: a word or phrase that only your close family knows, agreed in person. If someone calls claiming to be family and asking for help, your parents ask for the word. A scammer using a cloned voice won't know it.
 
 Pick something that isn't on social media: not a pet's name or a birthday. Agree on it face to face, not by text, and make sure everyone knows it's for emergencies only.
 
@@ -104,7 +104,7 @@ Act immediately, because every minute counts. The sooner a payment is reported, 
 **In other countries:**
 
 - **United States:** call your bank, then report at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
-- **United Kingdom:** call your bank, then report to [Report Fraud](https://www.reportfraud.police.uk/) on 0300 123 2040, which replaced Action Fraud. In Scotland, call Police Scotland on 101.
+- **United Kingdom:** call your bank, then report to [Report Fraud](https://www.reportfraud.police.uk/), which replaced Action Fraud, on 0300 123 2040. In Scotland, call Police Scotland on 101.
 - **Canada:** call your bank, then report to the [Canadian Anti-Fraud Centre](https://antifraudcentre-centreantifraude.ca/) on 1-888-495-8501.
 - **Australia:** call your bank, then report at [Scamwatch](https://www.scamwatch.gov.au/report-a-scam).
 

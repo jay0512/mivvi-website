@@ -1,7 +1,7 @@
 ---
 title: Is it safe to leave a space heater on overnight?
 seoTitle: "Is it safe to leave a space heater on overnight?"
-description: No. US fire safety agencies all say to turn a space heater off when you go to sleep or leave the room. Space heaters and heating stoves were involved in 73% of US home heating fire deaths in 2020–2024, NFPA says.
+description: No. US fire agencies say to turn it off when you sleep or leave. NFPA says space heaters and heating stoves were in 73% of US home heating fire deaths.
 published: 2027-01-02
 topic: Home
 tags:
@@ -10,7 +10,7 @@ tags:
 boxTitle: Before you use a space heater tonight
 forParents:
   - Turn the space heater off before you go to sleep or leave the room.
-  - Keep anything that can burn at least 3 feet (1 meter) from the heater.
+  - Keep anything that can burn at least 3 feet (about 1 meter) from the heater.
   - Plug the heater directly into a wall outlet. Never use an extension cord or power strip.
   - Buy a heater with a testing lab label, overheat protection and a tip-over shut-off.
   - Test smoke alarms and carbon monoxide alarms once a month.
@@ -48,7 +48,7 @@ The CPSC's [heater safety poster](https://www.cpsc.gov/s3fs-public/Portable_Elec
 
 ## How dangerous are space heaters, really?
 
-They're involved in a small share of heating fires but a large share of the deaths. According to [NFPA](https://www.nfpa.org/about-nfpa/press-room/news-releases/2026/us-home-heating-fires-peak-during-winter-months), US fire departments responded to an average of 37,365 home heating equipment fires a year from 2020 to 2024. Those fires caused 417 deaths, 1,260 injuries and $1.2 billion in damage each year.
+They're involved in a much bigger share of heating fire deaths than of the fires themselves. According to [NFPA](https://www.nfpa.org/about-nfpa/press-room/news-releases/2026/us-home-heating-fires-peak-during-winter-months), US fire departments responded to an average of 37,365 home heating equipment fires a year from 2020 to 2024. Those fires caused 417 deaths, 1,260 injuries and $1.2 billion in damage each year.
 
 :::stat 73%
 of US home heating fire deaths in 2020–2024 involved space heaters and heating stoves, even though they were involved in 47% of the fires, [according to NFPA](https://www.nfpa.org/about-nfpa/press-room/news-releases/2026/us-home-heating-fires-peak-during-winter-months).
@@ -68,7 +68,7 @@ Where you set it matters:
 
 - **On the floor:** place it on a solid, flat surface. The [Maryland Department of Health](https://health.maryland.gov/preparedness/Pages/Space-Heater-Safety.aspx) says never to put heaters "on cabinets, tables, furniture, or carpet."
 - **Out of the way:** keep it out of foot traffic. NFPA says, "Never block an exit."
-- **Away from water:** the CPSC says don't put it near water, and never touch it if you're wet.
+- **Away from water:** the CPSC says not to put it near water, and never touch it if you're wet.
 - **Only for heat:** Maryland says space heaters "should never be used to warm bedding, cook food, dry clothing or thaw pipes."
 
 ## Can I plug a space heater into a power strip?

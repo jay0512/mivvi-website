@@ -1,7 +1,7 @@
 ---
 title: Why do you jerk awake just as you fall asleep?
 seoTitle: "Why do I jerk awake when falling asleep? (hypnic jerk)"
-description: That sudden jolt is a hypnic jerk, or sleep start, and up to about 70% of people get them. They're usually harmless, and caffeine, stress and too little sleep can make them happen more.
+description: That sudden jolt is a hypnic jerk, or sleep start, and up to about 70% of people get them. Caffeine, stress and too little sleep can make them more common.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -43,7 +43,7 @@ That jolt is called a hypnic jerk, a hypnagogic jerk or a sleep start. [The Amer
 Sleep starts happen as you drift from awake to asleep. Up to about 70% of people get them, most only now and then.
 :::
 
-Usually it's one strong jerk that moves much of your body, most often the arms and legs. The AASM says it can come with a feeling that you're falling, a "sensory flash", or a short dream or hallucination. Some people even let out a sharp cry.
+Usually it's one strong jerk that moves much of your body, most often the arms and legs. The AASM says it can come with a feeling that you're falling, a "sensory flash," or a short dream or hallucination. Some people even let out a sharp cry.
 
 Doctors file it under myoclonus, the medical word for a quick muscle twitch you can't control. [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/15301-myoclonus-muscle-twitch) lists hypnic jerks with hiccups and the startle reflex, as twitches that happen for normal reasons.
 
@@ -65,7 +65,7 @@ Scientists don't know for certain. The [Sleep Foundation](https://www.sleepfound
 
 **The brainstem idea.** Hypnic jerks seem to start in the brainstem, at the base of the brain. [A 2023 medical paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC10590197/) explains that they probably come from sudden signals sent from the brainstem. They seem to happen because the brain is unsteady while it switches from awake to asleep. The same paper says the jerk comes with a quick rise in heart rate and breathing, felt as "a shock or falling feeling."
 
-**The "check-in" idea.** At [Cleveland Clinic](https://health.clevelandclinic.org/why-do-i-feel-like-im-falling-when-im-falling-asleep-video), sleep specialist Dr. Reena Mehra explains another theory. Light sleep may be light enough that your brain mistakes it for being awake, but it notices your muscles aren't moving. So it sends them a message, a "check-in of sorts", to keep them ready. "The result is likely that feeling of movement, falling or a jerk as your muscles are stimulated," she says.
+**The "check-in" idea.** At [Cleveland Clinic](https://health.clevelandclinic.org/why-do-i-feel-like-im-falling-when-im-falling-asleep-video), sleep specialist Dr. Reena Mehra explains another theory. Light sleep may be light enough that your brain mistakes it for being awake, but it notices your muscles aren't moving. So it sends them a message, a "check-in of sorts," to keep them ready. "The result is likely that feeling of movement, falling or a jerk as your muscles are stimulated," she says.
 
 None of these ideas is proven. What's clear is when the jerks happen: Cleveland Clinic says they're most likely as you first start to fall asleep and in the light sleep right after.
 

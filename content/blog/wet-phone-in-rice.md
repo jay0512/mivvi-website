@@ -1,7 +1,7 @@
 ---
 title: Should you put a wet phone in rice? Apple and Samsung say no
 seoTitle: "Should you put a wet phone in rice?"
-description: Rice is the worst of the usual fixes. Apple says not to put an iPhone in a bag of rice, and a drying test found open air beat rice. Here's what phone makers tell you to do instead.
+description: Rice is the worst of the usual fixes. Apple says not to put an iPhone in rice, and a drying test found open air beat it. Here's what to do instead.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -10,18 +10,18 @@ tags:
   - tech
 boxTitle: If your phone gets wet
 forParents:
-  - "Unplug the phone from every cable and charger at once."
+  - "Unplug the phone from every cable and charger right away."
   - "Don't put the phone in rice. Leave it in a dry place with moving air."
   - "Don't use a hair dryer, heater or compressed air to dry the phone."
   - "Wait at least 5 hours before you charge an iPhone with a cable."
   - "If the phone still acts strange after it dries, take it to a repair shop or service center."
 faq:
   - q: Does putting a wet phone in rice work?
-    a: Not well, and it can make things worse. Apple says not to put an iPhone in a bag of rice because small particles of rice could damage it. In a 2014 test by the used-phone seller Gazelle, dry uncooked rice absorbed the least water of seven drying options, and a sponge left in open air dried the most.
+    a: Not well, and it can make things worse. Apple says not to put an iPhone in a bag of rice because small particles of rice could damage it. In a 2014 test by the used-phone seller Gazelle, dry uncooked rice was the worst of seven options, and a sponge left in open air did better than any drying agent.
   - q: How long should I wait before charging a wet phone?
     a: For an iPhone, Apple says to allow at least 5 hours before you charge it with a cable. If the phone shows a liquid alert, Apple says to try again after at least 30 minutes, and that fully drying can take up to 24 hours. Samsung says not to connect a charger until the phone is fully dry.
   - q: My phone is water resistant. Do I still need to worry?
-    a: Yes. Water resistance has limits. Apple says it is "not permanent" and "might decrease as a result of normal wear," and that liquid damage isn't covered under warranty. Samsung says even its highest-rated phones are tested for 30 minutes at 1.5 meters.
+    a: Yes. Water resistance has limits. Apple says it is "not permanent" and "might decrease as a result of normal wear," and that liquid damage isn't covered under warranty. Samsung says most Galaxy phones are IP68, tested at 1.5 meters for up to 30 minutes.
 sources:
   - Apple, If you see a liquid-detection alert on your iPhone (2024) | https://support.apple.com/en-us/102643
   - Apple, About splash, water, and dust resistance of iPhone 7 and later | https://support.apple.com/en-us/108039
@@ -43,7 +43,7 @@ The other problem is that rice is slow. In 2014, the used-phone seller Gazelle [
 The winner wasn't a material at all. Gazelle says "the sponge that we left in open air performed far better than any of the drying agents," and concluded that "leaving your phone on a shelf may be the best option." This was a company's home-style test, not a scientific study, but it points the same way as the phone makers' advice.
 
 :::stat 24 hours
-In Gazelle's sponge test, dry white rice absorbed the least water in 24 hours of all seven drying options. Open air did better than every one of them.
+In Gazelle's sponge test, dry uncooked rice was the worst of the seven options tested over 24 hours. A sponge left in open air did far better than any of the drying agents.
 :::
 
 ## Why does rice seem to work for some people?
@@ -103,7 +103,7 @@ Samsung doesn't give a number of hours. It says that "even after drying, moistur
 
 It's water resistant, which is not the same thing. The IP rating tells you how much it can take. Samsung [explains](https://www.samsung.com/uk/support/mobile-devices/i-dropped-my-device-in-water/) that in an IP rating, the first number is for dust (0 to 6) and the second is for water (0 to 8).
 
-Apple lists its iPhones as IP67 or IP68, tested to depths from 1 meter up to 6 meters "up to 30 minutes," depending on the model. Samsung says most Galaxy phones are IP68, tested at 1.5 meters for up to 30 minutes.
+Apple lists its iPhones as IP67 or IP68, tested at depths from 1 meter up to 6 meters for "up to 30 minutes," depending on the model. Samsung says most Galaxy phones are IP68, tested at 1.5 meters for up to 30 minutes.
 
 Those tests happen in a lab, and the seals don't last forever. [Apple says](https://support.apple.com/en-us/108039) that water and dust resistance "are not permanent conditions and resistance might decrease as a result of normal wear." It also says liquid damage "is not covered under warranty." Apple advises against swimming or showering with an iPhone, or using it in a sauna or steam room.
 

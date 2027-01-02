@@ -1,7 +1,7 @@
 ---
 title: What causes brain freeze, and how do you stop it fast?
 seoTitle: "What causes brain freeze, and how do you stop it?"
-description: Brain freeze starts on the roof of your mouth, not in your brain. Here's what the cold does to your blood vessels, why the pain shows up in your forehead, and three quick ways to stop it.
+description: Brain freeze starts on the roof of your mouth, not in your brain. Here's what the cold does to your blood vessels, and three quick ways to stop it.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -57,7 +57,7 @@ A small 2012 lab study watched this happen. Researchers from Harvard Medical Sch
 
 When the volunteers felt pain, an artery at the front of the brain, called the anterior cerebral artery, "dilated rapidly and flooded the brain with blood." As the pain faded, the same artery narrowed again. "Blood flow changes actually preceded the pain," study leader Jorge Serrador [told Scientific American](https://www.scientificamerican.com/article/brain-freeze-explained/).
 
-Serrador thinks the rush of blood may protect the brain by bringing in warm blood. "But because the skull is a closed structure," the society's release says, the sudden extra blood "could raise pressure and induce pain." Keep in mind that this was a meeting presentation at the Experimental Biology 2012 conference with 13 people, not a large study. It's a strong clue, not the final answer.
+Serrador thinks the rush of blood may protect the brain by bringing in warm blood. "But because the skull is a closed structure," the society's release says, the sudden extra blood "could raise pressure and induce pain." Keep in mind that this was a small study of 13 people, presented at the Experimental Biology 2012 conference, not a large published trial. It's a strong clue, not the final answer.
 
 ## Why does it hurt in your forehead and not your mouth?
 
@@ -79,7 +79,7 @@ Warm the roof of your mouth back up. [Cleveland Clinic](https://my.clevelandclin
 - **Press your tongue to the roof of your mouth.** You can use your thumb, too. This moves warmth to the cold spot.
 - **Sip something lukewarm.** Drink a warm or room-temperature liquid, "not cold and not hot."
 
-BrainFacts.org gives the same two tips: press your tongue to the top of your mouth, or drink room-temperature water. Either way, the pain usually stops on its own within a few seconds to two minutes, Cleveland Clinic says.
+BrainFacts.org gives two of the same tips: press your tongue to the top of your mouth, or drink room-temperature water. Either way, the pain usually stops on its own within a few seconds to two minutes, Cleveland Clinic says.
 
 :::tip
 To prevent brain freeze, eat and drink very cold things slowly. On freezing days, a scarf or face mask over your mouth helps too, Cleveland Clinic says.
@@ -97,7 +97,7 @@ ICHD-3 also says brain freeze is common "especially among those with" migraine. 
 
 ## When should you see a doctor?
 
-Brain freeze on its own is harmless. [Cleveland Clinic says](https://my.clevelandclinic.org/health/symptoms/21478-brain-freeze) "you don't need medical attention for a brain freeze," and that, unlike a migraine, it doesn't cause other symptoms like nausea.
+Only if your headaches don't fit the brain freeze pattern. Brain freeze on its own is harmless. [Cleveland Clinic says](https://my.clevelandclinic.org/health/symptoms/21478-brain-freeze) "you don't need medical attention for a brain freeze," and that, unlike a migraine, it doesn't cause other symptoms like nausea.
 
 :::warning
 A brain freeze comes right after something cold and fades within minutes. If you get frequent headaches that last a while, or a headache that doesn't fit that pattern, talk to your doctor.

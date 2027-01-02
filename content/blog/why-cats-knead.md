@@ -1,7 +1,7 @@
 ---
 title: Why do cats knead? It starts with a kitten's first meal
 seoTitle: "Why do cats knead? The real reasons cats make biscuits"
-description: Kittens knead their mother's belly to get milk flowing, and many cats keep doing it as adults. It usually means a cat feels relaxed, and it may also leave the cat's scent behind.
+description: Kittens knead their mother's belly to get milk flowing, and many cats keep doing it as adults. It usually means a cat feels relaxed, and it may leave scent.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -27,13 +27,13 @@ sources:
   - Cats Protection, Why do cats knead? (2018) | https://www.cats.org.uk/cats-blog/why-do-cats-knead
   - Humane World for Animals, Why declawing is bad for your cat | https://www.humaneworld.org/resources/why-declawing-bad-your-cat
 ---
-That slow, rhythmic pushing on your lap, the one people call "making biscuits", is a habit from your cat's first days of life. Newborn kittens knead their mother's belly while they nurse, to get the milk flowing. Many cats simply never stop.
+That slow, rhythmic pushing on your lap, the one people call "making biscuits," is a habit from your cat's first days of life. Newborn kittens knead their mother's belly while they nurse, to get the milk flowing. Many cats simply never stop.
 
 Your grown cat isn't expecting milk from you. Scientists think the habit stays because it feels good and helps a cat bond, and kneading may also leave the cat's scent behind. Here's what is known, what is only a good guess, and what to do about the claws.
 
 ## Why do cats knead?
 
-Cats start kneading as kittens, to help their mother's milk flow. [Cats Protection](https://www.cats.org.uk/cats-blog/why-do-cats-knead), a UK cat charity, says kittens knead "around the teat of their mother to better stimulate the flow of milk." Researchers at the University of Adelaide's School of Animal and Veterinary Science [write that](https://theconversation.com/why-do-cats-knead-192743) kneading "is associated with suckling, which helps stimulate a mother cat's milk supply", and that it likely evolved for this reason.
+Cats start kneading as kittens, to help their mother's milk flow. [Cats Protection](https://www.cats.org.uk/cats-blog/why-do-cats-knead), a UK cat charity, says kittens knead "around the teat of their mother to better stimulate the flow of milk." Researchers at the University of Adelaide's School of Animal and Veterinary Science [write that](https://theconversation.com/why-do-cats-knead-192743) kneading "is associated with suckling, which helps stimulate a mother cat's milk supply," and that it likely evolved for this reason.
 
 The nursing part is the one explanation all the sources in this post agree on. The reasons adult cats keep doing it are less certain, and we'll get to them below.
 
@@ -87,6 +87,6 @@ Don't declaw a cat to stop the scratches. Humane World for Animals says "Declawi
 
 ## When is kneading a sign of a problem?
 
-Kneading on its own is normal. A change in the pattern is the thing to watch for. VCA says to contact your vet if kneading happens in unusual places or increases, especially if your cat is also hiding or eating differently. The reason is "to rule out anything that could be causing discomfort."
+When the pattern changes. Kneading on its own is normal, so watch for a change in how or where your cat does it. VCA says to contact your vet if kneading happens in unusual places or increases, especially if your cat is also hiding or eating differently. The reason is "to rule out anything that could be causing discomfort."
 
 The Adelaide researchers add a second warning sign. Some cats knead and suck on fabric at the same time. If this is very frequent, goes on for a long time, seems compulsive, or damages the cat's paws, legs or mouth, they write, "it may be a sign your cat is stressed or in pain and needs to see a vet." They note that Siamese and Birman cats are especially prone to it.

@@ -1,7 +1,7 @@
 ---
 title: Does incognito or private browsing mode really hide what you do online?
 seoTitle: "Does incognito mode hide your browsing?"
-description: Only from other people who use your device. Private mode stops the browser saving your history, cookies and form entries, but websites, Google and whoever runs your network can still see what you do.
+description: Private mode hides your browsing only from other people who use your device. Websites, Google and whoever runs your network can still see what you do.
 published: 2027-01-02
 topic: Computers
 tags:
@@ -17,7 +17,7 @@ forParents:
   - "On a work or school computer, assume your employer or school can see your browsing, even in a private window."
 faq:
   - q: Can my internet provider see what I do in incognito mode?
-    a: Yes. Google's Chrome help page says organizations that manage your network, "like your school, employer, or internet service provider", may be able to observe your activity in Incognito. Private mode only changes what your browser saves on your own device. It doesn't hide your traffic from the network it travels over.
+    a: Yes. Google's Chrome help page says organizations that manage your network, "like your school, employer, or internet service provider," may be able to observe your activity in Incognito. Private mode only changes what your browser saves on your own device. It doesn't hide your traffic from the network it travels over.
   - q: What does incognito mode actually delete?
     a: When you close all your Incognito windows, Chrome says it doesn't keep a record of the sites you visited or their site data, such as cookies. Microsoft says Edge's InPrivate mode doesn't save browsing history, cookies, site data or form entries on your device. Files you downloaded and bookmarks you saved are kept.
   - q: What was the Google incognito lawsuit about?
@@ -40,7 +40,7 @@ Google agreed to say this plainly on the Incognito screen as part of settling a 
 
 ## What does private browsing actually do?
 
-It stops your browser saving your history, cookies and form entries once you close the private window. [Google says](https://support.google.com/chrome/answer/95464) Chrome "limits the information that's saved to your device," and that after the session ends, it "doesn't retain site data or a record of the sites you visited." While the window is open, Chrome keeps some cookies and site data so websites work, then removes them when the session ends.
+It stops your browser from saving your history, cookies and form entries once you close the private window. [Google says](https://support.google.com/chrome/answer/95464) Chrome "limits the information that's saved to your device," and that after the session ends, it "doesn't retain site data or a record of the sites you visited." While the window is open, Chrome keeps some cookies and site data so websites work, then removes them when the session ends.
 
 The other big browsers work much the same way:
 
@@ -117,5 +117,5 @@ When the person you want to keep something from uses the same device as you.
 - **Not for hiding from websites or Google:** sites still see your visit, and Google still gets data from sites that use its services.
 
 :::tip
-Before you hand a shared computer back, check that every private window is closed and look in the Downloads folder.
+Before you hand a shared computer back, close every private window. Then check the Downloads folder.
 :::

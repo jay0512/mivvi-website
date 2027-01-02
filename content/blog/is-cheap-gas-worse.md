@@ -1,7 +1,7 @@
 ---
 title: Is cheap gas worse than brand-name gas? Look for one sign
 seoTitle: "Is cheap gas worse? What Top Tier gas means"
-description: Gas from different brands often travels through the same pipes. What makes a difference is the cleaning additive mixed in at the end, and the price doesn't tell you how much is in there. A sign called Top Tier does.
+description: Brands often share the same gas. The difference is the cleaning additive mixed in at the end, and a Top Tier sign tells you more than the price.
 published: 2026-12-31
 topic: Everyday
 tags:
@@ -13,7 +13,7 @@ relatedReels:
   - is-expensive-gas-really-better
 forParents:
   - "Look for the Top Tier sign, or check the brand on toptiergas.com."
-  - "Among Top Tier stations, choose the cheaper one."
+  - "Among Top Tier stations, choose the cheapest one."
   - "Use the grade your car's manual asks for."
 faq:
   - q: Is cheap gas bad for your car?
@@ -31,17 +31,17 @@ sources:
   - Costco, Kirkland Signature gasoline | https://www.costco.com/fuel-promise.html
   - TOP TIER, history and station finder | https://www.toptiergas.com/history/
 ---
-You'd think the expensive gas station sells better gas. Often, the expensive gas and the cheap gas came down the same pipe. The real difference is a small splash of cleaning additive added at the very end, and you can't tell how much there is from the price.
+You'd think the expensive gas station sells better gas. Often, the expensive gas and the cheap gas came down the same pipe. The real difference is a small splash of cleaning additive mixed in at the very end, and you can't tell how much there is from the price.
 
 ## Does all gas come from the same place?
 
-A lot of it does. The [US Energy Information Administration](https://eia.gov/energyexplained/gasoline/where-our-gasoline-comes-from.php) says gas from different refineries is "often sent through shared pipelines in batches", and that the batches aren't kept apart, so "some mixing" happens on the way. Different companies' stations in the same area may buy their gas from the same storage terminal.
+A lot of it does. The [US Energy Information Administration](https://eia.gov/energyexplained/gasoline/where-our-gasoline-comes-from.php) says gas from different refineries is "often sent through shared pipelines in batches," and that the batches aren't kept apart, so "some mixing" happens on the way. Different companies' stations in the same area may buy their gas from the same storage terminal.
 
 According to the convenience store trade group [NACS](https://www.convenience.org/Topics/Fuels/How-Branded-Gasoline-Stations-Work), gas "doesn't become a specific brand until it's delivered to the store." Before that, it's just generic fuel.
 
 ## So what makes one brand different?
 
-Additives. As the EIA puts it, the only difference between one company's gas and another's is "the small amount of additives they might blend into gasoline before delivery". Each brand has its own blend, which, NACS says, gets "spritzed into their fuel when it leaves the terminal in a tanker truck."
+Additives. As the EIA puts it, the only difference between one company's gas and another's is "the small amount of additives they might blend into gasoline before delivery." Each brand has its own blend, which, NACS says, gets "spritzed into their fuel when it leaves the terminal in a tanker truck."
 
 The most important additive is detergent. It isn't dish soap: it's a chemical that stops sticky carbon deposits from building up inside your engine.
 

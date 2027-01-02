@@ -1,7 +1,7 @@
 ---
 title: Is the five-second rule real? What happens when food hits the floor
 seoTitle: "Is the five-second rule real? What science says"
-description: Not really. Rutgers researchers found bacteria can jump onto dropped food in under a second, and that how wet the food is and what it lands on matter as much as time.
+description: Rutgers researchers found bacteria can jump onto dropped food in under a second, and that how wet the food is and what it lands on matter as much as time.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -51,7 +51,7 @@ They dropped food onto dirty surfaces in a lab, over and over. The study was pub
 - **Four contact times:** less than one second, 5 seconds, 30 seconds and 300 seconds (five minutes).
 - **One type of bacteria:** Enterobacter aerogenes, which [Rutgers describes](https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe) as a harmless "cousin" of Salmonella. The paper says it attaches to surfaces in a way similar to Salmonella.
 
-The surfaces were coated with bacteria and left to dry for five hours. Then the food was dropped from a height of 12.5 cm, about 5 inches, and left for the set time. In all, Rutgers says the team ran 128 scenarios, each repeated 20 times, for 2,560 measurements.
+The surfaces were coated with bacteria and left to dry for five hours. Then the food was dropped from a height of 12.5 cm (about 5 inches) and left for the set time. In all, Rutgers says the team ran 128 scenarios, each repeated 20 times, for 2,560 measurements.
 
 ## Which foods pick up the most germs?
 

@@ -1,7 +1,7 @@
 ---
 title: Why is ice slippery? Scientists are still arguing about it
 seoTitle: "Why is ice so slippery?"
-description: The pressure-melting story you learned in school doesn't hold up. Here's what scientists think makes ice slippery, why it's slipperiest below freezing, and how to walk on it safely.
+description: The pressure-melting idea doesn't hold up. Here's what scientists think makes ice slippery, why it's slipperiest below freezing, and how to walk on it.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -13,7 +13,7 @@ forParents:
   - Walk like a penguin. Take short steps, point your feet out a little, and walk flat-footed.
   - Keep your hands out of your pockets, so you can use them for balance.
   - Wear boots with rubber soles. Avoid heels and leather soles on icy days.
-  - If the road looks wet and the temperature is near freezing, drive as if it is ice.
+  - If the road looks wet and the temperature is near freezing, treat the road as ice.
   - Slow down on bridges and overpasses. They freeze before other roads.
 faq:
   - q: Does pressure from your feet melt ice and make it slippery?

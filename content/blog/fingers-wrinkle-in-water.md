@@ -1,7 +1,7 @@
 ---
 title: Why do your fingers wrinkle in water? It's your nerves, not soggy skin
 seoTitle: "Why do your fingers wrinkle in water?"
-description: Pruney fingers aren't just skin soaking up water. Your nervous system narrows the blood vessels under your fingertips, and the skin above them folds into wrinkles.
+description: Pruney fingers aren't just skin soaking up water. Your nerves narrow the blood vessels under your fingertips, and the skin above them folds into wrinkles.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -12,7 +12,7 @@ forParents:
   - Don't worry about wrinkly fingers after a bath or a swim. Cleveland Clinic says it's harmless and happens to everyone.
   - If skin looks wrinkly and you haven't been in water, talk to your doctor.
   - If your palms turn white, puffy and wrinkled within about 3 minutes in water, ask a doctor about it.
-  - After a shower or bath, towel-dry, then put on moisturizer.
+  - After a shower or bath, towel-dry. Then put on moisturizer.
 faq:
   - q: Why do fingers wrinkle in water?
     a: Your nervous system causes it. When your hands stay in water, nerves tell the small blood vessels under the skin of your fingertips to narrow. The soft tissue under the skin shrinks a little, and the skin on top folds into wrinkles.
@@ -58,7 +58,7 @@ So the water is the trigger. The narrowing blood vessels do the actual wrinkling
 
 Fingers with damaged nerves stay smooth. In the 1930s, the researchers Lewis and Pickering "observed an absence of wrinkling in anesthetized or denervated areas even after prolonged immersion," [the clinical review says](https://www.scielo.br/j/anp/a/hdzv9mY7G9wPkyCvCHwcv9q/). "Denervated" means the nerve supply was cut or lost.
 
-Doctors turned this into a test. The review says a doctor named O'Riain first described the procedure in 1973: the hand and forearm soak in water at 40 °C (104 °F) for 30 minutes, then the doctor checks how much each finger has wrinkled. The [2014 PLOS ONE paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949) calls it "a bedside test of sympathetic nerve function."
+Doctors turned this into a test. The review says a doctor named O'Riain first described the procedure in 1973: the hand and forearm soak in water at 40°C (104°F) for 30 minutes, then the doctor checks how much each finger has wrinkled. The [2014 PLOS ONE paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949) calls it "a bedside test of sympathetic nerve function."
 
 Today, the review says, the test is used as a screening tool for small-fiber neuropathy, a kind of nerve damage in the smallest nerves, especially where a skin biopsy isn't available. In one study the review describes, people with diabetes wrinkled much less than people without it.
 
@@ -83,7 +83,7 @@ A year later, another team tried a similar test with 40 people. [Their 2014 pape
 So the grip idea is a good guess with mixed evidence. What's settled is how the wrinkles form, not why we have them.
 
 :::tip
-If you want to see the effect yourself, soak one hand in warm water and keep the other dry. Compare your fingertips after a few minutes, then again after 20 or 30 minutes.
+If you want to see the effect yourself, soak one hand in warm water. Keep the other hand dry. Compare your fingertips after a few minutes, then again after 20 or 30 minutes.
 :::
 
 ## Do your fingers wrinkle the same way every time?
@@ -101,7 +101,7 @@ Wrinkly fingers after a bath, swim or dishwashing are normal. "Yes, developing p
 There are two cases where sources say to check with a doctor:
 
 - **If your skin looks wrinkly and you haven't been in water:** Cleveland Clinic says this "may signal a health condition," such as dehydration, lupus, lymphedema, thyroid disease, scleroderma or Raynaud's disease. "In those cases, it's always best to talk to your doctor about your symptoms," it says.
-- **If your palms wrinkle very fast and turn puffy and white:** this can be a rare condition called aquagenic wrinkling of the palms. [DermNet says](https://dermnetnz.org/topics/aquagenic-wrinkling-of-the-palms) it "often occurs after just 3 minutes" in water, and is most often seen in people with cystic fibrosis or who carry the gene. DermNet says the diagnosis "should prompt an early workup for cystic fibrosis."
+- **If your palms wrinkle very fast and turn puffy and white:** this can be a rare condition called aquagenic wrinkling of the palms. [DermNet says](https://dermnetnz.org/topics/aquagenic-wrinkling-of-the-palms) it "often occurs after just 3 minutes" in water, and is most often seen in people who have cystic fibrosis or carry the gene. DermNet says the diagnosis "should prompt an early workup for cystic fibrosis."
 
 :::warning
 This post explains how wrinkling works. It can't tell you what your own skin means. If you're worried, ask a doctor or a dermatologist.

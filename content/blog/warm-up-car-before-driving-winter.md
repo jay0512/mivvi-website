@@ -1,7 +1,7 @@
 ---
 title: Should you warm up your car before driving in winter?
 seoTitle: "Should you warm up your car before driving in winter?"
-description: Not for long. The US Department of Energy says most carmakers recommend driving off gently after about 30 seconds, even on the coldest days. Longer idling wastes fuel and doesn't warm the engine faster.
+description: You only need about 30 seconds, even on the coldest days, the US Department of Energy says. Then drive off gently. Longer idling wastes fuel.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -97,7 +97,7 @@ The fix is to warm it while it's still plugged in. [Fueleconomy.gov says](https:
 
 ## Is idling against the law?
 
-In some places, yes. The [Department of Energy guide](https://www.energy.gov/sites/default/files/2021-12/ES-ConsumerGuide-Vehicle-Idling-508.pdf) says "some jurisdictions have laws against it" and that you could be fined for idling unnecessarily in Massachusetts, Maryland, New Hampshire, New Jersey, Vermont, Hawaii, and parts of California, Colorado, New York, Ohio, Utah and other states. The Argonne researchers note that in some places, "idling an unattended vehicle is illegal."
+In some places, yes. The [Department of Energy guide](https://www.energy.gov/sites/default/files/2021-12/ES-ConsumerGuide-Vehicle-Idling-508.pdf) says "some jurisdictions have laws against it" and that you could be fined for idling unnecessarily in Massachusetts, Maryland, New Hampshire, New Jersey, Vermont, Hawaii, and parts of California, Colorado, New York, Ohio, Utah, and other states. The Argonne researchers note that in some places, "idling an unattended vehicle is illegal."
 
 Rules differ by city and state, so check your local rules before you leave a car running in the driveway.
 

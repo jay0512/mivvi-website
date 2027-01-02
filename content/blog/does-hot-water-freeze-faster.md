@@ -1,7 +1,7 @@
 ---
 title: Does hot water freeze faster than cold? The Mpemba effect, explained
 seoTitle: "Does hot water freeze faster than cold water?"
-description: Usually not. The idea is called the Mpemba effect, after a Tanzanian student's ice cream. A careful 2016 study found no real evidence for it in water, but physicists have seen a similar effect in tiny particles.
+description: Usually not. It's called the Mpemba effect, after a Tanzanian student's ice cream, and a careful 2016 study found no real evidence for it in water.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -71,7 +71,7 @@ Burridge and Linden say all four likely affect cooling "to differing extents," a
 
 ## Why did some experiments seem to show it?
 
-Because small setup details can change the result. Burridge and Linden found that if the thermometer in the water was placed just 1 centimeter higher or lower, about 0.4 inches, their own data could have looked like the Mpemba effect, "quite incorrectly."
+Because small setup details can change the result. Burridge and Linden found that if the thermometer in the water was placed just 1 centimeter (about 0.4 inches) higher or lower, their own data could have looked like the Mpemba effect, "quite incorrectly."
 
 They also found that in studies that reported the effect, the authors either couldn't repeat it reliably or didn't report exactly how high in the water they measured the temperature. Most of those results showed only a "marginal" difference between the hot and cold samples. The only data showing a strong effect across many temperatures came from a single study, Mpemba and Osborne's original 1969 paper.
 
@@ -92,7 +92,7 @@ Their own department is careful about what this means for water. A [2022 Simon F
 Use cold tap water. It won't freeze slower in any way you'll notice, based on the best tests. And there's a health reason, too. The US Environmental Protection Agency says to "use only cold water for drinking, cooking and making baby formula," on its [page about lead in drinking water](https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water). Ice in your drink is water you drink. The EPA also notes that "boiling water does not remove lead from water."
 
 :::tip
-Want to test it yourself? Use two identical cups with the same amount of water, put them side by side in the freezer, and check them every 15 minutes. Then try it again. If you get different answers on different days, you've just found out why scientists have argued about this for more than 50 years.
+Want to test it yourself? Use two identical cups with the same amount of water. Put them side by side in the freezer. Check them every 15 minutes. Then try it again. If you get different answers on different days, you've just found out why scientists have argued about this for more than 50 years.
 :::
 
 For another everyday puzzle about water and your body, see [why your fingers wrinkle in water](/blog/fingers-wrinkle-in-water/). And for what cold does to the things in your pocket, see [why your phone battery dies in the cold](/blog/phone-battery-dies-in-cold/).

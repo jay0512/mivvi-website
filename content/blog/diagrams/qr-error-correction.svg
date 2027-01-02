@@ -22,5 +22,5 @@
 <rect x="40" y="400" width="640" height="130" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
 <text x="64" y="440" font-size="21" text-anchor="start" font-weight="900">Scam to watch for: a sticker over the real code</text>
 <text x="64" y="470" font-size="21" text-anchor="start" font-weight="800">on a parking meter. Check the link before you pay.</text>
-<text x="64" y="506" font-size="19" text-anchor="start" font-weight="700">Scammers call it quishing: QR code phishing.</text>
+<text x="64" y="506" font-size="19" text-anchor="start" font-weight="700">This scam is called quishing: QR code phishing.</text>
 </svg>

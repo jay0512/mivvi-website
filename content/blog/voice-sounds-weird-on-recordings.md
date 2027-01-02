@@ -1,7 +1,7 @@
 ---
 title: Why does your voice sound so weird on recordings?
 seoTitle: "Why does my voice sound different on recordings?"
-description: When you talk, you hear your voice through the air and through your skull, which makes it sound deeper to you. A recording only catches the air part, the version everyone else hears.
+description: You hear your own voice through the air and through your skull, which makes it sound deeper. A recording catches only the air part, the version others hear.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -12,7 +12,7 @@ forParents:
   - Expect your recorded voice to sound higher and thinner. A microphone picks up only the sound that travels through the air.
   - Trust the recording. It is closer to how other people hear you than the voice in your head.
   - To hear the other half, put in earplugs and talk. You then hear mostly the sound that travels through your head.
-  - If a recording makes you wince, go easier on yourself. Researchers say your inner critic is probably overreacting.
+  - If a recording makes you wince, go easier on yourself. An ear doctor says your inner critic is probably overreacting.
 faq:
   - q: Why does my voice sound different on a recording?
     a: When you speak, you hear your voice through the air and also through the bones of your skull. Scientific American explains that the head boosts the deeper, lower-frequency vibrations of your voice. A recording only captures the sound that travels through the air, so it loses that deeper part and sounds thinner to you.
@@ -57,7 +57,7 @@ Neel Bhatt, an otolaryngologist (ear, nose and throat doctor) at the University 
 You can hear the bone-only version too. Scientific American suggests "putting in earplugs so you hear only bone-conducted vibrations." With your ears blocked, you hear mostly the version that travels through your head.
 :::
 
-That effect has a name: the occlusion effect. Acoustics researchers at [ÉTS Montréal](https://etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect), an engineering university, describe it as "increased perception of body-conducted physiological sounds like our own voice, breathing, chewing, and heartbeat" when the ear canal is blocked. They note it is "especially significant at low frequencies." The same goes for your chewing and breathing.
+That effect has a name: the occlusion effect. Acoustics researchers at [ÉTS Montréal](https://etsmtl.ca/en/news/when-earplugs-become-annoying-occlusion-effect), an engineering university, describe it as "increased perception of body-conducted physiological sounds like our own voice, breathing, chewing, and heartbeat" when the ear canal is blocked. They note it is "especially significant at low frequencies."
 
 ## Is the recording what other people hear?
 

@@ -1,7 +1,7 @@
 ---
 title: Why do onions make you cry, and what actually helps?
 seoTitle: "Why onions make you cry and how to stop it"
-description: Cutting an onion breaks its cells and sets off a two-enzyme reaction that makes an eye-stinging gas. A sharp knife, slow cuts and goggles have the best evidence.
+description: Cutting an onion breaks its cells and starts a two-enzyme reaction that makes an eye-stinging gas. A sharp knife, slow cuts and goggles have the best evidence.
 published: 2027-01-02
 topic: Home
 tags:
@@ -36,7 +36,7 @@ And the way you cut changes how much of it reaches your face. Here's what's goin
 
 ## What happens when you cut an onion?
 
-Cutting breaks open the onion's cells, and that lets chemicals that were kept apart mix and react. Onions take up sulfur from the soil they grow in, and store some of it in a sulfur compound. The [Royal Society of Chemistry explains](https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article) that damaged cells release "little biological bags filled with alliinase," an enzyme (a natural molecule that speeds up a reaction). Alliinase turns the sulfur compound into a sulfur-containing acid.
+Cutting breaks open the onion's cells, and that lets chemicals that were kept apart mix and react. Onions take up sulfur from the soil they grow in and store some of it in a sulfur compound. The [Royal Society of Chemistry explains](https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article) that damaged cells release "little biological bags filled with alliinase," an enzyme (a natural molecule that speeds up a reaction). Alliinase turns the sulfur compound into a sulfur-containing acid.
 
 :::diagram onion-tear-chain
 Two enzymes turn a sulfur compound into the gas that reaches your eyes. A sharp knife breaks fewer cells.
@@ -52,7 +52,7 @@ That opened a door. According to The Scientist, the finding suggested "it might 
 
 ## Why does the gas make your eyes water?
 
-The gas irritates nerves in the front of your eye, and your eye makes tears to wash it out. The Cornell researchers who studied onion cutting write in [their paper](https://arxiv.org/abs/2505.06016) that when propanethial S-oxide "reaches human eyes chemical activates the ciliary nerves in the cornea and cause tears." The cornea is the clear front surface of the eye.
+The gas irritates nerves in the front of your eye, and your eye makes tears to wash it out. The Cornell researchers who studied onion cutting explain in [their paper](https://arxiv.org/abs/2505.06016) that when propanethial S-oxide reaches your eyes, it activates nerves in the cornea, and that causes tears. The cornea is the clear front surface of the eye.
 
 Crying is your body's cleanup crew. "One of the reasons we cry is to rinse harmful things such as dust and in this case acid out of our eyes," Bruce Bryant of the Monell Chemical Senses Center [told PBS NewsHour](https://www.pbs.org/newshour/rundown/why-do-onions-make-us-cry).
 
@@ -63,7 +63,7 @@ Yes, and there's now a study to back it up. A Cornell team filmed steel blades c
 The mist is fast. The droplets shot out at an estimated 5 to 40 meters per second and rose up to two-thirds of a meter into the air. For comparison, Cornell notes that a cough propels droplets at up to 20 meters per second.
 
 :::stat 40x
-more droplets came out when the researchers used blunter blades instead of sharper ones, [according to the Cornell team's paper](https://arxiv.org/abs/2505.06016).
+more droplets, at most, came out when the researchers used blunter blades instead of sharper ones, [according to the Cornell team's paper](https://arxiv.org/abs/2505.06016).
 :::
 
 Speed mattered too. Cutting faster produced about four times as many droplets. Sharper blades made not only fewer droplets but slower ones. The authors say this gives "experimental validation for the widely held belief that sharpening knives reduces onion-induced tearing." Their advice, in [Cornell's words](https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry): "Cut onions slowly with a sharpened blade."
@@ -84,10 +84,10 @@ Keeping the gas away from your eyes works best. Here's how the common tips stack
 
 - **Goggles:** The simplest fix. The [Royal Society of Chemistry](https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article) suggests swimming goggles, though it admits they're "hardly a trendy look in the kitchen." If the gas can't touch your eyes, it can't make them water.
 - **A sharp knife, used slowly:** Backed by the Cornell study above.
-- **Bread in your mouth, a lit candle, a fan:** These are folk remedies. We couldn't find a proper study of any of them. One writer tried several on herself for a [Scientific American blog post](https://www.scientificamerican.com/blog/doing-good-science/kitchen-science-evaluating-methods-of-self-defense-against-onions/), one onion each, and said herself that a test like that can't prove much. In her try, only swim goggles stopped the tears completely.
+- **Bread in your mouth, a lit candle, a fan:** These are folk remedies. We couldn't find a proper study of any of them. One writer tried several on herself for a [Scientific American blog post](https://www.scientificamerican.com/blog/doing-good-science/kitchen-science-evaluating-methods-of-self-defense-against-onions/), one onion each, and admitted that a test like that can't prove much. In her try, only swimming goggles stopped the tears completely.
 
 :::tip
-If you cook with onions a lot, sharpening your knife may be the one change that helps every single time, and it makes the rest of your cooking easier too.
+If you cook with onions a lot, sharpening your knife may be the one change that helps every time, and it makes the rest of your cooking easier too.
 :::
 
 ## Are there onions that don't make you cry?

@@ -1,7 +1,7 @@
 ---
 title: How does your phone know where you are indoors, where GPS can't reach?
 seoTitle: "How does my phone know my location indoors?"
-description: Indoors, your phone leans on the Wi-Fi networks and cell towers around it, matched against a huge map of where those signals are. GPS is only part of the answer.
+description: Indoors, your phone leans on nearby Wi-Fi networks and cell towers, matched against a huge map of where those signals are. GPS is only part of the answer.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -33,7 +33,7 @@ sources:
 ---
 You might think the blue dot on your phone's map comes from satellites. Outdoors, a lot of it does. But inside a mall, an office or your own kitchen, GPS often can't get through. What your phone uses instead is the Wi-Fi around you.
 
-Every Wi-Fi network nearby works like a landmark. Your phone notices which ones are around, and Apple or Google look them up in a giant map of where those networks are. Both companies describe it in terms of the networks nearby, not only the one you're connected to.
+Every Wi-Fi network nearby works like a landmark. Your phone notices which ones are around, and Apple or Google looks them up in a giant map of where those networks are. Both companies describe it in terms of the networks nearby, not only the one you're connected to.
 
 ## Why doesn't GPS work well indoors?
 

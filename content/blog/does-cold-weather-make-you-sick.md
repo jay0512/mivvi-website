@@ -17,7 +17,7 @@ forParents:
   - If you're sick, stay home and away from others.
 faq:
   - q: Can you catch a cold from being cold?
-    a: No. A cold is caused by a virus, and the CDC says more than 200 respiratory viruses can cause one. Cleveland Clinic family physician Neha Vyas puts it this way, "You can't get a cold from the cold weather itself, but you can get a cold indirectly from cold weather environments."
+    a: No. A cold is caused by a virus, and the CDC says more than 200 respiratory viruses can cause one. Cleveland Clinic family physician Neha Vyas puts it this way: "You can't get a cold from the cold weather itself, but you can get a cold indirectly from cold weather environments."
   - q: Why do people get sick more in winter?
     a: Several things add up. People spend more time indoors, close to each other. Lab studies suggest a chilled nose fights viruses less well, and that flu spreads more easily in cold, dry air. The CDC also notes that flu and RSV usually circulate in winter.
   - q: When should I see a doctor for a cold?
@@ -58,7 +58,7 @@ It may. A lab study by Benjamin Bleier, a nose specialist at Massachusetts Eye a
 Cold weather doesn't make the virus. It can make it easier for a virus to reach you and take hold.
 :::
 
-When a virus or bacteria lands in your nose, the cells lining it release tiny sacs called extracellular vesicles. [Bleier told CNN](https://abc7ny.com/post/cold-flu-covid-19-winter/12544468/) that these "act as decoys, so now when you inhale a virus, the virus sticks to these decoys instead of sticking to the cells." Under attack, the study found, the nose makes 160% more of them.
+When a virus or bacterium lands in your nose, the cells lining it release tiny sacs called extracellular vesicles. [Bleier told CNN](https://abc7ny.com/post/cold-flu-covid-19-winter/12544468/) that these "act as decoys, so now when you inhale a virus, the virus sticks to these decoys instead of sticking to the cells." Under attack, the study found, the nose makes 160% more of them.
 
 Cold gets in the way. The team had four volunteers breathe 40°F (4.4°C) air for 15 minutes. That cooled the inside of the nose by as much as 9°F (5°C). In the lab, [Northeastern reports](https://news.northeastern.edu/2022/12/06/why-are-colds-more-common-in-winter), nose tissue was then grown at 37°C, normal body temperature, and at 32°C, the cooler nose temperature on a cold day. At the lower temperature, the nose made "a sparser net of fewer extracellular vesicles."
 
@@ -82,7 +82,7 @@ Yale said the finding "may confirm the popular, yet contested, notion that peopl
 
 In animal tests, yes. In a [2007 study](https://pubmed.ncbi.nlm.nih.gov/17953482/), Anice Lowen, Peter Palese and colleagues at Mount Sinai School of Medicine in New York ran 20 experiments with guinea pigs and flu virus. They tested humidity from 20% to 80% and temperatures of 5°C, 20°C and 30°C (41°F, 68°F and 86°F). The result: "both cold and dry conditions favor transmission."
 
-Infected guinea pigs kept at 5°C shed the most virus for about 40 hours longer than those kept at 20°C. That extra shedding likely explains why the virus spread more in the cold. Interestingly, the animals' immune responses looked about the same at both temperatures.
+Infected guinea pigs kept at 5°C shed virus for about 40 hours longer than those kept at 20°C. That extra shedding likely explains why the virus spread more in the cold. Interestingly, the animals' immune responses looked about the same at both temperatures.
 
 The [CDC notes](https://www.cdc.gov/common-cold/about/index.html) that flu and RSV usually circulate in winter, while other cold viruses are more common in spring, summer or fall. You can get a cold any time of year.
 

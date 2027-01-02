@@ -114,7 +114,7 @@ Error correction makes a QR code hard to break, but it does nothing to tell you 
 
 Look at the link, then decide. Your phone usually shows the web address before it opens it.
 
-- **Read the address first.** The FTC says many QR readers preview the link, and to "make sure there are no spelling mistakes or switched letters in the link before you click."
+- **Read the address first.** The FTC notes that many QR readers preview the link, and says to "make sure there are no spelling mistakes or switched letters in the link before you click."
 - **Check for a sticker.** The FBI says to make sure a physical code hasn't been tampered with, such as a sticker placed over the original.
 - **Pay for parking through the official app.** The FBI advises downloading apps from your phone's app store, not from a QR code, and typing in a web address you know and trust instead of paying through a site you reached by scanning.
 - **Skip codes you weren't expecting.** The FTC says not to scan a code in an email or text you weren't expecting, especially one that urges you to act right away. If it might be real, contact the company using a phone number or website you know.

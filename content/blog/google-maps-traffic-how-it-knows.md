@@ -1,7 +1,7 @@
 ---
 title: How does Google Maps know there's a traffic jam ahead?
 seoTitle: "How does Google Maps know about traffic?"
-description: Mostly from other people's phones. Phones with location turned on send Google speed and location data, and when many of them slow down on one road, that road turns red.
+description: Google Maps gets traffic mostly from other people's phones. When many phones with location on slow down on one road, that road turns red.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -20,7 +20,7 @@ faq:
   - q: Can Google Maps be fooled into showing a fake traffic jam?
     a: Yes, at least once. In 2020, Berlin artist Simon Weckert pulled 99 smartphones in a handcart through a nearly empty street, and Google Maps turned that street from green to red. Google said it appreciated "seeing creative uses of Google Maps like this as it helps us make maps work better over time."
   - q: How accurate are Google Maps arrival times?
-    a: Google said in 2020 that its arrival time predictions "have been consistently accurate for over 97% of trips." Working with DeepMind, it said it improved the accuracy of real-time arrival times by up to 50% in cities such as Taichung. The estimates combine live traffic with historical patterns for each road.
+    a: Google said in 2020 that its arrival time predictions "have been consistently accurate for over 97% of trips." Working with DeepMind, it said it improved the accuracy of real-time arrival times by up to 50%, with gains as high as 51% in Taichung City. The estimates combine live traffic with historical patterns for each road.
 sources:
   - Google, The bright side of sitting in traffic, crowdsourcing road congestion data (2009) | https://googleblog.blogspot.com/2009/08/bright-side-of-sitting-in-traffic.html
   - Google, Google Maps 101, how AI helps predict traffic and determine routes (2020) | https://blog.google/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/
@@ -57,7 +57,7 @@ Google says it takes steps to make it hard to trace, but the details it has publ
 - **It blends phones together.** "When a lot of people are reporting data from the same area, we combine their data together to make it hard to tell one phone from another."
 - **It cuts off the ends of each trip.** Google said it finds "the start and end points of every trip and permanently delete[s] that data," so nobody can see where an anonymous car came from or went.
 
-That post is from 2009, and Google hasn't published a newer step-by-step version. Its current [location policy page](https://policies.google.com/technologies/location-data) says Google uses "anonymized and pseudonymized location information to help enhance people's privacy" and that "anonymized information generally cannot be associated with any individual." Note the word "generally". Google doesn't promise more than that, so we won't either.
+That post is from 2009, and Google hasn't published a newer step-by-step version. Its current [location policy page](https://policies.google.com/technologies/location-data) says Google uses "anonymized and pseudonymized location information to help enhance people's privacy" and that "anonymized information generally cannot be associated with any individual." Note the word "generally." Google doesn't promise more than that, so we won't either.
 
 ## How does Google predict how long my trip will take?
 
@@ -67,7 +67,7 @@ It combines what's happening now with what usually happens on that road at that 
 of trips had consistently accurate arrival time predictions in Google Maps, [Google said in 2020](https://blog.google/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/).
 :::
 
-That same year, Google worked with DeepMind, its AI research lab, to do better. [DeepMind says](https://deepmind.google/discover/blog/traffic-prediction-with-advanced-graph-neural-networks/) the system splits roads into "Supersegments", stretches of neighboring road "that share significant traffic volume," and uses a type of AI called a graph neural network. In plain terms, it treats the road network like a web of connected pieces, so a slowdown on one road can help predict slowdowns on the roads that feed into it. DeepMind says this improved the accuracy of real-time arrival times "by up to 50%" in some places, with gains "ranging from 16% in London and Copenhagen to 51% in Taichung City."
+That same year, Google worked with DeepMind, its AI research lab, to do better. [DeepMind says](https://deepmind.google/discover/blog/traffic-prediction-with-advanced-graph-neural-networks/) the system splits roads into "Supersegments," stretches of neighboring road "that share significant traffic volume," and uses a type of AI called a graph neural network. In plain terms, it treats the road network like a web of connected pieces, so a slowdown on one road can help predict slowdowns on the roads that feed into it. DeepMind says this improved the accuracy of real-time arrival times "by up to 50%" in some places, with gains "ranging from 16% in London and Copenhagen to 51% in Taichung City."
 
 History isn't always a good guide. [Google says](https://blog.google/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/) it saw "up to a 50 percent decrease in worldwide traffic when lockdowns started in early 2020," so it changed its models to give more weight to traffic patterns "from the last two to four weeks."
 
@@ -79,7 +79,7 @@ Google also uses official information. It says "authoritative data lets Google M
 
 ## Can you fool Google Maps with a wagon of phones?
 
-Someone did. In 2020, Berlin artist Simon Weckert [put 99 second-hand smartphones in a handcart](http://www.simonweckert.com/googlemapshacks.html) and pulled it through the streets of Berlin. [ABC News reported](https://www.goodmorningamerica.com/news/story/artist-tricks-google-maps-recording-traffic-jam-99-68754956) that Google Maps turned the road from green to red, signaling a jam, even though the street was nearly empty. As Weckert put it on his project page, "it is possible to turn a green street red which has an impact in the physical world."
+Someone did. In 2020, Berlin artist Simon Weckert [put 99 secondhand smartphones in a handcart](http://www.simonweckert.com/googlemapshacks.html) and pulled it through the streets of Berlin. [ABC News reported](https://www.goodmorningamerica.com/news/story/artist-tricks-google-maps-recording-traffic-jam-99-68754956) that Google Maps turned the road from green to red, signaling a jam, even though the street was nearly empty. As Weckert put it on his project page, "it is possible to turn a green street red which has an impact in the physical world."
 
 Google took it in good humor. A spokesperson told ABC News the company appreciated "seeing creative uses of Google Maps like this as it helps us make maps work better over time."
 

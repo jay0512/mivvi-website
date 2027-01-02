@@ -1,7 +1,7 @@
 ---
 title: What is "System Data" on your phone, and can you clear it?
-seoTitle: "What is System Data on iPhone and can you clear it?"
-description: The grey "Other" or System Data slice is mostly caches, logs, Siri voices and other system files. Your phone clears much of it when it needs space, so free space with the built-in tools instead.
+seoTitle: "What is System Data on iPhone, and can you clear it?"
+description: The gray System Data slice is mostly caches, logs, Siri voices and system files. Your phone clears much of it itself, so free space with the built-in tools.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -10,7 +10,7 @@ boxTitle: Freeing up phone storage safely
 relatedReels:
   - electron-prison
 forParents:
-  - "Don't panic about the grey System Data slice. Apple says the phone removes cached and temporary files itself when it needs space."
+  - "Don't panic about the gray System Data slice. Apple says the phone removes cached and temporary files itself when it needs space."
   - "Start with the suggestions in Settings > General > iPhone Storage (or Storage on Android)."
   - "Delete the big things first, like old videos, message attachments and apps you never open."
   - "Turn on Offload Unused Apps on iPhone, or automatic app archiving on Android. Your data stays."
@@ -31,9 +31,9 @@ sources:
   - Samsung, Free up storage space on your Samsung phone or tablet | https://www.samsung.com/us/support/answer/ANS10002029/
   - FTC, What to know before you click on a "free" computer security scan (2024) | https://consumer.ftc.gov/consumer-alerts/2024/03/what-know-you-click-free-computer-security-scan
 ---
-That big grey slice in your phone's storage bar looks like a mystery file eating your space. It's mostly temporary stuff: caches, logs, Siri voices, and copies of things you streamed so they load faster next time.
+That big gray slice in your phone's storage bar looks like a mystery file eating your space. It's mostly temporary stuff: caches, logs, Siri voices, and copies of things you streamed so they load faster next time.
 
-Much of it isn't permanent. Apple says your iPhone removes cached and temporary files on its own when it needs room. So the real question isn't how to delete the grey bar. It's how to free space safely, and the best tools for that are already in Settings.
+Much of it isn't permanent. Apple says your iPhone removes cached and temporary files on its own when it needs room. So the real question isn't how to delete the gray bar. It's how to free space safely, and the best tools for that are already in Settings.
 
 ## What is "System Data" or "Other" on an iPhone?
 
@@ -56,7 +56,7 @@ It grows because your phone saves copies of things to make them faster. Apple ex
 
 It can shrink on its own, too. Apple says your device "removes these files when your device needs more space." And when storage runs low, [Apple says](https://support.apple.com/en-us/108429) the phone frees space "by removing items that you can download again or aren't needed, like unused apps and temporary files."
 
-That's why the grey bar can look different from one day to the next. It's working space, not a leak.
+That's why the gray bar can look different from one day to the next. It's working space, not a leak.
 
 ## Can you delete System Data yourself?
 
@@ -100,6 +100,6 @@ On a Samsung phone, you can also go to Settings, then **Device care**, then **St
 
 ## Do you need a phone cleaner app?
 
-Usually not. Everything in this guide uses tools Apple, Google and Samsung already build into your phone, and they're free. On an iPhone, the caches in the grey bar are the part Apple says the phone handles for you.
+Usually not. Everything in this guide uses tools Apple, Google and Samsung already build into your phone, and they're free. On an iPhone, the caches in the gray bar are the part Apple says the phone handles for you.
 
 If a website pop-up says your phone is full or infected and pushes you to tap or call, don't. The [FTC](https://consumer.ftc.gov/consumer-alerts/2024/03/what-know-you-click-free-computer-security-scan), writing about fake "free" security scans, puts it simply: "Never click a link or call a number in a pop-up warning." Close the page and check storage in Settings instead.

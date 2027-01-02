@@ -1,7 +1,7 @@
 ---
 title: Does the elevator close-door button actually do anything?
-seoTitle: "Does the elevator close door button work?"
-description: In many US elevators, the close-door button won't speed things up for regular riders. It's set up for firefighters, who use it in a special key mode. The door-open button is the one that reliably works.
+seoTitle: "Does the elevator close-door button work?"
+description: In many US elevators, the close-door button won't speed things up for regular riders. It's there for firefighters. The door-open button reliably works.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -13,10 +13,10 @@ forParents:
   - "Don't press the close-door button again and again. In many US elevators it won't close the doors faster."
   - "At a crosswalk with a button, press it once. Some push-button signals give no walk light without it."
   - "If a crosswalk button talks, beeps or has a raised arrow, put your hand on the arrow. It vibrates when it's time to walk."
-  - "If nothing happens after 2 full light cycles, report the button to your city. It may be broken."
+  - "If nothing happens after a full light cycle, report the button to your city. It may be broken."
 faq:
   - q: Does the close door button on an elevator work?
-    a: Often not for regular riders in the US. The industry group National Elevator Industry told CBS Boston that "the riding public would not be able to make those doors close any faster" since the Americans with Disabilities Act of 1990. The button is still required in firefighters' mode, where the doors close only while a firefighter holds it down.
+    a: Often not for regular riders in the US. The industry group National Elevator Industry told CBS Boston that "the riding public would not be able to make those doors close any faster" since the Americans with Disabilities Act of 1990. The button is still required in firefighter mode, where the doors close only while a firefighter holds it down.
   - q: Why do elevator doors stay open so long?
     a: US accessibility standards set minimum times so people who move slowly can get in. The 2010 ADA Standards say doors must stay fully open for at least 3 seconds after a call from inside the car, and the time from the hall signal to the doors starting to close must be at least 5 seconds, longer for far-away elevators. Sensors must also reopen the doors if someone is in the way.
   - q: Do crosswalk buttons do anything?
@@ -75,7 +75,7 @@ That's a safety feature. A fire lieutenant [writing in Firehouse](https://fireho
 Yes, it's the one to trust. CBS Boston noted that "door open buttons still work," and industry insiders told ABC7 that "the open buttons always work in an elevator operating correctly." If you see someone hurrying toward the elevator, that's the button to press.
 
 :::tip
-Holding the door for someone? Press the door-open button, don't stick your arm in the gap. The sensors are required, but the button is the reliable way to keep the doors open.
+Holding the door for someone? Press the door-open button. Don't stick your arm in the gap. The sensors are required, but the button is the reliable way to keep the doors open.
 :::
 
 ## Do crosswalk buttons do anything?

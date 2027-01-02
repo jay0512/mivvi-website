@@ -1,7 +1,7 @@
 ---
 title: Why are airplane windows round, and what's the tiny hole for?
 seoTitle: "Why are airplane windows round? And the tiny hole?"
-description: Sharp corners pile up stress in a pressurized cabin, a lesson the first jet airliner taught in 1954. The tiny hole lets the outer pane carry the pressure and stops fogging.
+description: Sharp corners pile up stress in a pressurized cabin, as the first jet airliner showed in 1954. The tiny hole puts the load on the outer pane and helps stop fog.
 published: 2027-01-02
 topic: History
 tags:
@@ -47,7 +47,7 @@ The sharper the corner, the worse it gets. A [University of Cambridge teaching p
 
 ## What happened to the de Havilland Comet?
 
-The Comet was a British jet that broke up in flight twice in 1954, and the cause was metal fatigue in its pressurized cabin. [The FAA calls it](https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV) the world's first pressurized civilian jet transport. It made its inaugural flight on May 2, 1952, flown by G-ALYP, the same plane that would later crash near Elba.
+The Comet was a British jet that broke up in flight twice in 1954, and the cause was metal fatigue in its pressurized cabin. [The FAA calls it](https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV) the world's first pressurized civilian jet transport. The same page shows G-ALYP, which it calls de Havilland's inaugural Comet. That plane later crashed near Elba.
 
 - **January 10, 1954, near Elba, Italy:** BOAC Flight 781, the Comet G-ALYP, was climbing toward 27,000 feet on its way from Rome to London. The crew's radio call stopped mid-sentence. All 35 people on board were killed.
 - **April 8, 1954, near Naples, Italy:** South African Airways Flight 201, the Comet G-ALYY, broke up while climbing through 35,000 feet. All 21 people on board were killed.

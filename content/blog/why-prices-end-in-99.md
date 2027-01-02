@@ -1,7 +1,7 @@
 ---
 title: Why do prices end in .99? Your brain reads the first digit and stops
 seoTitle: "Why do prices end in .99? The left-digit effect"
-description: Prices end in .99 because we read numbers left to right and anchor on the first digit, so $2.99 feels closer to $2 than to $3. Field tests show it can really change what people buy.
+description: Prices end in .99 because we anchor on the first digit, so $2.99 feels closer to $2 than to $3. Field tests show it can really change what people buy.
 published: 2027-01-02
 topic: Money
 tags:
@@ -61,7 +61,7 @@ So the trick works best when you compare two close prices, like two brands side 
 
 In real stores, they can. Eric Anderson and Duncan Simester, then at the University of Chicago and MIT, ran field tests with women's clothing catalogs. They changed the price endings of items in the catalogs on purpose and tracked sales. In the [published paper](https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/) (2003), a $9 ending raised demand in all three experiments.
 
-An early test is the strangest. [Chicago Booth Review reported](https://www.chicagobooth.edu/review/yours-only-1999) that one item was offered at $44, $49 and $54. Demand at $44 and $54 was nearly the same. Demand at $49 was significantly higher. The cheapest price did not sell the most. The review says the effect on demand was large, in some cases over 50 percent.
+An early test is the strangest. [Chicago Booth Review reported](https://www.chicagobooth.edu/review/yours-only-1999) that one item was offered at $44, $49 and $54. Demand at $44 and $54 was nearly the same. Demand at $49 was significantly higher. The cheapest price did not sell the most. The review says the effect on demand was large, in some cases over 50%.
 
 The researchers also found limits. The boost was larger for new items the catalog hadn't sold before. And [Anderson's review](https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Price%20Cues%20Book%20Chapter%20Jan%203.pdf) says $9 endings worked less well when the catalog also used "Sale" signs.
 
@@ -89,7 +89,7 @@ A price that ends in 9 is not proof of a sale. The ending changes how cheap a pr
 
 ## How do you stop .99 prices from fooling you?
 
-You can't switch off the way your brain reads numbers. You can add a step before you decide.
+Add a step before you decide. You can't switch off the way your brain reads numbers.
 
 - **Round up:** If a price ends in 9, read it as the next whole dollar. Read $4.99 as $5 and $19.99 as $20.
 - **Compare unit prices:** Look for the unit price on the shelf tag. [NIST calls unit pricing](https://www.nist.gov/blogs/taking-measure/unit-price-right) "the best tool available to enable price and value comparison."

@@ -1,7 +1,7 @@
 ---
 title: How to use ChatGPT to understand your blood test report, safely
 seoTitle: "Using ChatGPT to understand a blood test report, safely"
-description: ChatGPT can explain the words and numbers on a blood test report in plain language. It can't tell you what they mean for you. Cover your personal details, trust the range on your own report, and take your questions to your doctor.
+description: ChatGPT can explain the words and numbers on a blood test report in plain language, but not what they mean for you. Here's how to use it safely.
 published: 2026-12-31
 topic: AI
 tags:
@@ -57,7 +57,7 @@ It's best as a patient explainer, the kind of help you wish you had while starin
 
 There are three common traps.
 
-**It may use the wrong normal range.** Ranges can differ from one lab to another. [One NHS lab](https://mft.nhs.uk/the-trust/other-departments/pathology/handbook/reference-ranges) says its own ranges should be used "rather than those quoted in textbooks", because methods and units vary from lab to lab. That's why the range printed next to your result is the one that counts, so give ChatGPT that range rather than letting it guess.
+**It may use the wrong normal range.** Ranges can differ from one lab to another. [One NHS lab](https://mft.nhs.uk/the-trust/other-departments/pathology/handbook/reference-ranges) says its own ranges should be used "rather than those quoted in textbooks," because methods and units vary from lab to lab. That's why the range printed next to your result is the one that counts, so give ChatGPT that range rather than letting it guess.
 
 **It doesn't know you.** It doesn't know your health history, your other results or anything else your doctor knows about you. A chatbot only sees what you type.
 

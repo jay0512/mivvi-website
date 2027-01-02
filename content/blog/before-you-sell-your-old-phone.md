@@ -1,7 +1,7 @@
 ---
 title: Got a new phone? Do these things before you sell or give away the old one
 seoTitle: "What to do before you sell or give away your old phone"
-description: Before your old phone goes to a buyer, a trade-in or a family member, check that everything moved across, then sign out and erase it properly. Skip a step and you can lose chats and login codes, or lock the next person out.
+description: Before your old phone goes to a buyer, a trade-in or family, check that everything moved across, then sign out and erase it properly.
 published: 2026-12-31
 topic: Phones
 tags:
@@ -44,7 +44,7 @@ If you got a new phone for the holidays, the old one is probably sitting in a dr
 
 The order matters: move everything first, and erase last.
 
-## Don't wipe the old phone yet
+## When should you wipe the old phone?
 
 Google puts it plainly: "You should only clear data after you've confirmed that all your data has been copied over to your new device." [Its switching guide](https://support.google.com/android/answer/6193424) says so, and [WhatsApp](https://faq.whatsapp.com/209942271778103/?cms_platform=iphone) says the same about chats: don't delete data, reset, or uninstall WhatsApp on the old phone until you're sure the move worked.
 
@@ -54,14 +54,16 @@ The order matters: check everything is on the new phone before you erase the old
 
 Use the new phone for a few days. Open your photos, your messages and the apps you log in to. If something's missing, it's still on the old phone.
 
-## Move your stuff across
+## How do you move your stuff to the new phone?
 
 Both iPhone and Android have a built-in tool for this.
 
 - **iPhone to iPhone:** Apple's [Quick Start](https://support.apple.com/en-us/102659) copies your data when you put the two phones next to each other. The old phone needs iOS 11 or later, with Wi-Fi and Bluetooth on. Keep both phones close and plugged in until it finishes.
 - **Android to Android:** when the new phone asks to set up using another device, [Google says](https://support.google.com/android/answer/6193424) to choose "Android device" and follow the steps. Signing in with your Google Account on the old phone first moves the most data.
 
-## Three things that may not come along by themselves
+## What may not move across by itself?
+
+Three things may not: login code apps, WhatsApp chats and your phone number.
 
 **Login code apps.** If you use an app like Google Authenticator for two-step login codes, check that the codes are on the new phone before you erase the old one. [Google says](https://support.google.com/accounts/answer/1066447) the codes sync automatically only if you're signed in to your Google Account in the app. If you're not, you have to transfer them yourself with "Transfer codes". If the old phone is erased first, you may have to visit every site that uses those codes to set them up again.
 
@@ -69,7 +71,7 @@ Both iPhone and Android have a built-in tool for this.
 
 **Your phone number.** If the new phone doesn't use a SIM card, [Apple says](https://support.apple.com/en-us/109511) to contact your carrier to move your service. If you're changing numbers, the [FTC suggests](https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone) updating the number on file with any accounts that use it to identify you, such as your bank.
 
-## Sign out, so the next person can use it
+## Why do you need to sign out first?
 
 Phones are locked to your account to stop thieves from using them. That's good, until you sell the phone.
 
@@ -80,9 +82,9 @@ Phones are locked to your account to stop thieves from using them. That's good, 
 On an iPhone, don't delete your photos or contacts one by one. [Apple warns](https://support.apple.com/en-us/109511) that while you're signed in to iCloud, deleting items by hand removes them from iCloud and all your connected devices, including your new phone. Erasing the whole phone from Settings doesn't touch your iCloud copy.
 :::
 
-## Erase it the right way
+## How do you erase the phone the right way?
 
-Deleting apps doesn't clear a phone. Use the erase option built into Settings.
+Use the erase option built into Settings. Deleting apps doesn't clear a phone.
 
 - **iPhone:** go to Settings, then General, then "Transfer or Reset iPhone", then "Erase All Content and Settings". If the phone uses an eSIM and you're selling it, Apple says to choose to erase the eSIM too when asked.
 - **Android:** use the factory reset in Settings.
@@ -95,9 +97,9 @@ Then, as the [FTC advises](https://consumer.ftc.gov/articles/how-remove-your-per
 
 On an iPhone, Apple's last step is to remove the old phone from your list of trusted devices.
 
-## Sell it, trade it in, recycle it, or hand it down
+## What should you do with the old phone next?
 
-An old phone often goes to a parent or a child. Erase it first, even for family, so they can set it up with their own account.
+Erase it first, whoever gets it. An old phone often goes to a parent or a child, and erasing it lets them set it up with their own account.
 
 If you sell it yourself, watch for one trick. The [FTC warns](https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-how-avoid-it) that fake buyers on sites like Craigslist and Facebook Marketplace say they want to check you're real, and ask for a code they've had texted to your phone. The code lets them set up a Google Voice number linked to yours, which they can then use to scam other people.
 

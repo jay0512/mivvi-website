@@ -1,7 +1,7 @@
 ---
 title: Does a phone charger left plugged in use electricity?
 seoTitle: "Does a phone charger use electricity when not in use?"
-description: Barely. A US phone charger made since 2016 may draw at most 0.1 watt with nothing attached, about 16 cents a year. TV boxes and game consoles are the real standby drains.
+description: It uses very little. A US charger made since 2016 may draw at most 0.1 watt with nothing attached, about 16 cents a year. Cable boxes and consoles use far more.
 published: 2027-01-02
 topic: Home
 tags:
@@ -18,7 +18,7 @@ forParents:
   - "Never charge a phone under a pillow or blanket."
 faq:
   - q: How much electricity does a phone charger use with nothing plugged in?
-    a: Very little. Since February 10, 2016, US federal rules have limited a typical phone charger (rated up to 49 watts) to 0.100 watt or less when nothing is attached. Left plugged in all year, that is at most about 0.9 kilowatt-hours, or roughly 16 cents at the US average home electricity price of 18.64 cents per kWh that the EIA reported for October 2026.
+    a: Very little. Since February 10, 2016, US federal rules have limited a typical phone charger (rated up to 49 watts) to 0.100 watt or less when nothing is attached. Left plugged in all year, that is at most about 0.88 kilowatt-hours, or roughly 16 cents at the US average home electricity price of 18.64 cents per kWh that the EIA reported for October 2026.
   - q: What uses the most standby power in a home?
     a: Devices that stay half awake so they're ready instantly. The EIA says cable and satellite boxes often sit in standby "drawing nearly full power, often around 15-20 watts," and NRDC measured the original Xbox One drawing more than 15 watts while waiting for the "Xbox on" command. Berkeley Lab says products with an external power supply, internal battery or remote control draw power continuously.
   - q: How much of my electricity bill is standby power?
@@ -38,7 +38,7 @@ sources:
   - UConn Fire and University Safety, USB charging block briefing sheet (2025) | https://fire-universitysafety.media.uconn.edu/wp-content/uploads/sites/3667/2025/02/USB-Charging-Block-Briefing-Sheet-2.25.pdf
   - US Consumer Product Safety Commission, CPSC warns of dangerous counterfeit electrical products (2007) | https://www.cpsc.gov/Newsroom/News-Releases/2007/May-Is-National-Electrical-Safety-MonthCPSC-Warns-of-Dangerous-Counterfeit-Electrical-Products
 ---
-The phone charger left in the wall by your bed is the classic "energy vampire". It does draw a little power with nothing attached. But in the US, a charger made since 2016 is allowed to draw no more than a tenth of a watt that way. Left plugged in for a whole year, that's about 16 cents of electricity.
+The phone charger left in the wall by your bed is the classic "energy vampire." It does draw a little power with nothing attached. But in the US, a charger made since 2016 is allowed to draw no more than a tenth of a watt that way. Left plugged in for a whole year, that's about 16 cents of electricity.
 
 The standby power that really shows up on your bill comes from things that never fully switch off: the cable box, the game console waiting for a voice command, the TV and its friends. Here's how much each one costs, and what to do about it. The rules and prices here are for the US.
 

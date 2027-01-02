@@ -34,7 +34,7 @@ sources:
   - Argonne National Laboratory via EurekAlert, An electric vehicle battery for all seasons (2023) | https://www.eurekalert.org/news-releases/989664
   - New York State Division of Homeland Security and Emergency Services, Tips when using, charging, maintaining and storing | https://www.dhses.ny.gov/tips-when-using-charging-maintaining-storing
 ---
-Say your phone showed 40% when you left the house, and twenty minutes into a cold walk, it shut off. Once you're inside and it warms up, it works normally again. The cold didn't use up the charge the way an app would.
+Say your phone showed 40% when you left the house, and 20 minutes into a cold walk, it shut off. Once you're inside and it warms up, it works normally again. The cold didn't use up the charge the way an app would.
 
 A cold battery still holds its energy. It just can't hand that energy over fast enough, so the phone gives up early. Here's why, and what to do about it.
 
@@ -93,7 +93,7 @@ There's a good reason for that. Drexel's Wesley Chang [explains](https://theconv
 New York State's emergency services agency [advises](https://www.dhses.ny.gov/tips-when-using-charging-maintaining-storing) not charging lithium-ion batteries "at temperatures below 32°F (0°C) or above 105°F."
 
 :::warning
-Don't plug in a phone straight after bringing it in from the freezing cold. [Google says](https://support.google.com/pixelphone/answer/15679416?hl=en) to let a cold phone "warm up gradually," and [Samsung says](https://www.samsung.com/us/support/galaxy-battery/care-and-maintenance/) to let it adjust to its normal temperature range before you use it. Leave it at room temperature for a while, then charge it.
+Don't plug in a phone right after bringing it in from the freezing cold. [Google says](https://support.google.com/pixelphone/answer/15679416?hl=en) to let a cold phone "warm up gradually," and [Samsung says](https://www.samsung.com/us/support/galaxy-battery/care-and-maintenance/) to let it adjust to its normal temperature range before you use it. Leave it at room temperature for a while, then charge it.
 :::
 
 ## How do I keep my phone working in the cold?

@@ -1,7 +1,7 @@
 ---
 title: Why do pen caps have a hole in the top?
 seoTitle: "Why do pen caps have a hole in the top?"
-description: The hole is a safety vent. If someone inhales a pen cap, it can let a little air through while the person gets help, which is why a safety standard for children's pen caps exists.
+description: The hole is a safety vent. If someone inhales a pen cap, it can let a little air through while they get help. BIC says its vented caps meet a safety standard.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -45,7 +45,7 @@ The hole is there so that an inhaled cap doesn't block all air. [BIC says](https
 The vent is there so an inhaled cap doesn't block all air. A stuck cap is still an emergency.
 :::
 
-BIC's own [75th anniversary press kit](https://mediabic.bic.com/image/upload/v1758021347/Press_kit_BIC_Cristal_75_ans_EN_6d77fc7443.pdf) for the Cristal, its classic clear ballpoint, labels the cap as having a hole "so as to conform to the BS 7272-1 norm". BS 7272 is a British safety standard for pen caps.
+BIC's own [75th anniversary press kit](https://mediabic.bic.com/image/upload/v1758021347/Press_kit_BIC_Cristal_75_ans_EN_6d77fc7443.pdf) for the Cristal, its classic clear ballpoint, labels the cap as having a hole "so as to conform to the BS 7272-1 norm." BS 7272 is a British safety standard for pen caps.
 
 Doctors have seen the vent at work. In a [2016 report in Indian Pediatrics](https://www.indianpediatrics.net/oct2016/oct-936.htm), doctors in Chennai described seven boys, aged 3 to 9, who had inhaled the plug from the back end of a pen. Every plug "had a perforation at the rear end," which the authors say "allowed sufficient air entry when lodged in the bronchus." That's why trouble breathing was not the main symptom.
 
@@ -69,9 +69,9 @@ of 1,280 children treated for an inhaled object at one Beijing hospital over 10 
 
 In that study, all the caps were removed with a rigid tube passed down the windpipe, called a bronchoscope, with no open surgery. The authors call for "more attention to programs of prevention, public and parent education, and awareness." A [2018 report](https://pubmed.ncbi.nlm.nih.gov/31073484/) of eight cases, all boys aged 5 to 11, puts it simply: "Pen cap aspirations occur in school-going children."
 
-## Does the hole make a swallowed cap safe?
+## Does the hole make an inhaled cap safe?
 
-No. The hole can let some air through, but a stuck cap is still an emergency. It also can hide the problem. In the [Indian Pediatrics report](https://www.indianpediatrics.net/oct2016/oct-936.htm), the time from inhaling the pen part to getting to the hospital ranged "from 10 days to as late as 2 months." Every child had a cough, and six of the seven had been given repeated breathing treatments before anyone found the cause.
+No. The hole can let some air through, but a stuck cap is still an emergency. It can also hide the problem. In the [Indian Pediatrics report](https://www.indianpediatrics.net/oct2016/oct-936.htm), the time from inhaling the pen part to getting to the hospital ranged "from 10 days to as late as 2 months." Every child had a cough, and six of the seven had been given repeated breathing treatments before anyone found the cause.
 
 :::warning
 A vented cap is not a harmless cap. If a child might have inhaled a pen cap or part of a pen, get medical help, even if they seem to breathe fine.

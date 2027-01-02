@@ -1,7 +1,7 @@
 ---
 title: Why do CAPTCHAs make you click on traffic lights and crosswalks?
 seoTitle: "Why CAPTCHAs ask you to click traffic lights"
-description: The "I'm not a robot" tests long doubled as free work, reading old books and Street View photos. Today the checkbox mostly watches how you behave, so often there's no puzzle.
+description: The "I'm not a robot" tests once helped read old books and Street View photos. Today the checkbox mostly watches how you behave, so often there's no puzzle.
 published: 2027-01-02
 topic: AI
 tags:
@@ -9,7 +9,7 @@ tags:
   - privacy
 boxTitle: Getting past "I'm not a robot"
 forParents:
-  - "If a picture is hard, click the reload arrow to get a new one."
+  - "If a picture is hard, click the reload button to get a new one."
   - "If pictures don't work for you, choose the audio challenge."
   - "Keep your browser up to date. Google says it matters."
   - "Keep JavaScript turned on."
@@ -46,7 +46,7 @@ Today the puzzle matters less than you'd think. The checkbox is mostly watching 
 
 ## Why do CAPTCHAs make you click on traffic lights and crosswalks?
 
-Because picking objects out of a photo was easy for people and hard for computers. When Google [introduced its picture puzzles in 2014](https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html), it called them "a classic Computer Vision problem of image labeling", and said tapping photos was much easier on a phone than typing squiggly letters.
+Because picking objects out of a photo was easy for people and hard for computers. When Google [introduced its picture puzzles in 2014](https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html), it called them "a classic Computer Vision problem of image labeling," and said tapping photos was much easier on a phone than typing squiggly letters.
 
 The pictures are mostly street scenes. Researchers at ETH Zurich [list the objects they found](https://arxiv.org/html/2409.08831v1) in Google's image challenges, including bicycles, buses, cars, fire hydrants, crosswalks and stairs.
 
@@ -76,7 +76,7 @@ By 2014, Google said [its own software could read](https://security.googleblog.c
 
 ## What does the "I'm not a robot" box actually check?
 
-Mostly how you behaved before you clicked it. Google says the checkbox uses an "Advanced Risk Analysis" system that looks at your "entire engagement with the CAPTCHA—before, during, and after", [according to its 2014 announcement](https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html). If it's confident you're human, you're through. If it "can't confidently predict" that, you get a puzzle.
+Mostly how you behaved before you clicked it. Google says the checkbox uses an "Advanced Risk Analysis" system that looks at your "entire engagement with the CAPTCHA—before, during, and after," [according to its 2014 announcement](https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html). If it's confident you're human, you're through. If it "can't confidently predict" that, you get a puzzle.
 
 :::diagram captcha-checks
 The click is the last step. Most of the check happens before it, from how you use the page.
@@ -93,7 +93,7 @@ To make those calls, [Google says](https://cloud.google.com/security/products/re
 
 Partly because computers got good at them. In a [2023 UC Irvine study](https://ics.uci.edu/2023/09/14/new-findings-on-captchas-attract-worldwide-attention/), 1,400 people solved 14,000 CAPTCHAs, and the researchers found that "bots outperform humans, both in terms of solving time and accuracy." In 2024, [ETH Zurich researchers reported](https://arxiv.org/html/2409.08831v1) their software could solve 100% of Google's image challenges.
 
-So the puzzle is less of a test than it was, and the signals around it count for more. The ETH Zurich team found Google's image test "is heavily based on cookie and browser history data". In their tests, having cookies and history cut the usual number of puzzles from 5 to 2. In 2019, [The Register reported](https://www.theregister.com/2019/06/28/google_recaptcha_favoring_google/) on research finding that reCAPTCHA v3 gave higher scores to people signed in to a Google account, and lower scores to people using a VPN, a proxy or Tor.
+So the puzzle is less of a test than it was, and the signals around it count for more. The ETH Zurich team found Google's image test "is heavily based on cookie and browser history data." In their tests, having cookies and history cut the usual number of puzzles from 5 to 2. In 2019, [The Register reported](https://www.theregister.com/2019/06/28/google_recaptcha_favoring_google/) on research finding that reCAPTCHA v3 gave higher scores to people signed in to a Google account, and lower scores to people using a VPN, a proxy or Tor.
 
 So if you block cookies or use a VPN, this research suggests you may look less like a regular visitor and see more puzzles.
 
@@ -114,7 +114,7 @@ Start with the simple fixes Google itself suggests.
 
 Yes. Criminals now copy the look of a CAPTCHA to trick you into infecting your own computer. [Microsoft calls it ClickFix](https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique/). A hacked website shows what looks like a reCAPTCHA or Cloudflare check. Clicking it secretly copies a command. Then the page tells you to press Windows + R, paste and press Enter, or to do the same in Windows Terminal or PowerShell.
 
-That command can install malware. The kind Microsoft saw most often was an "infostealer", built to steal information from your computer.
+That command can install malware. The kind Microsoft saw most often was an "infostealer," built to steal information from your computer.
 
 :::warning
 A real CAPTCHA only asks you to click, tap pictures or type what you see or hear. If a "verification" page asks you to press keys, open a Run box or paste anything, close the page. If you already did it, New Zealand's national cyber security agency [advises](https://www.ncsc.govt.nz/alerts/compromised-websites-serving-clickfix-pages/) running a security scan and resetting your passwords.

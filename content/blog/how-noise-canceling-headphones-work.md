@@ -1,7 +1,7 @@
 ---
 title: How do noise-canceling headphones make sound disappear?
 seoTitle: "How do noise-canceling headphones work?"
-description: They fight sound with more sound. Tiny microphones hear the noise around you, and the headphones play an opposite sound wave that cancels much of it, especially steady low rumbles.
+description: They fight sound with more sound. Tiny microphones hear the noise, and the headphones play an opposite sound wave that cancels much of it.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -11,7 +11,7 @@ tags:
 boxTitle: Getting the most from noise canceling
 forParents:
   - "Use noise canceling for steady noise like planes, trains, buses and air conditioners."
-  - "When you walk near traffic or need to hear people, switch to transparency mode. Some brands call it \"aware\" or \"ambient\"."
+  - "When you walk near traffic or need to hear people, switch to transparency mode. Some brands call it \"aware\" or \"ambient.\""
   - "With noise canceling on, turn the volume down. You rarely need it as loud."
   - "Try each ear tip size in the box. Noise canceling works best with a snug seal."
 faq:
@@ -46,7 +46,7 @@ They listen to the noise, then play its mirror image so the two cancel out. [App
 The headphones add a flipped copy of the noise. Where one wave goes up, the other goes down, so much of the sound cancels.
 :::
 
-Some models also listen from the inside. Apple says "an inward-facing microphone listens inside your ear for unwanted internal sounds," and the AirPods counter those too. [Bose describes](https://www.bose.co.uk/stories/what-is-active-noise-cancellation) the same basic idea: its headphones have microphones that "read and analyse the sounds around you and emit opposite signals." [Sony's help guide](https://helpguide.sony.net/mdr/wh1000xm4/v1/en/contents/TP0002752738.html) says the noise canceling circuit "senses outside noise with built-in microphones" and sends a canceling signal to the headset.
+Some models also listen from the inside. Apple says "an inward-facing microphone listens inside your ear for unwanted internal sounds," and the AirPods counter those too. [Bose describes](https://www.bose.co.uk/stories/what-is-active-noise-cancellation) the same basic idea: its headphones have microphones that "read and analyse the sounds around you and emit opposite signals." [Sony's help guide](https://helpguide.sony.net/mdr/wh1000xm4/v1/en/contents/TP0002752738.html) says the noise-canceling circuit "senses outside noise with built-in microphones" and sends a canceling signal to the headset.
 
 It works because sound is a wave of air pressure, and opposite waves subtract. A sound wave is made of tiny areas of higher and lower air pressure moving past your ear. Physicists call it destructive interference when two waves are "out of phase" and subtract. Georgia State University's [HyperPhysics](https://hyperphysics.gsu.edu/hbase/Sound/interf.html) explains that this happens when "the high pressure part of one wave coincides with the low pressure part of the other."
 

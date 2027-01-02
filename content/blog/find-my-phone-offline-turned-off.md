@@ -1,7 +1,7 @@
 ---
 title: How does Find My find a phone that's switched off or offline?
 seoTitle: "How Find My finds a phone that's off or offline"
-description: A lost phone sends out a short-range Bluetooth signal that nearby strangers' phones pick up and pass on, encrypted and anonymous. Some iPhones can still be found for up to 24 hours after they're turned off.
+description: A lost phone sends a short-range Bluetooth signal that nearby strangers' phones pass on, encrypted. Some iPhones can be found up to 24 hours after turning off.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -10,7 +10,7 @@ tags:
 boxTitle: Set this up before you lose your phone
 forParents:
   - "On an iPhone, go to Settings, tap your name, then Find My, then Find My iPhone. Turn on Find My iPhone, Find My network and Send Last Location."
-  - "On Android, open Settings and turn on Find Hub's \"Allow device to be located\". Set \"Find your offline devices\" to use the network."
+  - "On Android, open Settings. Turn on Find Hub's \"Allow device to be located\". Set \"Find your offline devices\" to use the network."
   - "Set a screen lock PIN or passcode. Android's offline network needs one."
   - "If your phone goes missing, mark it as lost right away."
   - "Erase the phone only when you've given up on finding it."
@@ -90,7 +90,7 @@ In the "Find your offline devices" setting, [Google offers four choices](https:/
 
 - **Off:** your phone doesn't take part, and its encrypted recent locations aren't stored.
 - **Without network:** your phone doesn't help others, but it can still be found from encrypted recent locations saved while it was online.
-- **With network in busy places only:** the network helps in places like airports or busy footpaths.
+- **With network in busy places only:** the network helps in places like airports or busy sidewalks.
 - **With network everywhere:** the network helps wherever your phone is.
 
 Google's privacy design is similar to Apple's. [Google says](https://support.google.com/android/answer/14796936) the network "encrypts the locations of your items using a unique key that only you can access," that item locations are private from Google, and that "Google can't identify you when your Android device shares the location of a detected item." In busy-places mode, it "waits until multiple Android devices have detected a lost item" before showing you a combined location, to protect the privacy of the people whose phones helped.

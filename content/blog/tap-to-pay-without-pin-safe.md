@@ -1,7 +1,7 @@
 ---
 title: Why can you tap your card without a PIN, and is tap to pay safe?
 seoTitle: "Is tap to pay safe? Why no PIN is needed"
-description: Tapping is usually safer than swiping, because each tap sends a one-time code that can't be reused. Phone wallets hide your real card number, and US law limits what you owe for fraud.
+description: Tapping is usually safer than swiping. Each tap sends a one-time code that can't be reused. Phone wallets hide your card number, and US law limits fraud losses.
 published: 2027-01-02
 topic: Money
 tags:
@@ -41,11 +41,11 @@ Pay with your phone instead, and the store doesn't even get your real card numbe
 
 ## Why don't I need a PIN when I tap?
 
-Tap to pay is designed to be quick, and the card's chip handles the security instead of you. [Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) a tap "takes just seconds". Leaving out the PIN is part of what makes it that fast.
+Tap to pay is designed to be quick, and the card's chip handles the security instead of you. [Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) a tap "takes just seconds." Leaving out the PIN is part of what makes it that fast.
 
 That doesn't mean there's no protection. The code your card sends with each tap works only once (more on that below). In some countries there's also a ceiling on how much you can spend before the PIN comes back.
 
-**An aside for the UK:** the UK has a published limit. [Which? reported](https://www.which.co.uk/news/article/contactless-limit-to-jump-to-100-in-october-is-it-safe-aINeq0l1pz2n) that from 15 October 2021, the most you can pay by contactless without a PIN rose from £45 to £100. Card issuers also cap the running total of contactless payments before they ask for a PIN, which Which? said would rise to £300. The rest of this post is about the US, where the rules work differently.
+**An aside for the UK:** the UK has a published limit. [Which? reported](https://www.which.co.uk/news/article/contactless-limit-to-jump-to-100-in-october-is-it-safe-aINeq0l1pz2n) that from October 15, 2021, the most you can pay by contactless without a PIN rose from £45 to £100. Card issuers also cap the running total of contactless payments before they ask for a PIN, which Which? said would rise to £300. The rest of this post is about the US, where the rules work differently.
 
 ## What actually happens when I tap?
 
@@ -55,29 +55,29 @@ Your card's chip creates a one-time code for that payment and sends it to the re
 A stripe gives the same data every time. A tap sends a new code for each payment, so copying it is useless.
 :::
 
-[Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) the code is made "every time a contactless card or payment-enabled mobile/wearable device is used", and that it's "different than the code encoded on the magnetic stripe."
+[Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) the code is made "every time a contactless card or payment-enabled mobile/wearable device is used," and that it's "different than the code encoded on the magnetic stripe."
 
 A few other details from Visa:
 
 - **Distance:** the card or phone "must be within 2 inches of the terminal."
 - **Double taps:** "you won't be billed twice, even if you accidentally tap twice."
 - **Who starts it:** Visa says the technology "requires the merchant to initiate the payment."
-- **One card at a time:** terminals "will only communicate with one card at a time", so tapping a wallet full of cards won't charge them all.
+- **One card at a time:** terminals "will only communicate with one card at a time," so tapping a wallet full of cards won't charge them all.
 
 ## Is tapping really safer than swiping?
 
 Yes, in the ways that matter most. A magnetic stripe holds the same data every time, so a copied stripe can be used to make a fake card. A tap sends a code that changes with every payment.
 
-[EMVCo says](https://www.emvco.com/emv-technologies/contactless/) contactless chips use "advanced cryptographic functions for more secure transactions than with traditional magnetic stripe cards." [Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) each contactless card "carries the same trusted security as a Visa contact chip card", the kind you insert, and that the one-time code makes counterfeit fraud much harder.
+[EMVCo says](https://www.emvco.com/emv-technologies/contactless/) contactless chips use "advanced cryptographic functions for more secure transactions than with traditional magnetic stripe cards." [Visa says](https://usa.visa.com/pay-with-visa/contactless-payments/contactless-payments.html) each contactless card "carries the same trusted security as a Visa contact chip card," the kind you insert, and that the one-time code makes counterfeit fraud much harder.
 
 So if a reader offers tap or chip, use that rather than swiping.
 
 ## What's different when I pay with my phone?
 
-Your phone pays with a stand-in number, not your real card number. This is called tokenization: the real number is swapped for a substitute. [EMVCo says](https://www.emvco.com/emv-technologies/payment-tokenisation/) it works by "removing the most valuable data to a fraudster" and "replacing it with a unique alternative value", which "reduces the value of stolen or compromised payments information."
+Your phone pays with a stand-in number, not your real card number. This is called tokenization: the real number is swapped for a substitute. [EMVCo says](https://www.emvco.com/emv-technologies/payment-tokenisation/) it works by "removing the most valuable data to a fraudster" and "replacing it with a unique alternative value," which "reduces the value of stolen or compromised payments information."
 
 - **Apple Pay:** when you add a card, your bank creates a "device-specific Device Account Number," [Apple says](https://support.apple.com/en-us/101554). For payments in stores, "neither Apple nor your device sends your actual payment card number." Each payment also gets "a transaction-specific dynamic security code." Apple also says it "doesn't store the original card numbers" of cards you add.
-- **Google Wallet:** [Google says](https://support.google.com/wallet/answer/7643925?hl=en) your card is replaced by a virtual card "with a randomly generated number that replaces your actual card number", and that this virtual card is what "is shared with the merchant when you pay in-store."
+- **Google Wallet:** [Google says](https://support.google.com/wallet/answer/7643925?hl=en) your card is replaced by a virtual card "with a randomly generated number that replaces your actual card number," and that this virtual card is what "is shared with the merchant when you pay in-store."
 
 Phones add one more lock. Apple says you "must authenticate using Face ID, Touch ID, or your passcode" to pay, except for cards you've set up for Express Mode, such as transit cards. Google says you "must set up a screen lock" to pay in stores with Google Wallet.
 

@@ -1,7 +1,7 @@
 ---
 title: Why do airlines still ask you to switch on airplane mode?
 seoTitle: "Why do you need airplane mode on a plane?"
-description: A phone won't bring down a plane. In the US, airplane mode is mostly about a federal ban that protects cell networks on the ground, plus caution about radio noise in the cockpit.
+description: A phone won't bring down a plane. In the US, airplane mode is mostly about a ban that protects cell networks below, plus caution about cockpit radio noise.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -45,13 +45,13 @@ There is a cockpit side to the story too, but it's about an annoying buzz in pil
 
 No, not in the way most people fear. The US rule that bans phones in the air was never mainly about the plane's electronics.
 
-That rule belongs to the Federal Communications Commission (FCC), which oversees radio and phone networks. When the FCC reviewed it in 2013, it explained that the ban was adopted in 1991 "to guard against the threat of harmful interference from airborne use of cellular phones to terrestrial cellular networks", meaning the towers on the ground. [The FCC's own proposal](https://www.govinfo.gov/content/pkg/FR-2014-01-15/html/2013-31203.htm) adds plainly: "The Commission's prohibition was not to ensure interference-free operation of avionics equipment." Avionics are the plane's electronic systems.
+That rule belongs to the Federal Communications Commission (FCC), which oversees radio and phone networks. When the FCC reviewed it in 2013, it explained that the ban was adopted in 1991 "to guard against the threat of harmful interference from airborne use of cellular phones to terrestrial cellular networks," meaning the towers on the ground. [The FCC's own proposal](https://www.govinfo.gov/content/pkg/FR-2014-01-15/html/2013-31203.htm) adds plainly: "The Commission's prohibition was not to ensure interference-free operation of avionics equipment." Avionics are the plane's electronic systems.
 
 Safety on board is the job of a different agency, the Federal Aviation Administration (FAA). Its official position, [as Popular Science reports](https://www.popsci.com/science/is-airplane-mode-necessary/), is still that cell signals could interfere with aircraft communications and navigation equipment. So the rule stays, out of caution.
 
 ## Why would a phone in the air bother networks on the ground?
 
-Because from high up, a phone can reach a lot of towers at once. The FCC explained that a phone used on an airborne plane "would have greater range than a land-based handset", so its signal can hit several cell sites at the same time.
+Because from high up, a phone can reach a lot of towers at once. The FCC explained that a phone used on an airborne plane "would have greater range than a land-based handset," so its signal can hit several cell sites at the same time.
 
 :::diagram airplane-mode-towers
 The US rule is mainly about networks on the ground, not the plane's electronics.
@@ -67,7 +67,7 @@ Sometimes, a buzz. When a phone that isn't in airplane mode searches for a signa
 
 The president of the Minnesota Pilots Association [told CBS Minnesota](https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode) the effect is "just a small buzzing sound apparently in the headsets of the pilots and the flight crew," mostly when phones are close to the cockpit. He said he knows of no information showing that phone use has interfered with a plane's navigation systems. A US airline pilot who went viral on TikTok described the same thing, [according to Popular Science](https://www.popsci.com/science/is-airplane-mode-necessary/): the phone's radio waves can interfere with the radio waves of the pilots' headsets.
 
-The pilot in that interview said he knew of no evidence of phones interfering with navigation. But pilots use those headsets to hear instructions from air traffic control, often at the busiest moments of a flight, so a buzz is a real nuisance. It's one more reason the rule hasn't gone away.
+Pilots use those headsets to hear instructions from air traffic control, often at the busiest moments of a flight, so a buzz is a real nuisance. It's one more reason the rule hasn't gone away.
 
 ## Could the US start allowing calls on planes?
 
@@ -89,14 +89,14 @@ The lesson isn't that your phone is a threat. It's that aviation regulators test
 
 ## What can you use on a flight?
 
-Most things, as long as your phone is in airplane mode. In October 2013, the FAA let airlines allow phones and tablets "in airplane mode, gate-to-gate", [PBS reported](https://www.pbs.org/newshour/nation/faa-relaxes-in-flight-restrictions-on-electronic-devices). Each airline had to show the FAA its planes could handle it first.
+Most things, as long as your phone is in airplane mode. In October 2013, the FAA let airlines allow phones and tablets "in airplane mode, gate-to-gate," [PBS reported](https://www.pbs.org/newshour/nation/faa-relaxes-in-flight-restrictions-on-electronic-devices). Each airline had to show the FAA its planes could handle it first.
 
 - **Wi-Fi:** the FAA said you can use it if the plane has a Wi-Fi system and the airline permits it, [Entrepreneur reported](https://www.entrepreneur.com/article/229715).
 - **Bluetooth:** "Short-range Bluetooth accessories such as wireless keyboards are also allowed." [Apple says](https://support.apple.com/108785) that if the airline allows it, "you can still use Wi-Fi and Bluetooth in Airplane Mode." That covers wireless earbuds.
 - **Voice calls:** still banned over the cell network. AP noted that authority over calls "belongs to the Federal Communications Commission, not the FAA."
 - **Bigger devices:** laptops and other larger gadgets "still need to be stowed during takeoff and landing," [the White House said at the time](https://obamawhitehouse.archives.gov/blog/2013/10/31/coming-soon-gadgets-gate-gate).
 
-There's one exception. In some low-visibility landings, about 1 percent of flights according to PBS, some landing systems may not be proven to tolerate interference, and "passengers may be asked to turn off devices." The White House put the general rule simply: "it's essential to follow crew instructions at all times."
+There's one exception. In some low-visibility landings, which PBS says happen on about 1 percent of flights, some landing systems may not be proven to tolerate interference, and "passengers may be asked to turn off devices." The White House put the general rule simply: "it's essential to follow crew instructions at all times."
 
 :::tip
 Airplane mode also helps your battery. [Apple says](https://support.apple.com/108785) turning it on "can also help to save battery, lower roaming charges while traveling, and force a signal refresh." On a long flight, that means more charge left when you land.

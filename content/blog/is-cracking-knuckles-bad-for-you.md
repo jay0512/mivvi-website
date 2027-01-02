@@ -1,7 +1,7 @@
 ---
 title: Is cracking your knuckles bad for you? What the pop really is
 seoTitle: "Is cracking your knuckles bad for you?"
-description: Cracking your knuckles has not been shown to cause arthritis. The pop comes from a gas-filled space forming in the fluid inside the joint, as a 2015 MRI study filmed.
+description: Cracking your knuckles has not been shown to cause arthritis. The pop comes from a gas-filled space forming in the joint fluid, as a 2015 MRI study filmed.
 published: 2027-01-02
 topic: Everyday
 tags:
@@ -71,7 +71,7 @@ Orthopedic surgeon Robert Klapper of Cedars-Sinai puts it plainly: ["It does not
 
 He found no arthritis in either hand, but he was one person, so his result is a fun clue, not proof. Donald Unger, a California doctor, tested the idea on himself. He cracked the knuckles of his left hand and left his right hand alone as a comparison.
 
-[Improbable Research](https://improbable.com/ig/winners/), which runs the Ig Nobel Prizes, says he did this for more than sixty years, "by diligently cracking the knuckles of his left hand — but never cracking the knuckles of his right hand." He reported the result in a short letter to the journal Arthritis and Rheumatism in 1998 ([journal record](https://europepmc.org/article/MED/9588755)). [Harvard Health says](https://www.harvardhealth.org/blog/knuckle-cracking-annoying-and-harmful-or-just-annoying-2018051413797) his x-rays "found no difference in arthritis between his hands."
+[Improbable Research](https://improbable.com/ig/winners/), which runs the Ig Nobel Prizes, says he did this for more than 60 years, "by diligently cracking the knuckles of his left hand — but never cracking the knuckles of his right hand." He reported the result in a short letter to the journal Arthritis and Rheumatism in 1998 ([journal record](https://europepmc.org/article/MED/9588755)). [Harvard Health says](https://www.harvardhealth.org/blog/knuckle-cracking-annoying-and-harmful-or-just-annoying-2018051413797) his x-rays "found no difference in arthritis between his hands."
 
 In 2009, he won the Ig Nobel Prize in Medicine for it.
 

@@ -46,7 +46,7 @@ Breath and heat bring mosquitoes close. Skin smell made the biggest difference b
 
 Smell isn't the only clue mosquitoes use. The Rockefeller team says female mosquitoes track carbon dioxide, body heat and body odor to find people. [The CDC explains](https://www.cdc.gov/mosquitoes/about/index.html) that a mosquito's antennae "detect carbon dioxide from a person's breath," and organs called palps sense odor.
 
-Only females bite. The CDC says "Female mosquitoes need a blood meal to produce eggs."
+Only females bite. The CDC says, "Female mosquitoes need a blood meal to produce eggs."
 
 ## How did the scientists test it?
 

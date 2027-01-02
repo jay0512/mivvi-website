@@ -70,7 +70,7 @@ So most of a cold-weather drip is extra fluid from your nose, and, by WCCO's acc
 
 ## How common is skier's nose?
 
-Very common. The name comes from a 1991 study at a ski resort clinic, the first medical paper to describe the condition.
+Very common. The name comes from a 1991 study at a ski resort clinic.
 
 :::stat 96%
 In a survey of 90 patients at a ski resort clinic, "Ninety-six percent reported some degree" of cold-induced runny nose, and 48% reported moderate to severe symptoms, according to [the 1991 study in Annals of Allergy](https://pubmed.ncbi.nlm.nih.gov/1859038/).
@@ -99,9 +99,9 @@ Warm the air before it reaches your nose, and be ready for the drip. Most people
 - **Add moisture indoors.** If the air in your home is dry, use a humidifier or vaporizer. [Cleveland Clinic says](https://my.clevelandclinic.org/health/symptoms/17660-runny-nose) a bedside humidifier can help stuffiness "worsened by dry air," and [MedlinePlus](https://medlineplus.gov/ency/article/003049.htm) also suggests one.
 - **Try a saline spray.** Northwestern Medicine and Cleveland Clinic both mention saline (salt water) nasal spray to help clear mucus.
 
-For people whose nose pours every time they go out, there are medicines that block the reflex. The [2008 review](https://pubmed.ncbi.nlm.nih.gov/18417052/) says "anticholinergic agents are highly effective in treating cold-air rhinitis." One of these is ipratropium nasal spray. In the [2001 skier trial](https://pubmed.ncbi.nlm.nih.gov/11732814/), 28 skiers with skier's nose used less tissue and had less runny nose with ipratropium than with a dummy spray, with only a few mild side effects.
+For people whose nose pours every time they go out, there are medicines that block the reflex. The [2008 review](https://pubmed.ncbi.nlm.nih.gov/18417052/) says "anticholinergic agents are highly effective in treating cold-air rhinitis." One of these is ipratropium nasal spray. In the [2001 skier trial](https://pubmed.ncbi.nlm.nih.gov/11732814/), 28 skiers with skier's nose used fewer tissues and had less runny nose with ipratropium than with a dummy spray, with only a few mild side effects.
 
-[Cleveland Clinic says](https://my.clevelandclinic.org/health/drugs/20227-ipratropium-nasal-spray) ipratropium "works by reducing the amount of mucus in your nose." Its common side effects include dryness inside the nose, headache and nosebleeds. Cleveland Clinic says to tell your provider first if you have glaucoma, trouble urinating, a prostate condition, or are pregnant or breastfeeding.
+[Cleveland Clinic says](https://my.clevelandclinic.org/health/drugs/20227-ipratropium-nasal-spray) ipratropium "works by reducing the amount of mucus in your nose." Its common side effects include dryness inside the nose, headache and nosebleeds. Cleveland Clinic says to tell your provider first if you have glaucoma, trouble urinating or a prostate condition, or if you are pregnant or breastfeeding.
 
 :::tip
 Talk to your doctor before you use any spray for a cold-weather drip. For most people, a scarf and a pocket of tissues are all it takes.

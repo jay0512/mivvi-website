@@ -1,7 +1,7 @@
 ---
 title: Why are school buses yellow? A 1939 meeting picked the color
 seoTitle: "Why are school buses yellow?"
-description: In 1939, officials from all 48 states met to set school bus standards. They chose yellow because black lettering on it is easiest to see in early-morning and late-afternoon light.
+description: In 1939, officials from all 48 states chose school bus yellow. Black lettering on it is easiest to see in early-morning and late-afternoon light.
 published: 2027-01-02
 updated: 2027-01-02
 updateNote: changed the curb waiting distance to 10 feet, to match NHTSA's current advice
@@ -86,7 +86,7 @@ The NTSB thinks large buses can do better. It says "compartmentalization alone i
 
 ## What should drivers and kids do around a school bus?
 
-Getting on and off matters too. The area close to the bus is called the danger zone. [Ohio's education department](https://education.ohio.gov/Media/EdConnection/Oct-14-2025/Reminders-and-resources-during-National-School-Bus-Safety-Week) describes it as "any side of the bus where the bus driver can't see the child."
+Drivers should obey the bus's lights, and kids should stay out of the danger zone. The danger zone is the area close to the bus. [Ohio's education department](https://education.ohio.gov/Media/EdConnection/Oct-14-2025/Reminders-and-resources-during-National-School-Bus-Safety-Week) describes it as "any side of the bus where the bus driver can't see the child."
 
 [Georgia's commercial driver manual](https://dds.georgia.gov/section-10) gives the size. The danger zone "may extend as much as 30 feet from the front bumper with the first 10 feet being the most dangerous." It also covers 10 feet on the left and right sides and 10 feet behind the rear bumper. The left side is always dangerous because of passing cars.
 
@@ -101,7 +101,7 @@ The danger zone, using the distances in Georgia's driver manual and NHTSA's advi
 
 **If you're a parent**, NHTSA says:
 
-- **Arrive early.** Get your child to the stop at least five minutes before the bus is due.
+- **Arrive early.** Get your child to the stop at least 5 minutes before the bus is due.
 - **Stand back.** Teach your child to wait at least 10 feet, or five giant steps, from the curb, [NHTSA's current page says](https://www.nhtsa.gov/road-safety/school-bus-safety). Some older NHTSA material says six feet; the larger distance is the safer one.
 - **Cross in front, far ahead.** Teach your child to cross only at least 10 feet, or five giant steps, in front of the bus.
 

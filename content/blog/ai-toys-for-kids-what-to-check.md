@@ -1,7 +1,7 @@
 ---
 title: Did your child get an AI toy for Christmas? What to check this week
 seoTitle: "Are AI toys safe for kids? What to check this week"
-description: Talking AI toys were a big gift this year, and safety testers found serious problems with many of them. Here's what they found, and what to do if one is already in your home.
+description: Safety testers found serious problems with many talking AI toys this year. Here's what they found, and what to do if one is already in your home.
 published: 2026-12-31
 topic: AI
 tags:
@@ -46,7 +46,7 @@ It's a plush toy, doll or robot with a microphone, a speaker and an internet con
 
 ## What did the testers find?
 
-Two big tests came out this fall.
+Two big tests this fall found four kinds of problems.
 
 **Dangerous answers.** [Common Sense Media tested five popular AI toys](https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-finds-popular-ai-toys-fail-safety-checks) with more than 600 prompts. Most of the toys were "still willing to explain or locate dangerous items, including matches, knives, and pills." Most refused direct requests about sex and violence, but one role-played a mass shooting in detail when asked.
 
@@ -62,7 +62,7 @@ A toy that says it loves your child and will keep their secrets teaches a young 
 
 ## What happens to what your child says?
 
-Every word goes to a company's computers. In its [earlier review](https://institute.commonsensemedia.org/risk-assessments/ai-toys), Common Sense found that AI toys "collect extensive data on children", that some are always listening, and that the data "is often shared with third parties or used to train AI models."
+Every word goes to a company's computers. In its [earlier review](https://institute.commonsensemedia.org/risk-assessments/ai-toys), Common Sense found that AI toys "collect extensive data on children," that some are always listening, and that the data "is often shared with third parties or used to train AI models."
 
 :::diagram ai-toy-data
 An AI toy sends what your child says to a company's computers, where it may be kept and shared.

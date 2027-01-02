@@ -1,7 +1,7 @@
 ---
 title: Is food bad after the "best before" or "best if used by" date?
 seoTitle: "Is food bad after the best by date?"
-description: In the US, the date on most packaged food is about quality, not safety, and federal law only requires one on infant formula. Check how the food was stored and whether it has changed before you throw it out.
+description: In the US, the date on most packaged food is about quality, not safety, and federal law only requires one on infant formula. Check the food before you toss it.
 published: 2027-01-02
 topic: Money
 tags:
@@ -97,10 +97,10 @@ If you won't finish something before its date, freeze it. The FDA calls freezing
 
 Yes. This part is about the UK, not the US. UK labels use two dates that mean different things, and the difference is clearly spelled out.
 
-[The UK government's food labelling guide](https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates) says "Use-by dates relate to the safety of food, whereas best before dates relate to quality." Use-by dates "must be shown on foods that go off quickly, such as meat products and ready-to-eat salads."
+[The UK government's food labeling guide](https://www.gov.uk/understanding-food-labelling/best-before-and-use-by-dates) says "Use-by dates relate to the safety of food, whereas best before dates relate to quality." Use-by dates "must be shown on foods that go off quickly, such as meat products and ready-to-eat salads."
 
 - **Use by:** treat it as a safety date. You can eat the food after it only if it was cooked or frozen on or before that date. [The Food Standards Agency says](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker) "It's not safe to use the sniff test for any food with a use-by date," because you can't smell the bacteria that cause food poisoning.
-- **Best before:** after this date, the guide says "you can use sight, taste or smell to decide whether you should eat something", such as checking bread for mould or smelling dairy to see if it has soured.
+- **Best before:** after this date, the guide says "you can use sight, taste or smell to decide whether you should eat something," such as checking bread for mold or smelling dairy to see if it has soured.
 - **Eggs:** the FSA says "Eggs are safe to eat for a couple of days after the best before date if they are cooked well."
 - **Freezing:** the guide says if you freeze food before the use-by date, "it will not deteriorate as bacteria cannot grow on frozen food."
 

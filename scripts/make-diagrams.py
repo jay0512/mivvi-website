@@ -613,7 +613,7 @@ b.append(T(370,370,'M is the most common.',18,weight=700,fill=GREY))
 b.append(box(40,400,640,130,PINK))
 b.append(T(64,440,'Scam to watch for: a sticker over the real code',21,weight=900))
 b.append(T(64,470,'on a parking meter. Check the link before you pay.',21,weight=800))
-b.append(T(64,506,'Scammers call it quishing: QR code phishing.',19,weight=700))
+b.append(T(64,506,'This scam is called quishing: QR code phishing.',19,weight=700))
 svg('qr-error-correction',720,550,'Why a damaged QR code still scans, and the scam to watch for',
  'A QR code with a torn patch still scans, because spare data fills the gap. How much can be lost depends on the level: L about 7%, M about 15%, the most common, Q about 25%, and H about 30%. The scam to watch for: a sticker over the real code on a parking meter, called quishing, or QR code phishing. Check the link before you pay.','\n'.join(b))
 
@@ -776,7 +776,7 @@ b.append(T(440,272,'A stuck cap can still',19,weight=900)); b.append(T(440,296,'
 b.append(T(370,70,'Airway',18,'middle',800))
 b.append(box(40,400,640,130,PINK))
 b.append(T(64,438,'It is still an emergency. Can\'t breathe, talk or',21,weight=900)); b.append(T(64,466,'cough? Call 911 and start choking first aid.',21,weight=900))
-b.append(T(64,504,'Safety standard ISO 11540 asks for the vent.',19,weight=700))
+b.append(T(64,504,'BIC says its vented caps meet ISO 11540.',19,weight=700))
 svg('pen-cap-vent',720,550,'Why pen caps have a hole',
  "A pen cap with a vent hole at the top. Next to it, a simple airway with a cap stuck where it branches: the vent can still let some air through. It is still an emergency: if someone can't breathe, talk or cough, call 911 and start choking first aid. The safety standard ISO 11540 asks for the vent.",'\n'.join(b))
 print('batch 5 done')
@@ -846,7 +846,7 @@ for i,(c,l1,l2) in enumerate([(WHITE,'Start','the car'),(Y,'Wait about','30 seco
 b.append(T(40,256,'Clear snow and ice off the windows first.',21,weight=800))
 b.append(box(40,284,640,96,PINK))
 b.append(T(64,320,'Idling: 0 miles per gallon. 10 minutes wastes',21,weight=900))
-b.append(T(64,352,'over a quarter litre (over 1 cup) of fuel.',21,weight=800))
+b.append(T(64,352,'over a quarter liter (over 1 cup) of fuel.',21,weight=800))
 b.append(box(40,398,640,96,TEAL))
 b.append(T(64,434,'Driving: the engine and the part that cleans',21,weight=900))
 b.append(T(64,466,'the exhaust warm up faster than at idle.',21,weight=800))
@@ -854,7 +854,7 @@ b.append(box(40,516,640,96,CREAM))
 b.append(T(64,552,'Never run a car in a garage attached to the',21,weight=900))
 b.append(T(64,584,'house, even with the door open (CDC).',21,weight=900))
 svg('warm-up-car-30-seconds',720,632,'How long to warm up a car in winter',
- 'Three steps: 1, start the car. 2, wait about 30 seconds. 3, drive gently. Clear snow and ice off the windows first. Idling gets 0 miles per gallon, and 10 minutes of idling wastes over a quarter litre, over 1 cup, of fuel. Driving warms up the engine and the part that cleans the exhaust faster than idling. Never run a car in a garage attached to the house, even with the door open, according to the CDC.','\n'.join(b))
+ 'Three steps: 1, start the car. 2, wait about 30 seconds. 3, drive gently. Clear snow and ice off the windows first. Idling gets 0 miles per gallon, and 10 minutes of idling wastes over a quarter liter, over 1 cup, of fuel. Driving warms up the engine and the part that cleans the exhaust faster than idling. Never run a car in a garage attached to the house, even with the door open, according to the CDC.','\n'.join(b))
 
 # space-heater-safety-rules
 b=[T(40,44,'Using a space heater more safely',28,weight=900)]

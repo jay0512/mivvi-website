@@ -1,7 +1,7 @@
 ---
 title: How does Shazam recognize a song in seconds, even in a noisy bar?
 seoTitle: "How does Shazam work? Song recognition explained"
-description: Shazam doesn't listen to a song the way you do. It turns a few seconds of sound into a pattern of the loudest peaks, then matches pairs of peaks against a huge database.
+description: Shazam doesn't listen to a song the way you do. It turns a few seconds of sound into a pattern of loud peaks, then matches pairs of peaks against a database.
 published: 2027-01-02
 topic: Phones
 tags:
@@ -11,7 +11,7 @@ boxTitle: Three quick ways to name that song
 forParents:
   - "On iPhone, add Recognize Music to Control Center once. After that, one tap names the song."
   - "Ask Siri \"What is this song?\" You don't need the Shazam app for this."
-  - "To turn on Auto Shazam, long-press the Shazam button in the Shazam app. Tap the button again to stop it."
+  - "To turn on Auto Shazam, touch and hold the Shazam button in the Shazam app. Tap the button again to stop it."
   - "If you have no signal, tap the Shazam button anyway. The app names the song once you're back online."
   - "If a song is stuck in your head, hum it to the Google app."
 faq:
@@ -48,7 +48,7 @@ Shazam keeps only the loudest points and looks for the one recording where they 
 
 First, the sound becomes a spectrogram: a chart with time along the bottom and pitch up the side, where louder sounds show up brighter. Shazam keeps only the peaks, the points louder than everything around them. The paper explains that the loudest peaks "are most likely to survive" noise and a phone's poor microphone. Everything else is thrown away, even how loud each peak was.
 
-What's left is a sparse set of dots. Wang called these "constellation maps", because the plots "often resemble a star field."
+What's left is a sparse set of dots. Wang called these "constellation maps," because the plots "often resemble a star field."
 
 He describes the matching like this. Print the song's dots on a long strip and the recording's dots on a small piece of clear plastic. Slide the plastic along the strip, and "at some point a significant number of points will coincide" where the two line up.
 
