@@ -14,7 +14,8 @@ const root = dirname(fileURLToPath(import.meta.url));
 const asset = (f) => `/${f}?v=${createHash('sha256').update(readFileSync(join(root, 'src', f))).digest('hex').slice(0, 10)}`;
 const out = process.env.OUT_DIR ? resolve(process.env.OUT_DIR) : join(root, 'dist');
 const contentDir = process.env.CONTENT_DIR ? resolve(process.env.CONTENT_DIR) : join(root, 'content');
-const { reels } = loadReels(root);
+// DATA_ROOT lets tests build from an edited copy of data/ (e.g. a reel that isn't on YouTube yet).
+const { reels } = loadReels(process.env.DATA_ROOT ? resolve(process.env.DATA_ROOT) : root);
 // Blog posts written in content/blog/. Drafts (content/blog/drafts/) only build with BLOG_DRAFTS=1.
 const { posts, hubs } = loadBlog(contentDir, { reelSlugs: new Set(reels.map(r => r.slug)), includeDrafts: process.env.BLOG_DRAFTS === '1' });
 for (const p of posts) p.og = existsSync(join(contentDir, 'blog/og', `${p.slug}.png`)) ? `/blog/${p.slug}/og.png` : null;

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { mkdtempSync, readFileSync, existsSync } from 'node:fs';
+import { mkdtempSync, readFileSync, existsSync, cpSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -10,7 +10,20 @@ const build = (env = {}) => {
   execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: 'tests/fixtures/content', OUT_DIR: out, ...env }, stdio: 'pipe' });
   return { out, read: (p) => readFileSync(join(out, p), 'utf8'), has: (p) => existsSync(join(out, p)) };
 };
-const site = build();
+// Every real reel may be on YouTube by now, so tests build from a copy of data/ where
+// reel 08 (i5-failed-i9) is still Instagram-only, to keep checking that look.
+const dataRoot = (() => {
+  const dir = mkdtempSync(join(tmpdir(), 'mivvi-data-'));
+  cpSync('data', join(dir, 'data'), { recursive: true });
+  const ex = JSON.parse(readFileSync('data/extras.json', 'utf8')), yt = JSON.parse(readFileSync('data/youtube.json', 'utf8'));
+  const r = ex.reels.find(x => x.slug === 'i5-failed-i9');
+  yt.videos = yt.videos.filter(v => v.id !== r.youtubeId && !/i5 vs i9/i.test(v.title));
+  r.youtubeId = null;
+  writeFileSync(join(dir, 'data/extras.json'), JSON.stringify(ex));
+  writeFileSync(join(dir, 'data/youtube.json'), JSON.stringify(yt));
+  return dir;
+})();
+const site = build({ DATA_ROOT: dataRoot });
 const jsonld = (html) => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
 
 test('post page has h1, byline, parents box, disclosure, BlogPosting JSON-LD that parses', () => {
