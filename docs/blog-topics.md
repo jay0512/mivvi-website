@@ -11,7 +11,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 3 | Does the elevator "close door" button do anything? | Often it only works for firefighters; many crosswalk buttons don't either | Everyday | | published: /blog/does-elevator-close-door-button-work/ |
 | 4 | Why does a QR code still scan when part of it is torn? | Up to about 30% of it is spare copies of the data | Everyday | | published: /blog/qr-code-scan-when-damaged/ |
 | 5 | Why do CAPTCHAs make you click on traffic lights? | Your clicks have helped train Google's systems | AI | | todo |
-| 6 | How does Shazam know a song in 3 seconds? | A song "fingerprint" | Phones | smart-tv-tracking-setting (post) | todo |
+| 6 | How does Shazam know a song in 3 seconds? | A song "fingerprint" | Phones | smart-tv-tracking-setting (post) | published: /blog/how-shazam-recognizes-songs/ |
 | 7 | How does your phone know where you are indoors, with no GPS? | Nearby Wi-Fi networks act like street signs | Phones | | published: /blog/phone-location-indoors-without-gps/ |
 | 8 | How does Google Maps know there's traffic ahead? | The phones in the other cars tell it | Phones | | todo |
 | 9 | Why does your phone battery die in the cold, then come back? | The battery is fine; the chemistry slows down | Phones | | todo |
