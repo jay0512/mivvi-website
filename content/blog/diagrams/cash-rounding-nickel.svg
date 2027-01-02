@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 624" role="img" aria-labelledby="cash-rounding-nickel-t cash-rounding-nickel-d" font-weight="700" fill="#1E1716">
+<title id="cash-rounding-nickel-t">How a cash total rounds to the nearest 5 cents</title>
+<desc id="cash-rounding-nickel-d">A table of the last digit of a cash total. 1 or 2: round down to 0, so $4.92 becomes $4.90. 3 or 4: round up to 5, so $4.93 becomes $4.95. 6 or 7: round down to 5, so $4.97 becomes $4.95. 8 or 9: round up to the next 10, so $4.98 becomes $5.00. Card, check or gift card payments have no rounding, and you pay the exact cent. Rounding is allowed, not required, and uses the final total, including taxes.</desc>
+<text x="40" y="46" font-size="28" text-anchor="start" font-weight="900">How a cash total rounds to 5 cents</text>
+<text x="60" y="96" font-size="20" text-anchor="start" font-weight="800" fill="#5c4c45">Last digit</text>
+<text x="230" y="96" font-size="20" text-anchor="start" font-weight="800" fill="#5c4c45">What happens</text>
+<text x="660" y="96" font-size="20" text-anchor="end" font-weight="800" fill="#5c4c45">Example</text>
+<rect x="40" y="112" width="640" height="64" rx="14" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<rect x="56" y="124" width="130" height="40" rx="10" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="121" y="152" font-size="22" text-anchor="middle" font-weight="900">1 or 2</text>
+<text x="230" y="153" font-size="22" text-anchor="start" font-weight="800">Round down to 0</text>
+<text x="660" y="153" font-size="22" text-anchor="end" font-weight="900">$4.92 → $4.90</text>
+<rect x="40" y="190" width="640" height="64" rx="14" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="56" y="202" width="130" height="40" rx="10" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="121" y="230" font-size="22" text-anchor="middle" font-weight="900">3 or 4</text>
+<text x="230" y="231" font-size="22" text-anchor="start" font-weight="800">Round up to 5</text>
+<text x="660" y="231" font-size="22" text-anchor="end" font-weight="900">$4.93 → $4.95</text>
+<rect x="40" y="268" width="640" height="64" rx="14" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<rect x="56" y="280" width="130" height="40" rx="10" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="121" y="308" font-size="22" text-anchor="middle" font-weight="900">6 or 7</text>
+<text x="230" y="309" font-size="22" text-anchor="start" font-weight="800">Round down to 5</text>
+<text x="660" y="309" font-size="22" text-anchor="end" font-weight="900">$4.97 → $4.95</text>
+<rect x="40" y="346" width="640" height="64" rx="14" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="56" y="358" width="130" height="40" rx="10" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="121" y="386" font-size="22" text-anchor="middle" font-weight="900">8 or 9</text>
+<text x="230" y="387" font-size="22" text-anchor="start" font-weight="800">Round up to next 10</text>
+<text x="660" y="387" font-size="22" text-anchor="end" font-weight="900">$4.98 → $5.00</text>
+<rect x="40" y="434" width="640" height="96" rx="14" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="60" y="472" font-size="22" text-anchor="start" font-weight="900">Card, check or gift card: no rounding.</text>
+<text x="60" y="506" font-size="22" text-anchor="start" font-weight="700">You pay the exact cent.</text>
+<text x="40" y="574" font-size="20" text-anchor="start" font-weight="700" fill="#5c4c45">Rounding is allowed, not required. It uses the final</text>
+<text x="40" y="602" font-size="20" text-anchor="start" font-weight="700" fill="#5c4c45">total, including taxes.</text>
+</svg>
