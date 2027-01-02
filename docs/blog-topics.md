@@ -22,9 +22,33 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 14 | What is "System Data" eating your phone storage? | Caches and temporary files, and what's safe to clear | Phones | | published: /blog/phone-system-data-storage/ |
 | 15 | Why does your car key fob reach farther held to your chin? | Your head works as an antenna | Everyday | | published: /blog/key-fob-range-hold-to-chin/ |
 
+## Second batch: everyday topics, no tech or AI (approved 2027-01-01)
+
+| # | Post (working title) | The surprise | Topic | Links to | Status |
+|---|---|---|---|---|---|
+| 16 | Should you wash raw chicken before cooking? | The USDA says no: rinsing splashes germs around the sink | Home | | todo |
+| 17 | Is food bad after the "best before" date? | Most dates are about quality, not safety | Money | | todo |
+| 18 | Is the 5-second rule real? | A Rutgers study timed it; wet food picks up germs instantly | Everyday | | todo |
+| 19 | Why do onions make you cry, and what actually helps? | A chemical spray; chilling the onion helps | Home | | todo |
+| 20 | Why does your voice sound weird on recordings? | You normally hear yourself through your skull bones | Everyday | | published: /blog/voice-sounds-weird-on-recordings/ |
+| 21 | Why do your fingers wrinkle in water? | Your nerves do it on purpose, possibly for grip | Everyday | | todo |
+| 22 | Is cracking your knuckles bad for you? | One doctor cracked one hand for decades to find out | Everyday | | todo |
+| 23 | Why do you jerk awake just as you fall asleep? | A "hypnic jerk", and most people get them | Everyday | | todo |
+| 24 | Why do mosquitoes bite some people more? | Your skin's smell (2022 Rockefeller study) | Everyday | | todo |
+| 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | todo |
+| 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | todo |
+| 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | todo |
+| 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | todo |
+| 29 | Why does the new year start on January 1? | Roman politics; not everyone has always used it | History | | todo |
+| 30 | Why are school buses yellow? | A 1939 meeting picked the color to be easy to see | History | | todo |
+| 31 | Why does airplane food taste bland? | Dry, low-pressure cabins dull taste and smell | Everyday | | todo |
+| 32 | Why does cold weather make your nose run? | Your nose warms and wets the air, and overdoes it | Everyday | | todo |
+| 33 | Why do cats knead? | A kitten habit from nursing | Everyday | | todo |
+
 ## How each post is written
 
 - One specific question, answered in the first sentence under each `##` heading (headings are questions).
 - Facts only from sources read directly; official pages first. Anything unverifiable is cut.
 - About 900 to 1,400 words. A short checklist box, 3 quick answers, a sources list.
+- Instructions follow a light version of ASD-STE100 (Simplified Technical English): one instruction per sentence starting with the verb, steps under about 20 words, one name per thing, numbers instead of vague words, condition before action. The rest of the post keeps a warm, plain voice.
 - Cross-link: related reels via `relatedReels`, related posts by linking in the text.
