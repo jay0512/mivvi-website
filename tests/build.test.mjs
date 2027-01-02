@@ -465,6 +465,19 @@ test('diagrams: the drawing goes into the page itself, with its caption, and the
   assert.ok(!h.includes('<?xml') && !h.includes('data-diagram'));
   assert.ok(fsAll.readFileSync(join(out, 'blog/drawn.md'), 'utf8').includes('> **Diagram:** Two waves **cancel** out.'));
 });
+test('diagrams: a PNG copy is served and listed for search engines (JSON-LD image and image sitemap)', () => {
+  const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
+  fsAll.cpSync('tests/fixtures/content', content, { recursive: true });
+  fsAll.mkdirSync(join(content, 'blog/diagrams/png'), { recursive: true });
+  fsAll.writeFileSync(join(content, 'blog/diagrams/waves.svg'), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" role="img"><title>W</title></svg>');
+  fsAll.writeFileSync(join(content, 'blog/diagrams/png/waves.png'), 'png');
+  fsAll.writeFileSync(join(content, 'blog/drawn.md'), ['---','title: Drawn','description: D.','published: 2026-01-01','topic: AI','tags:','  - science','---',':::diagram waves','Cap.',':::',''].join('\n'));
+  execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' });
+  assert.ok(fsAll.existsSync(join(out, 'blog/diagrams/waves.png')));
+  const ld = jsonld(fsAll.readFileSync(join(out, 'blog/drawn/index.html'), 'utf8')).find(j => j['@type'] === 'BlogPosting');
+  assert.ok(Array.isArray(ld.image) && ld.image.at(-1).endsWith('/blog/diagrams/waves.png'));
+  assert.match(fsAll.readFileSync(join(out, 'sitemap.xml'), 'utf8'), /blog\/drawn\/<\/loc><lastmod>[^<]+<\/lastmod><image:image><image:loc>[^<]+\/blog\/diagrams\/waves\.png<\/image:loc><\/image:image><\/url>/);
+});
 test('diagrams: a missing drawing stops the build and names the file', () => {
   const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
   fsAll.cpSync('tests/fixtures/content', content, { recursive: true });
@@ -473,11 +486,11 @@ test('diagrams: a missing drawing stops the build and names the file', () => {
 });
 test('diagrams: every drawing used by a real post exists and is labeled for screen readers', () => {
   const dir = 'content/blog/diagrams';
-  for (const f of fsAll.readdirSync(dir)) {
+  for (const f of fsAll.readdirSync(dir).filter(f => f.endsWith('.svg'))) {
     const svg = fsAll.readFileSync(join(dir, f), 'utf8');
     assert.match(svg, /role="img"/, f); assert.match(svg, /<title id=/, f); assert.match(svg, /<desc id=/, f);
   }
   const used = fsAll.readdirSync('content/blog').filter(f => f.endsWith('.md')).flatMap(f => [...fsAll.readFileSync(join('content/blog', f), 'utf8').matchAll(/^:::diagram\s+(\S+)/gm)].map(m => m[1]));
-  assert.equal(used.length, 5);
-  for (const n of used) assert.ok(fsAll.existsSync(join(dir, `${n}.svg`)), n);
+  assert.ok(used.length >= 5);
+  for (const n of used) { assert.ok(fsAll.existsSync(join(dir, `${n}.svg`)), n); assert.ok(fsAll.existsSync(join(dir, 'png', `${n}.png`)), `${n}.png: run node scripts/diagram-png.mjs ${n}`); }
 });

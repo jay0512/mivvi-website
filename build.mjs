@@ -21,8 +21,9 @@ const { posts, hubs } = loadBlog(contentDir, { reelSlugs: new Set(reels.map(r =>
 for (const p of posts) p.og = existsSync(join(contentDir, 'blog/og', `${p.slug}.png`)) ? `/blog/${p.slug}/og.png` : null;
 for (const p of posts) if (p.slug === 'index' || hubs.some(h => h.key === p.slug)) throw new Error(`${p.slug}.md: that name is taken by a hub or the blog index. Rename the file.`);
 // Diagrams are drawn in content/blog/diagrams/<name>.svg and placed in the page itself, so they use the site's fonts.
-for (const p of posts) p.html = p.html.replace(/<div class="diagram-art" data-diagram="([a-z0-9-]+)"><\/div>/g, (_, name) => {
+for (const p of posts) p.diagrams = [], p.html = p.html.replace(/<div class="diagram-art" data-diagram="([a-z0-9-]+)"><\/div>/g, (_, name) => {
   const file = join(contentDir, 'blog/diagrams', `${name}.svg`);
+  if (existsSync(join(contentDir, 'blog/diagrams/png', `${name}.png`))) p.diagrams.push(name);
   if (!existsSync(file)) throw new Error(`${p.slug}.md: there's no drawing at content/blog/diagrams/${name}.svg.`);
   return `<div class="diagram-art">${readFileSync(file, 'utf8').replace(/<\?xml[^>]*>\s*/, '').trim()}</div>`;
 });
@@ -655,7 +656,7 @@ const blogPostingLd = (p) => ({
   datePublished: p.published, dateModified: p.updated || p.published,
   author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` }, isPartOf: { '@id': `${SITE}/#website` },
   inLanguage: p.lang, isAccessibleForFree: true, wordCount: p.words, articleSection: p.topic, keywords: p.tags.map(t => TAGS[t].label).join(', '),
-  image: `${SITE}${p.og || '/og.png'}`,
+  image: [`${SITE}${p.og || '/og.png'}`, ...p.diagrams.map(d => `${SITE}/blog/diagrams/${d}.png`)],
   about: { '@type': 'Thing', name: hubOf(p)?.title || TOPICS[p.topic].heading },
   ...(p.sources.length ? { citation: p.sources.map(x => ({ '@type': 'CreativeWork', name: x.name, ...(x.url ? { url: x.url } : {}) })) } : {}),
   speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-lede', '.parents'] },
@@ -872,7 +873,7 @@ const notFound = () => head({ title: 'Lost | Mivvi', description: 'This page wan
 const lastmod = (r) => r.published ? `<lastmod>${r.published.slice(0, 10)}</lastmod>` : '';
 const newestDate = newest.find(r => r.published)?.published;
 const sitemap = () => `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>${SITE}/</loc>${newestDate ? `<lastmod>${newestDate.slice(0, 10)}</lastmod>` : ''}</url>
   <url><loc>${SITE}/answers/</loc>${newestDate ? `<lastmod>${newestDate.slice(0, 10)}</lastmod>` : ''}</url>
   <url><loc>${SITE}/about/</loc></url>
@@ -880,7 +881,7 @@ ${usedTopics.map(t => `  <url><loc>${SITE}${topicUrl(t)}</loc>${(d => d ? `<last
 ${newest.map(r => `  <url><loc>${SITE}${url(r)}</loc>${lastmod(r)}</url>`).join('\n')}
 ${posts.length ? `  <url><loc>${SITE}/blog/</loc><lastmod>${posts.map(p => p.updated || p.published).sort().at(-1)}</lastmod></url>
 ${hubs.filter(h => h.posts.length).map(h => `  <url><loc>${SITE}${hubUrl(h)}</loc><lastmod>${h.posts.map(p => p.updated || p.published).sort().at(-1)}</lastmod></url>`).join('\n')}
-${posts.map(p => `  <url><loc>${SITE}${postUrl(p)}</loc><lastmod>${p.updated || p.published}</lastmod></url>`).join('\n')}` : ''}
+${posts.map(p => `  <url><loc>${SITE}${postUrl(p)}</loc><lastmod>${p.updated || p.published}</lastmod>${p.diagrams.map(d => `<image:image><image:loc>${SITE}/blog/diagrams/${d}.png</image:loc></image:image>`).join('')}</url>`).join('\n')}` : ''}
 </urlset>
 `;
 
@@ -930,6 +931,7 @@ if (posts.length) {
     write(`blog/${p.slug}/index.html`, postPage(p));
     write(`blog/${p.slug}.md`, postMd(p));
     if (p.og) copyFileSync(join(contentDir, 'blog/og', `${p.slug}.png`), join(out, p.og));
+    for (const d of p.diagrams) { mkdirSync(join(out, 'blog/diagrams'), { recursive: true }); copyFileSync(join(contentDir, 'blog/diagrams/png', `${d}.png`), join(out, 'blog/diagrams', `${d}.png`)); }
   }
 }
 write('sitemap.xml', sitemap());
