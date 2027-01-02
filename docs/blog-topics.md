@@ -76,7 +76,7 @@ Jay asked for the best 15 topics across many areas, researched and published ("m
 | 49 | Why does the tire pressure light come on when it's cold? | About 1 psi lost per 10°F, no leak needed | Everyday | | published: /blog/tire-pressure-light-cold-weather/ |
 | 50 | Does alcohol cook off? | A lot stays in: USDA retention table | Home | | published: /blog/does-alcohol-cook-off/ |
 | 51 | Why do Americans refrigerate eggs and Europeans don't? | US washing rules remove the egg's coating | Home | | published: /blog/why-americans-refrigerate-eggs/ |
-| 52 | Why doesn't the heart symbol look like a real heart? | Nobody is sure; seed pod and old anatomy theories | History | | planned |
+| 52 | Why doesn't the heart symbol look like a real heart? | Nobody is sure; seed pod and old anatomy theories | History | | published: /blog/why-heart-symbol-shape/ |
 | 53 | Why does Lunar New Year move every year? | Second new moon after the winter solstice; Feb 6, 2027 | History | | published: /blog/why-lunar-new-year-date-changes/ |
 | 54 | Why are stores rounding cash totals now? | The penny stopped being made in 2025, with no federal rounding rule | Money | | published: /blog/why-stores-round-cash-totals/ |
 | 55 | Why are some tax refunds held until late February? | A 2015 anti-fraud law for EITC/ACTC claims | Money | | published: /blog/tax-refund-held-until-late-february/ |
