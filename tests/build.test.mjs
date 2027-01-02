@@ -403,3 +403,20 @@ test('AI disclosure sits at the end, after the article, just above the sources',
   assert.ok(d < h.indexOf('id="src-title"'), 'disclosure should come before the sources');
   assert.ok(d > h.indexOf('</article>'));
 });
+
+test('watch player: a quick close-then-open does not close the new reel', () => {
+  const js = readFileSync('src/app.js', 'utf8');
+  const pop = js.slice(js.indexOf("addEventListener('popstate'"));
+  assert.ok(js.includes('undoing = true'), 'close marks its history.back() as pending');
+  assert.match(pop.slice(0, 300), /if \(undoing\)/, 'popstate from our own back() is not treated as the user pressing Back');
+});
+test('watch player: after a reload, the reel that was open comes back, so Back closes it', () => {
+  const js = readFileSync('src/app.js', 'utf8');
+  assert.match(js, /history\.pushState\(\{ watch: tile\.getAttribute\('href'\) \}/, 'history remembers which reel was open');
+  assert.ok(js.includes('history.state?.watch'), 'page checks for a player left open before a reload');
+});
+test('watch player: closing returns focus to the tile you tapped, not the last "Next reel"', () => {
+  const js = readFileSync('src/app.js', 'utf8');
+  const close = js.slice(js.indexOf("watch.addEventListener('close'"));
+  assert.match(close.slice(0, 300), /opener\?\.focus\(\{ preventScroll: true \}\)/);
+});

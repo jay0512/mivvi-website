@@ -24,15 +24,19 @@
     const story = watch.querySelector('[data-watch-story]');
     const igHref = document.querySelector('a[href*="instagram.com"]')?.href;
     const tiles = () => [...document.querySelectorAll('[data-tile]')];
-    let current = null, pushed = false;
+    // current: the reel showing. opener: the tile you tapped (focus goes back there).
+    // undoing: our own history.back() is still on its way, so its popstate isn't the user pressing Back.
+    let current = null, opener = null, pushed = false, undoing = false;
 
     const open = (tile) => {
       current = tile;
       // Open first: YouTube sizes its player when the frame loads, so the frame must already have its real size.
       if (!watch.open) {
         watch.showModal();
-        history.pushState({ watch: 1 }, '');
-        pushed = true; // so the phone's back button closes the player instead of leaving
+        if (!undoing && !pushed) {
+          history.pushState({ watch: tile.getAttribute('href') }, '');
+          pushed = true; // so the phone's back button closes the player instead of leaving
+        }
       }
       stage.replaceChildren();
       if (tile.dataset.video) {
@@ -61,17 +65,32 @@
     // However it closes (X, Esc, backdrop, back button), clean up here.
     watch.addEventListener('close', () => {
       stage.replaceChildren(); // removing the iframe stops the video
-      current?.focus();
-      if (pushed) { pushed = false; history.back(); }
+      opener?.focus({ preventScroll: true });
+      if (pushed) { pushed = false; undoing = true; history.back(); }
     });
-    addEventListener('popstate', () => { if (watch.open) { pushed = false; watch.close(); } });
+    addEventListener('popstate', () => {
+      if (undoing) {
+        undoing = false;
+        // A reel was opened while our back() was pending: give it its own history entry again.
+        if (watch.open) { history.pushState({ watch: current.getAttribute('href') }, ''); pushed = true; }
+        return;
+      }
+      if (watch.open) { pushed = false; watch.close(); }
+    });
 
     document.addEventListener('click', (e) => {
       const tile = e.target.closest('[data-tile]');
       if (!tile || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
+      opener = tile;
       open(tile);
     });
+    // Reloaded with the player open: the browser kept its history entry, so show that reel again.
+    // Otherwise the first Back press would land on the same page and seem to do nothing.
+    if (history.state?.watch) {
+      const was = tiles().find((t) => t.getAttribute('href') === history.state.watch);
+      if (was) { pushed = true; opener = was; open(was); } else history.replaceState(null, '');
+    }
     watch.querySelector('[data-watch-next]').addEventListener('click', () => {
       const all = tiles();
       open(all[(all.indexOf(current) + 1) % all.length]);
