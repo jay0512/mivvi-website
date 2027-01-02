@@ -54,7 +54,7 @@ Jay approved publishing all 10 one by one, each with a diagram. #34 first (Quitt
 | 34 | Why do most New Year's resolutions fail by February? | Quitter's Day in early January; small, specific goals last longer | Everyday | | planned |
 | 35 | Does cold weather make you sick? | Viruses cause colds, but cold air may weaken the nose's defenses and winter crowds us indoors | Everyday | | planned |
 | 36 | Should you warm up your car before driving in winter? | Modern cars need about 30 seconds; long idling wastes fuel | Everyday | | published: /blog/warm-up-car-before-driving-winter/ |
-| 37 | Is it safe to leave a space heater on overnight? | What fire safety agencies say, and the rule people break most | Home | | planned |
+| 37 | Is it safe to leave a space heater on overnight? | What fire safety agencies say, and the rule people break most | Home | | published: /blog/space-heater-overnight-safe/ |
 | 38 | Why do you get more static shocks in winter? | Dry air lets charge build up on you | Everyday | | published: /blog/static-shocks-winter-why/ |
 | 39 | What's the fastest way to clear a foggy windshield? | Turn on the A/C, even with the heat on | Everyday | | published: /blog/clear-foggy-windshield-fast/ |
 | 40 | Should you put a wet phone in rice? | Apple says don't, and says what to do instead | Phones | | planned |

@@ -855,3 +855,28 @@ b.append(T(64,552,'Never run a car in a garage attached to the',21,weight=900))
 b.append(T(64,584,'house, even with the door open (CDC).',21,weight=900))
 svg('warm-up-car-30-seconds',720,632,'How long to warm up a car in winter',
  'Three steps: 1, start the car. 2, wait about 30 seconds. 3, drive gently. Clear snow and ice off the windows first. Idling gets 0 miles per gallon, and 10 minutes of idling wastes over a quarter litre, over 1 cup, of fuel. Driving warms up the engine and the part that cleans the exhaust faster than idling. Never run a car in a garage attached to the house, even with the door open, according to the CDC.','\n'.join(b))
+
+# space-heater-safety-rules
+b=[T(40,44,'Using a space heater more safely',28,weight=900)]
+cx,cy=190,230
+b.append(f'<circle cx="{cx}" cy="{cy}" r="140" fill="{CREAM}" stroke="{INK}" stroke-width="3" stroke-dasharray="10 8"/>')
+b.append(f'<rect x="{cx-40}" y="{cy-72}" width="80" height="104" rx="12" fill="{Y}" stroke="{INK}" stroke-width="4"/>')
+for k in range(4): b.append(f'<line x1="{cx-24}" y1="{cy-50+k*20}" x2="{cx+24}" y2="{cy-50+k*20}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+b.append(f'<line x1="{cx+44}" y1="{cy}" x2="{cx+140}" y2="{cy}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(cx+92,cy+28,'3 feet',20,'middle',900))
+b.append(T(cx,cy+74,'Nothing that',19,'middle',800)); b.append(T(cx,cy+96,'can burn',19,'middle',800))
+# wall outlet vs power strip
+b.append(box(380,92,300,120,TEAL))
+b.append(T(530,130,'Plug it straight',22,'middle',900)); b.append(T(530,158,'into a wall outlet',22,'middle',900))
+b.append(T(530,190,'Its own outlet',19,'middle',700))
+b.append(box(380,232,300,96,PINK))
+b.append(T(530,270,'No extension cord,',21,'middle',900)); b.append(T(530,300,'no power strip',21,'middle',900))
+# buying and bedtime
+b.append(box(40,400,640,120,WHITE))
+b.append(T(64,438,'Buy one with a testing lab label,',21,weight=900))
+b.append(T(64,468,'overheat protection and a switch that',21,weight=800))
+b.append(T(64,498,'turns it off if it tips over.',21,weight=800))
+b.append(box(40,540,640,76,Y))
+b.append(T(360,587,'Going to sleep or leaving? Turn it off.',22,'middle',900))
+svg('space-heater-safety-rules',720,636,'Space heater safety rules',
+ 'A space heater in the middle of a circle with a 3-foot radius: keep anything that can burn at least 3 feet away. Plug it straight into a wall outlet, on its own outlet, with no extension cord and no power strip. Buy one with a testing lab label, overheat protection and a switch that turns it off if it tips over. Going to sleep or leaving the room? Turn it off.','\n'.join(b))
