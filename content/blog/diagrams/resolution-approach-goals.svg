@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" role="img" aria-labelledby="resolution-approach-goals-t resolution-approach-goals-d" font-weight="700" fill="#1E1716">
+<title id="resolution-approach-goals-t">How you word a resolution matters</title>
+<desc id="resolution-approach-goals-d">A bar chart from a 2020 Swedish study of New Year's resolutions. After one year, 58.9% of people whose goal was to start something, such as "I will eat fruit several times a day," were successful. Only 47.1% of people whose goal was to stop something, such as cutting out sweets, were successful. Below: you can't erase a habit, but you can replace it.</desc>
+<text x="40" y="46" font-size="28" text-anchor="start" font-weight="900">How you word a resolution matters</text>
+<text x="40" y="80" font-size="20" text-anchor="start" font-weight="700" fill="#5c4c45">Successful after one year, 2020 Swedish study</text>
+<text x="40" y="130" font-size="24" text-anchor="start" font-weight="900">Start something ("approach")</text>
+<text x="40" y="160" font-size="19" text-anchor="start" font-weight="700">e.g. "I will eat fruit several times a day"</text>
+<rect x="40" y="180" width="640" height="64" rx="14" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<rect x="40" y="180" width="377" height="64" rx="14" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="433" y="223" font-size="26" text-anchor="start" font-weight="900">58.9%</text>
+<text x="40" y="300" font-size="24" text-anchor="start" font-weight="900">Stop something ("avoidance")</text>
+<text x="40" y="330" font-size="19" text-anchor="start" font-weight="700">e.g. cut out sweets</text>
+<rect x="40" y="350" width="640" height="64" rx="14" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<rect x="40" y="350" width="301" height="64" rx="14" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="357" y="393" font-size="26" text-anchor="start" font-weight="900">47.1%</text>
+<line x1="40" y1="470" x2="680" y2="470" stroke="#1E1716" stroke-width="2" stroke-dasharray="4 8"/>
+<text x="40" y="506" font-size="21" text-anchor="start" font-weight="800">You can't erase a habit, but you can replace it.</text>
+</svg>

@@ -51,7 +51,7 @@ Jay approved publishing all 10 one by one, each with a diagram. #34 first (Quitt
 
 | # | Post (working title) | The surprise | Topic | Links to | Status |
 |---|---|---|---|---|---|
-| 34 | Why do most New Year's resolutions fail by February? | Quitter's Day in early January; small, specific goals last longer | Everyday | | planned |
+| 34 | Why do most New Year's resolutions fail by February? | Quitter's Day in early January; small, specific goals last longer | Everyday | | published: /blog/new-years-resolutions-fail-quitters-day/ |
 | 35 | Does cold weather make you sick? | Viruses cause colds, but cold air may weaken the nose's defenses and winter crowds us indoors | Everyday | | planned |
 | 36 | Should you warm up your car before driving in winter? | Modern cars need about 30 seconds; long idling wastes fuel | Everyday | | published: /blog/warm-up-car-before-driving-winter/ |
 | 37 | Is it safe to leave a space heater on overnight? | What fire safety agencies say, and the rule people break most | Home | | published: /blog/space-heater-overnight-safe/ |

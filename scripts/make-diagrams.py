@@ -906,3 +906,110 @@ for x,c,f in [(xa,'-100°C','-148°F'),(xm,'-7°C','19°F'),(xz,'0°C','32°F')]
 b.append(T(40,yb+110,'Not to scale. Shows the shape of the results only.',18,weight=600,fill=GREY))
 svg('ice-slippery-temperature',720,yb+130,'How slippery ice is at different temperatures',
  'A line chart, not to scale, from a 2018 lab test of a steel ball sliding on ice. At minus 148 degrees Fahrenheit, or minus 100 Celsius, friction is high. As the ice warms, friction drops fast, reaching its lowest point at about 19 degrees Fahrenheit, or minus 7 Celsius, the temperature speed skating rinks use. Near 32 degrees Fahrenheit, or 0 Celsius, friction rises again because the ice is softer and the ball digs in.','\n'.join(b))
+
+# resolution-approach-goals
+b=[T(40,46,'How you word a resolution matters',28,weight=900)]
+b.append(T(40,80,'Successful after one year, 2020 Swedish study',20,weight=700,fill=GREY))
+rows=[(120,'Start something ("approach")','e.g. "I will eat fruit several times a day"',58.9,TEAL),
+      (290,'Stop something ("avoidance")','e.g. cut out sweets',47.1,PINK)]
+for y,h,ex,pct,c in rows:
+    b.append(T(40,y+10,h,24,weight=900))
+    b.append(T(40,y+40,ex,19,weight=700))
+    b.append(box(40,y+60,640,64,CREAM,14,3))
+    w=round(640*pct/100)
+    b.append(box(40,y+60,w,64,c,14,3))
+    b.append(T(40+w+16,y+103,f'{pct}%',26,weight=900))
+b.append(f'<line x1="40" y1="470" x2="680" y2="470" stroke="{INK}" stroke-width="2" stroke-dasharray="4 8"/>')
+b.append(T(40,506,"You can't erase a habit, but you can replace it.",21,weight=800))
+svg('resolution-approach-goals',720,530,'How you word a resolution matters',
+ 'A bar chart from a 2020 Swedish study of New Year\'s resolutions. After one year, 58.9% of people whose goal was to start something, such as "I will eat fruit several times a day," were successful. Only 47.1% of people whose goal was to stop something, such as cutting out sweets, were successful. Below: you can\'t erase a habit, but you can replace it.','\n'.join(b))
+
+# cold-weather-sick-viruses
+b=[T(40,46,'How winter helps viruses reach you',28,weight=900)]
+items=[('Chilled nose','fewer decoy sacs to trap viruses (lab study)',PINK),
+       ('Cooler nose temperature','the cold virus copies itself better (mouse cells)',WHITE),
+       ('Cold, dry air','flu spread more easily (guinea pig study)',TEAL),
+       ('More time indoors','closer to other people and their germs',Y)]
+for i,(h,s_,c) in enumerate(items):
+    y=76+i*104
+    b.append(box(40,y,640,88,c)); b.append(num(84,y+44,i+1,WHITE))
+    b.append(T(124,y+38,h,23,weight=900)); b.append(T(124,y+68,s_,19,weight=700))
+b.append(box(40,500,640,84,CREAM))
+b.append(T(360,536,"The cold itself doesn't make you sick.",22,'middle',900))
+b.append(T(360,566,'A virus has to reach you first.',20,'middle',700))
+svg('cold-weather-sick-viruses',720,604,'How winter helps viruses reach you',
+ "Four ways winter helps viruses. One: a chilled nose makes fewer decoy sacs that trap viruses, in a lab study. Two: at the cooler temperature inside the nose, the cold virus copies itself better, in mouse cells. Three: flu spread more easily in cold, dry air, in a guinea pig study. Four: people spend more time indoors, closer to other people and their germs. Bottom: the cold itself doesn't make you sick. A virus has to reach you first.",'\n'.join(b))
+
+# wet-phone-steps
+b=[T(40,44,'What to do with a wet phone',26,weight=900)]
+b.append(T(40,90,'Do',24,weight=900))
+end=steps_list(b,['Unplug every cable and charger.','Tap out water, charging port down.','Leave it in a dry place with moving air.','iPhone: wait at least 5 hours to charge.'],y0=106,h=60,gap=16,fs=21,colors=(WHITE,TEAL,WHITE,Y))
+y0=end+50
+b.append(T(40,y0,"Don't",24,weight=900))
+def nope(x,y,t1,t2=None):
+    o=[box(x,y,310,76,PINK)]
+    o.append(f'<circle cx="{x+36}" cy="{y+38}" r="18" fill="{WHITE}" stroke="{INK}" stroke-width="3"/><path d="M{x+28},{y+30} l16,16 M{x+44},{y+30} l-16,16" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+    if t2: o.append(T(x+66,y+34,t1,20,weight=900)); o.append(T(x+66,y+60,t2,18,weight=700))
+    else: o.append(T(x+66,y+45,t1,20,weight=900))
+    return ''.join(o)
+g=y0+16
+b.append(nope(40,g,'Put it in rice')); b.append(nope(370,g,'Use heat','like a hair dryer'))
+b.append(nope(40,g+92,'Use compressed air')); b.append(nope(370,g+92,'Poke the port','Apple: no cotton swabs'))
+H=g+92+76+30
+b.append(T(40,H-6,'Samsung: have a wet Galaxy checked at a service center.',18,weight=700,fill=GREY))
+svg('wet-phone-steps',720,H+14,'What to do with a wet phone, and what to skip',
+ "Do: 1. Unplug every cable and charger. 2. Tap out the water with the charging port facing down. 3. Leave the phone in a dry place with moving air. 4. For an iPhone, wait at least 5 hours before charging it with a cable. Don't: put it in rice, use heat like a hair dryer, use compressed air, or poke the port; Apple says no cotton swabs. Samsung says to have a wet Galaxy phone checked at a service center.",'\n'.join(b))
+
+# mpemba-head-start
+b=[T(40,44,"Why hot water shouldn't win",26,weight=900)]
+X0,X1,YT,YB=110,680,90,380   # plot area
+Ta,Th,Tc,k=-12.0,80.0,30.0,1.0
+def tp(T_): return YT+(Th-T_)/(Th-0)*(YB-YT)          # 80 at top, 0 at bottom
+t_end=math.log((Th-Ta)/(0-Ta))/k
+def xp(t): return X0+t/t_end*(X1-X0-20)
+def curve(T0,t0):
+    pts=[]; tt=0; n=120; tmax=math.log((T0-Ta)/(0-Ta))/k
+    for i in range(n+1):
+        t=tmax*i/n; T_=Ta+(T0-Ta)*math.exp(-k*t); pts.append(f'{xp(t0+t):.1f},{tp(T_):.1f}')
+    return 'M'+' L'.join(pts), t0+tmax
+t1=math.log((Th-Ta)/(Tc-Ta))/k
+# axes
+b.append(f'<path d="M{X0},{YT-20} V{YB+20} H{X1}" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+b.append(T(X0-14,YT,'Hotter',18,'end',800)); b.append(T(X0-14,YB+6,'0°C',18,'end',800)); b.append(T(X0-14,YB+28,'(32°F)',18,'end',700))
+b.append(T(X1,YB+52,'time →',18,'end',800))
+# freezing line and cold start line
+b.append(f'<line x1="{X0}" y1="{YB}" x2="{X1}" y2="{YB}" stroke="{TEAL}" stroke-width="3" stroke-dasharray="8 7"/>')
+yc=tp(Tc)
+b.append(f'<line x1="{X0}" y1="{yc:.1f}" x2="{X1}" y2="{yc:.1f}" stroke="{INK}" stroke-width="2" stroke-dasharray="4 8"/>')
+ph,eh=curve(Th,0); pc,ec=curve(Tc,0)
+b.append(f'<path d="{ph}" fill="none" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><path d="{ph}" fill="none" stroke="{PINK}" stroke-width="6" stroke-linecap="round"/>')
+b.append(f'<path d="{pc}" fill="none" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><path d="{pc}" fill="none" stroke="{TEAL}" stroke-width="6" stroke-linecap="round"/>')
+b.append(f'<circle cx="{xp(0):.1f}" cy="{tp(Th):.1f}" r="9" fill="{PINK}" stroke="{INK}" stroke-width="3"/>'); b.append(T(xp(0)+20,tp(Th)+6,'Hot water',20,weight=900))
+b.append(f'<circle cx="{xp(0):.1f}" cy="{yc:.1f}" r="9" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(xp(0)+20,yc-14,'Cold water',20,weight=900))
+# mark where hot reaches cold start
+xh=xp(t1); b.append(f'<circle cx="{xh:.1f}" cy="{yc:.1f}" r="9" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+for i,t in enumerate(['Here the hot water reaches',"the cold water's starting point.",'Then it has the same path left.']): b.append(T(xh+14,yc-70+i*24,t,18,weight=800))
+# box
+b.append(box(40,450,640,96,Y))
+b.append(T(64,488,'Hot water could win only if something else differs:',20,weight=900))
+b.append(T(64,526,'evaporation, dissolved gases, convection, supercooling',19,weight=800))
+svg('mpemba-head-start',720,566,"Why hot water shouldn't freeze faster than cold water",
+ "A graph of temperature over time. A hot water line starts high and curves down. A cold water line starts lower. The hot water first has to cool to the cold water's starting point, then it has the same path left to 0°C, 32°F, so it reaches freezing later. Hot water could win only if something else differs: evaporation, dissolved gases, convection or supercooling.",'\n'.join(b))
+
+# brain-freeze-chain
+b=[T(40,44,'How brain freeze happens',26,weight=900)]
+steps=[('Very cold food, drink or air','touches the roof of your mouth.'),
+ ('Blood vessels widen.','An artery at the front of the brain fills up.'),
+ ('Pain shows up in your forehead','or temples, through the trigeminal nerve.'),
+ ('Warm the spot: press your tongue up','or sip a lukewarm drink.')]
+y0,h,gap=70,92,26
+for i,(a,s_) in enumerate(steps):
+    y=y0+i*(h+gap); c=[WHITE,PINK,Y,TEAL][i]
+    b.append(box(40,y,640,h,c)); b.append(num(84,y+h/2,i+1,WHITE))
+    b.append(T(124,y+38,a,22,weight=900)); b.append(T(124,y+70,s_,20,weight=700))
+    if i<len(steps)-1: b.append(arrow(360,y+h+2,360,y+h+gap-2,3))
+yl=y0+4*(h+gap)
+b.append(T(40,yl+16,'The pain usually fades in a few seconds to 2 minutes.',20,weight=800))
+svg('brain-freeze-chain',720,yl+40,'How brain freeze happens',
+ 'Four steps. One: very cold food, drink or air touches the roof of your mouth. Two: blood vessels widen, and an artery at the front of the brain fills with blood. Three: pain shows up in your forehead or temples, through the trigeminal nerve. Four: warm the spot by pressing your tongue to the roof of your mouth or sipping a lukewarm drink. The pain usually fades in a few seconds to 2 minutes.','\n'.join(b))
