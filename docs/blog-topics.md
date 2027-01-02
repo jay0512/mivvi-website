@@ -26,7 +26,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 
 | # | Post (working title) | The surprise | Topic | Links to | Status |
 |---|---|---|---|---|---|
-| 16 | Should you wash raw chicken before cooking? | The USDA says no: rinsing splashes germs around the sink | Home | | todo |
+| 16 | Should you wash raw chicken before cooking? | The USDA says no: rinsing splashes germs around the sink | Home | | published: /blog/should-you-wash-raw-chicken/ |
 | 17 | Is food bad after the "best before" date? | Most dates are about quality, not safety | Money | | todo |
 | 18 | Is the 5-second rule real? | A Rutgers study timed it; wet food picks up germs instantly | Everyday | | todo |
 | 19 | Why do onions make you cry, and what actually helps? | A chemical spray; chilling the onion helps | Home | | todo |
