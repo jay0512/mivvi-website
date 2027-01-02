@@ -27,9 +27,9 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | # | Post (working title) | The surprise | Topic | Links to | Status |
 |---|---|---|---|---|---|
 | 16 | Should you wash raw chicken before cooking? | The USDA says no: rinsing splashes germs around the sink | Home | | published: /blog/should-you-wash-raw-chicken/ |
-| 17 | Is food bad after the "best before" date? | Most dates are about quality, not safety | Money | | todo |
+| 17 | Is food bad after the "best before" date? | Most dates are about quality, not safety | Money | | published: /blog/best-before-date-is-food-still-safe/ |
 | 18 | Is the 5-second rule real? | A Rutgers study timed it; wet food picks up germs instantly | Everyday | | published: /blog/five-second-rule-dropped-food/ |
-| 19 | Why do onions make you cry, and what actually helps? | A chemical spray; chilling the onion helps | Home | | todo |
+| 19 | Why do onions make you cry, and what actually helps? | A chemical spray; chilling the onion helps | Home | | published: /blog/why-onions-make-you-cry/ |
 | 20 | Why does your voice sound weird on recordings? | You normally hear yourself through your skull bones | Everyday | | published: /blog/voice-sounds-weird-on-recordings/ |
 | 21 | Why do your fingers wrinkle in water? | Your nerves do it on purpose, possibly for grip | Everyday | | todo |
 | 22 | Is cracking your knuckles bad for you? | One doctor cracked one hand for decades to find out | Everyday | | todo |
