@@ -117,9 +117,14 @@ sources:
 
 Write each `##` heading as a question people would ask, and answer it in the first sentence underneath. `:::tip` and `:::warning` (closed with `:::`) make highlighted boxes. `npm test` checks the build.
 
-## Later: newsletter
+## Newsletter (small test version)
 
-`/feed.xml` lists every new reel. Newsletter tools such as Buttondown, Kit or Mailchimp can turn an RSS feed into an automatic email, so a "surprising fact" newsletter can run from this feed without changing the site.
+The signup box on posts and reel pages sends addresses to a Google Form, which saves them in a Google Sheet. The weekly email goes out by hand from watchmivvi@gmail.com.
+
+- **Connect it:** put the form's public ID (the long part after `/d/e/` in its link) and the email question's field name (`entry.` plus a number) in `data/newsletter.json`. Leave them empty to hide the box everywhere.
+- **Sending:** put every subscriber in BCC, never To or CC. Take out anyone who replied "stop" first.
+- **Never put the subscriber list in this repo.**
+- **When to move on:** at about 50 subscribers, switch to a proper newsletter tool and import the sheet.
 
 ## Still to do
 

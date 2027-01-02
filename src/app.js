@@ -335,3 +335,22 @@ document.addEventListener('click', async (e) => {
   addEventListener('hashchange', fromHash);
   fromHash();
 })();
+
+// Newsletter signup: send to the Google Form without leaving the page. Without JavaScript the form still posts normally.
+document.querySelectorAll('[data-signup]').forEach((form) => {
+  const status = form.parentElement.querySelector('.signup-status');
+  const btn = form.querySelector('button');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    btn.disabled = true;
+    try {
+      // Google doesn't let us read its reply, so this only catches connection problems.
+      await fetch(form.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)) });
+      form.hidden = true;
+      status.textContent = 'Thanks for signing up! Emails come from watchmivvi@gmail.com.';
+    } catch {
+      btn.disabled = false;
+      status.textContent = "That didn't go through. Check your connection and try again.";
+    }
+  });
+});

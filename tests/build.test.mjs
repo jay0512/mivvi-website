@@ -494,3 +494,20 @@ test('diagrams: every drawing used by a real post exists and is labeled for scre
   assert.ok(used.length >= 5);
   for (const n of used) { assert.ok(fsAll.existsSync(join(dir, `${n}.svg`)), n); assert.ok(fsAll.existsSync(join(dir, 'png', `${n}.png`)), `${n}.png: run node scripts/diagram-png.mjs ${n}`); }
 });
+
+test('newsletter signup is off until a form is connected, then shows once on posts and reels', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'mivvi-news-'));
+  const off = join(dir, 'off.json'), on = join(dir, 'on.json');
+  writeFileSync(off, '{"formId":"","emailField":""}');
+  writeFileSync(on, '{"formId":"FORM123","emailField":"entry.42"}');
+  const pages = ['blog/full-post/index.html', 'reels/i5-failed-i9/index.html'];
+  const without = build({ DATA_ROOT: dataRoot, NEWSLETTER_FILE: off });
+  for (const p of pages) assert.ok(!without.read(p).includes('data-signup'), p);
+  const withForm = build({ DATA_ROOT: dataRoot, NEWSLETTER_FILE: on });
+  for (const p of pages) {
+    const h = withForm.read(p);
+    assert.equal(h.split('data-signup').length - 1, 1, p);
+    assert.ok(h.includes('action="https://docs.google.com/forms/d/e/FORM123/formResponse"'), p);
+    assert.match(h, /name="entry\.42" type="email" required/);
+  }
+});

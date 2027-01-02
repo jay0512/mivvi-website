@@ -250,6 +250,26 @@ const askBox = (id, { heading = true } = {}) => `
     <div class="ask-results" id="${id}-results" aria-live="polite"></div>
   </div>`;
 
+// ---------- Newsletter signup ----------
+// Signups go to a Google Form (see README). Until data/newsletter.json is filled in, the box stays off every page.
+const newsletter = (() => {
+  const file = process.env.NEWSLETTER_FILE ? resolve(process.env.NEWSLETTER_FILE) : join(root, 'data', 'newsletter.json');
+  const c = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+  return c.formId && c.emailField ? c : null;
+})();
+const signupBox = () => !newsletter ? '' : `
+      <section class="signup" aria-labelledby="signup-title">
+        <h2 id="signup-title">One surprising thing a week</h2>
+        <p>A short email about something you use every day and never knew. Free.</p>
+        <form class="signup-form" action="https://docs.google.com/forms/d/e/${esc(newsletter.formId)}/formResponse" method="post" data-signup>
+          <label class="visually-hidden" for="signup-email">Your email address</label>
+          <input id="signup-email" name="${esc(newsletter.emailField)}" type="email" required maxlength="254" placeholder="you@example.com" autocomplete="email">
+          <button class="btn btn-ink" type="submit">Sign me up</button>
+        </form>
+        <p class="signup-status" role="status"></p>
+        <p class="signup-note">We only use your address for this email, and we keep the list in Google Sheets. Reply "stop" any time to leave.</p>
+      </section>`;
+
 // ---------- Home ----------
 function home() {
   const jsonld = [ORG, WEBSITE, {
@@ -434,6 +454,7 @@ function reelPage(r) {
           </div>
           <p class="share-status" id="share-status" aria-live="polite"></p>
         </section>
+        ${signupBox()}
       </div>
     </div>
   </div>
@@ -729,6 +750,7 @@ function postPage(p) {
           <p class="share-status" aria-live="polite"></p>` : '<p>Thanks for reading.</p>'}
         </div>
       </section>
+      ${signupBox()}
       ${p.faq.length ? `<section class="qa flat" aria-labelledby="qa-title">
         <h2 id="qa-title">Quick answers</h2>
         ${p.faq.map((f, n) => `<div class="qa-item" id="q${n + 1}"><h3>${esc(f.q)}</h3><p class="qa-answer">${esc(f.a)}</p></div>`).join('')}
