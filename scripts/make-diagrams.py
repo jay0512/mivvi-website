@@ -880,3 +880,29 @@ b.append(box(40,540,640,76,Y))
 b.append(T(360,587,'Going to sleep or leaving? Turn it off.',22,'middle',900))
 svg('space-heater-safety-rules',720,636,'Space heater safety rules',
  'A space heater in the middle of a circle with a 3-foot radius: keep anything that can burn at least 3 feet away. Plug it straight into a wall outlet, on its own outlet, with no extension cord and no power strip. Buy one with a testing lab label, overheat protection and a switch that turns it off if it tips over. Going to sleep or leaving the room? Turn it off.','\n'.join(b))
+
+# ice-slippery-temperature
+b=[T(40,44,'How slippery ice is at different temperatures',25,weight=900)]
+b.append(T(40,74,'Steel ball sliding on ice, 2018 lab test',19,weight=700,fill=GREY))
+x0,x1,yt,yb=110,660,110,420
+b.append(f'<line x1="{x0}" y1="{yb}" x2="{x1}" y2="{yb}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+b.append(f'<line x1="{x0}" y1="{yb}" x2="{x0}" y2="{yt}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+b.append(f'<text x="70" y="{(yt+yb)/2}" font-size="20" text-anchor="middle" font-weight="800" transform="rotate(-90 70 {(yt+yb)/2})">Friction (more is less slippery)</text>')
+xa,xm,xz=150,500,630
+b.append(f'<path d="M{xa},140 C 230,150 300,340 {xm},380 C 560,370 600,330 {xz},300" fill="none" stroke="{TEAL}" stroke-width="12" stroke-linecap="round"/>')
+b.append(f'<path d="M{xa},140 C 230,150 300,340 {xm},380 C 560,370 600,330 {xz},300" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>')
+b.append(f'<circle cx="{xa}" cy="140" r="12" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(174,132,'Very cold: high friction',20,weight=800))
+b.append(f'<circle cx="{xm}" cy="380" r="14" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(300,232,'Slipperiest: about 19°F',21,weight=900))
+b.append(T(300,258,'(speed skating rink temperature)',18,weight=700))
+b.append(arrow(430,270,488,362,3))
+b.append(f'<circle cx="{xz}" cy="300" r="12" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(668,160,'Near 32°F: ice is',19,'end',800)); b.append(T(668,184,'softer, the ball',19,'end',800)); b.append(T(668,208,'digs in',19,'end',800))
+b.append(arrow(626,218,630,284,3))
+for x,c,f in [(xa,'-100°C','-148°F'),(xm,'-7°C','19°F'),(xz,'0°C','32°F')]:
+    b.append(f'<line x1="{x}" y1="{yb-10}" x2="{x}" y2="{yb+10}" stroke="{INK}" stroke-width="4"/>')
+    b.append(T(x,yb+40,f,21,'middle',900)); b.append(T(x,yb+66,c,19,'middle',700,fill=GREY))
+b.append(T(40,yb+110,'Not to scale. Shows the shape of the results only.',18,weight=600,fill=GREY))
+svg('ice-slippery-temperature',720,yb+130,'How slippery ice is at different temperatures',
+ 'A line chart, not to scale, from a 2018 lab test of a steel ball sliding on ice. At minus 148 degrees Fahrenheit, or minus 100 Celsius, friction is high. As the ice warms, friction drops fast, reaching its lowest point at about 19 degrees Fahrenheit, or minus 7 Celsius, the temperature speed skating rinks use. Near 32 degrees Fahrenheit, or 0 Celsius, friction rises again because the ice is softer and the ball digs in.','\n'.join(b))

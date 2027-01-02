@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" role="img" aria-labelledby="ice-slippery-temperature-t ice-slippery-temperature-d" font-weight="700" fill="#1E1716">
+<title id="ice-slippery-temperature-t">How slippery ice is at different temperatures</title>
+<desc id="ice-slippery-temperature-d">A line chart, not to scale, from a 2018 lab test of a steel ball sliding on ice. At minus 148 degrees Fahrenheit, or minus 100 Celsius, friction is high. As the ice warms, friction drops fast, reaching its lowest point at about 19 degrees Fahrenheit, or minus 7 Celsius, the temperature speed skating rinks use. Near 32 degrees Fahrenheit, or 0 Celsius, friction rises again because the ice is softer and the ball digs in.</desc>
+<text x="40" y="44" font-size="25" text-anchor="start" font-weight="900">How slippery ice is at different temperatures</text>
+<text x="40" y="74" font-size="19" text-anchor="start" font-weight="700" fill="#5c4c45">Steel ball sliding on ice, 2018 lab test</text>
+<line x1="110" y1="420" x2="660" y2="420" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/>
+<line x1="110" y1="420" x2="110" y2="110" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/>
+<text x="70" y="265.0" font-size="20" text-anchor="middle" font-weight="800" transform="rotate(-90 70 265.0)">Friction (more is less slippery)</text>
+<path d="M150,140 C 230,150 300,340 500,380 C 560,370 600,330 630,300" fill="none" stroke="#63BFB3" stroke-width="12" stroke-linecap="round"/>
+<path d="M150,140 C 230,150 300,340 500,380 C 560,370 600,330 630,300" fill="none" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="140" r="12" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="174" y="132" font-size="20" text-anchor="start" font-weight="800">Very cold: high friction</text>
+<circle cx="500" cy="380" r="14" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="300" y="232" font-size="21" text-anchor="start" font-weight="900">Slipperiest: about 19°F</text>
+<text x="300" y="258" font-size="18" text-anchor="start" font-weight="700">(speed skating rink temperature)</text>
+<line x1="430" y1="270" x2="478.4" y2="346.8" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M488,362 L469.1,352.6 L487.7,340.9 z" fill="#1E1716"/>
+<circle cx="630" cy="300" r="12" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="668" y="160" font-size="19" text-anchor="end" font-weight="800">Near 32°F: ice is</text>
+<text x="668" y="184" font-size="19" text-anchor="end" font-weight="800">softer, the ball</text>
+<text x="668" y="208" font-size="19" text-anchor="end" font-weight="800">digs in</text>
+<line x1="626" y1="218" x2="628.9" y2="266.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M630,284 L617.9,266.7 L639.9,265.4 z" fill="#1E1716"/>
+<line x1="150" y1="410" x2="150" y2="430" stroke="#1E1716" stroke-width="4"/>
+<text x="150" y="460" font-size="21" text-anchor="middle" font-weight="900">-148°F</text>
+<text x="150" y="486" font-size="19" text-anchor="middle" font-weight="700" fill="#5c4c45">-100°C</text>
+<line x1="500" y1="410" x2="500" y2="430" stroke="#1E1716" stroke-width="4"/>
+<text x="500" y="460" font-size="21" text-anchor="middle" font-weight="900">19°F</text>
+<text x="500" y="486" font-size="19" text-anchor="middle" font-weight="700" fill="#5c4c45">-7°C</text>
+<line x1="630" y1="410" x2="630" y2="430" stroke="#1E1716" stroke-width="4"/>
+<text x="630" y="460" font-size="21" text-anchor="middle" font-weight="900">32°F</text>
+<text x="630" y="486" font-size="19" text-anchor="middle" font-weight="700" fill="#5c4c45">0°C</text>
+<text x="40" y="530" font-size="18" text-anchor="start" font-weight="600" fill="#5c4c45">Not to scale. Shows the shape of the results only.</text>
+</svg>
