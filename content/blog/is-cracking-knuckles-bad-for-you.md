@@ -39,6 +39,10 @@ And the warning you probably heard as a kid, that cracking your knuckles gives y
 
 The pop happens when a small, gas-filled space suddenly forms in the fluid inside the joint. That fluid is called synovial fluid. When you pull the finger, the two joint surfaces resist, then separate all at once, [the researchers say](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119470).
 
+:::diagram knuckle-pop-joint
+The pop comes from a gas-filled space forming in the joint fluid, not from bubbles bursting.
+:::
+
 In a 2015 study, a University of Alberta team led by Greg Kawchuk pulled a volunteer's fingers slowly inside an MRI scanner. [The university says](https://www.ualberta.ca/en/folio/2015/04/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html) "MRI video captured each crack in real time." Each time, they saw "a gas-filled cavity within the synovial fluid" appear as the knuckle cracked. Kawchuk described it this way: "It's a little bit like forming a vacuum."
 
 :::stat 310

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="knuckle-pop-joint-t knuckle-pop-joint-d" font-weight="700" fill="#1E1716">
+<title id="knuckle-pop-joint-t">What happens inside a knuckle when it pops</title>
+<desc id="knuckle-pop-joint-d">Left: two bone ends with joint fluid in the gap between them. An arrow labeled pull. Right: the bone ends separate all at once and a gas-filled space forms in the fluid, which is the pop. Below: a 2015 MRI study saw the space form at the moment of the pop, in less than 310 milliseconds. The older idea, bubbles bursting in the fluid, is still on many pages.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">What makes the pop</text>
+<rect x="100" y="130" width="94" height="150" rx="30" fill="#63BFB3" fill-opacity=".6" stroke="#1E1716" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="50" y="150" width="90" height="110" rx="40" fill="#FFFBF0" stroke="#1E1716" stroke-width="4"/>
+<rect x="154" y="150" width="90" height="110" rx="40" fill="#FFFBF0" stroke="#1E1716" stroke-width="4"/>
+<text x="147" y="320" font-size="24" text-anchor="middle" font-weight="900">Before</text>
+<text x="147" y="348" font-size="20" text-anchor="middle" font-weight="700">Joint fluid fills the gap</text>
+<line x1="300" y1="205" x2="362.0" y2="205.0" stroke="#1E1716" stroke-width="5" stroke-linecap="round"/><path d="M380,205 L362.0,216.0 L362.0,194.0 z" fill="#1E1716"/>
+<text x="340" y="180" font-size="20" text-anchor="middle" font-weight="900">Pull</text>
+<rect x="460" y="130" width="150" height="150" rx="30" fill="#63BFB3" fill-opacity=".6" stroke="#1E1716" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="410" y="150" width="90" height="110" rx="40" fill="#FFFBF0" stroke="#1E1716" stroke-width="4"/>
+<rect x="570" y="150" width="90" height="110" rx="40" fill="#FFFBF0" stroke="#1E1716" stroke-width="4"/>
+<ellipse cx="535.0" cy="205" rx="31.0" ry="34" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="535" y="320" font-size="24" text-anchor="middle" font-weight="900">The pop</text>
+<text x="535" y="348" font-size="20" text-anchor="middle" font-weight="700">A gas-filled space forms</text>
+<text x="535" y="110" font-size="20" text-anchor="middle" font-weight="700">surfaces separate all at once</text>
+<rect x="40" y="390" width="640" height="150" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="428" font-size="22" text-anchor="start" font-weight="800">A 2015 MRI study saw the space form at the moment</text>
+<text x="64" y="456" font-size="22" text-anchor="start" font-weight="800">of the pop, in less than 310 milliseconds.</text>
+<text x="64" y="496" font-size="20" text-anchor="start" font-weight="700">The older idea, still on many pages:</text>
+<text x="64" y="522" font-size="20" text-anchor="start" font-weight="700">bubbles bursting in the fluid.</text>
+</svg>

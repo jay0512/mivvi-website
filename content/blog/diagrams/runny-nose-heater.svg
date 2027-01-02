@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="runny-nose-heater-t runny-nose-heater-d" font-weight="700" fill="#1E1716">
+<title id="runny-nose-heater-t">Why your nose runs in the cold</title>
+<desc id="runny-nose-heater-d">Cold, dry air goes into the nose, which warms it to about 26 to 30 degrees Celsius, 79 to 86 Fahrenheit, and makes it about 100% humid before it goes to the lungs. Nerves tell the nose to make extra fluid, which drips. You can lose up to 300 to 400 milliliters of fluid a day through your nose, about 10 to 14 fluid ounces.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">Your nose is a heater and humidifier</text>
+<rect x="40" y="110" width="170" height="120" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="125" y="158" font-size="22" text-anchor="middle" font-weight="900">Cold, dry</text>
+<text x="125" y="186" font-size="22" text-anchor="middle" font-weight="900">air in</text>
+<line x1="214" y1="170" x2="244.0" y2="170.0" stroke="#1E1716" stroke-width="5" stroke-linecap="round"/><path d="M262,170 L244.0,181.0 L244.0,159.0 z" fill="#1E1716"/>
+<rect x="266" y="90" width="220" height="160" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="376" y="130" font-size="26" text-anchor="middle" font-weight="900">Nose</text>
+<text x="376" y="166" font-size="20" text-anchor="middle" font-weight="800">about 26–30°C</text>
+<text x="376" y="192" font-size="20" text-anchor="middle" font-weight="700">(79–86°F)</text>
+<text x="376" y="226" font-size="20" text-anchor="middle" font-weight="800">about 100% humid</text>
+<line x1="490" y1="170" x2="520.0" y2="170.0" stroke="#1E1716" stroke-width="5" stroke-linecap="round"/><path d="M538,170 L520.0,181.0 L520.0,159.0 z" fill="#1E1716"/>
+<rect x="542" y="110" width="138" height="120" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="611" y="158" font-size="22" text-anchor="middle" font-weight="900">Warm,</text>
+<text x="611" y="186" font-size="22" text-anchor="middle" font-weight="900">wet air</text>
+<text x="611" y="214" font-size="20" text-anchor="middle" font-weight="700">to lungs</text>
+<path d="M376,262 c-16,26 -16,44 0,52 c16,-8 16,-26 0,-52 z" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="410" y="292" font-size="22" text-anchor="start" font-weight="800">Nerves tell the nose to make</text>
+<text x="410" y="320" font-size="22" text-anchor="start" font-weight="800">extra fluid: the drip</text>
+<rect x="40" y="370" width="640" height="110" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="414" font-size="22" text-anchor="start" font-weight="800">You can lose up to 300–400 mL of fluid a day</text>
+<text x="64" y="444" font-size="22" text-anchor="start" font-weight="800">through your nose (about 10–14 fl oz).</text>
+</svg>

@@ -38,6 +38,10 @@ Doctors have known this for almost a century. They even use it as a simple test 
 
 Your nerves make them wrinkle. According to [a review of the skin-wrinkling test](https://www.scielo.br/j/anp/a/hdzv9mY7G9wPkyCvCHwcv9q/), warm water sets off a reflex in the sympathetic nervous system, the part of your nervous system that works on its own, without you thinking about it. Those nerves tell the tiny blood vessels in your fingertips to narrow. Doctors call this vasoconstriction.
 
+:::diagram fingers-wrinkle-nerves
+Wrinkling is a nerve reflex, not just soaking. Fingers without working nerves stay smooth.
+:::
+
 With less blood in them, the soft pads of your fingertips lose some of their plumpness. The skin on top is now a bit too big for what's underneath, so it folds into ridges and grooves.
 
 A Cleveland Clinic dermatologist [puts it this way](https://health.clevelandclinic.org/why-water-makes-your-skin-look-like-a-prune-and-not-a-plum): "It's an active, adaptive process controlled by your sympathetic nervous system."

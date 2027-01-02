@@ -48,6 +48,10 @@ Because your nose is working hard to warm and moisten the cold air you breathe i
 
 It turns icy outside air into warm, wet air in a fraction of a breath. David King, a senior lecturer at The University of Queensland, [explains](https://theconversation.com/ive-always-wondered-why-your-nose-runs-when-its-cold-83220) that "the air in the back of the nose is usually about 26°C, but can be as high as 30°C." That's about 79°F to 86°F. He says the humidity there is usually around 100%, however cold the air you breathed in was.
 
+:::diagram runny-nose-heater
+Your nose warms and wets every breath. In cold, dry air it makes extra fluid, and some drips out.
+:::
+
 To do that, your nose uses nerves and immune cells:
 
 - **Nerves call for more blood.** King writes that "cold, dry air stimulates the nerves inside your nose, which send a message through your nerves to your brain." The brain sends more blood to the nose, and the wider blood vessels warm the air.

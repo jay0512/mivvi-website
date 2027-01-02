@@ -36,6 +36,10 @@ A recording doesn't catch that part. What you hear when you play back a voice no
 
 Because a recording only captures half of what you normally hear. [Scientific American explains](https://www.scientificamerican.com/article/why-does-my-voice-sound-different/), with Timothy Hullar of Washington University School of Medicine in St. Louis, that your voice reaches your inner ear in two ways.
 
+:::diagram voice-two-paths
+Your voice reaches your own ears two ways. A recording, and everyone around you, gets only the air path.
+:::
+
 - **Through the air:** sound leaves your mouth, travels through the air into your ears, and vibrates your eardrum, just like any other sound.
 - **Through your head:** the vibrations also travel through your body. "Bone-conducted sound reaches the cochlea directly through the tissues of the head," the article says. The cochlea is the part of the inner ear that turns sound into signals for the brain.
 

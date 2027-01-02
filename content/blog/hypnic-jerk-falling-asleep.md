@@ -39,6 +39,10 @@ The strange part is that nobody is fully sure why it happens. Scientists have a 
 
 That jolt is called a hypnic jerk, a hypnagogic jerk or a sleep start. [The American Academy of Sleep Medicine](https://sleepeducation.org/sleep-disorders/sleep-starts/) (AASM) describes sleep starts as "sudden, brief, and strong contractions of the body or one or more body segments" that happen as you fall asleep.
 
+:::diagram hypnic-jerk-timeline
+Sleep starts happen as you drift from awake to asleep. Up to about 70% of people get them, most only now and then.
+:::
+
 Usually it's one strong jerk that moves much of your body, most often the arms and legs. The AASM says it can come with a feeling that you're falling, a "sensory flash", or a short dream or hallucination. Some people even let out a sharp cry.
 
 Doctors file it under myoclonus, the medical word for a quick muscle twitch you can't control. [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/15301-myoclonus-muscle-twitch) lists hypnic jerks with hiccups and the startle reflex, as twitches that happen for normal reasons.

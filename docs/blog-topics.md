@@ -54,3 +54,45 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 - About 900 to 1,400 words. A short checklist box, 3 quick answers, a sources list.
 - Instructions follow a light version of ASD-STE100 (Simplified Technical English): one instruction per sentence starting with the verb, steps under about 20 words, one name per thing, numbers instead of vague words, condition before action. The rest of the post keeps a warm, plain voice.
 - Cross-link: related reels via `relatedReels`, related posts by linking in the text.
+
+## Diagram plan (approved 2027-01-02)
+
+One diagram per post, drawn only from what the post says, plus a 1200px PNG for Google Discover and image search (`node scripts/diagram-png.mjs <name>`). Done first: airplane windows, .99 prices, school bus danger zone, noise canceling, elevator buttons.
+
+| Batch | Post | Diagram idea | Status |
+|---|---|---|---|
+| 1 Body | voice-sounds-weird-on-recordings | Two paths to your ear: through bone and air when you talk, air only on a recording | done |
+| 1 Body | fingers-wrinkle-in-water | Nerve chain: warm water, nerve signal, vessels narrow, skin folds; numbed finger stays smooth | done |
+| 1 Body | is-cracking-knuckles-bad-for-you | Joint before and after the pop: a gas cavity forms in the fluid | done |
+| 1 Body | hypnic-jerk-falling-asleep | Falling-asleep timeline with the jerk at the switch from awake to sleep | done |
+| 1 Body | cold-weather-runny-nose | Cold, dry air in; the nose warms and wets it; extra fluid drips | done |
+| 1 Body | mosquitoes-bite-some-people-more | How a mosquito finds you: breath from far, heat and smell up close | done |
+| 1 Body | five-second-rule-dropped-food | Wet vs. dry food, short vs. long contact | done |
+| 2 Food & home | should-you-wash-raw-chicken | Sink splash zone, and the 165°F (74°C) line | todo |
+| 2 Food & home | why-onions-make-you-cry | Cut, chemical reaction, gas, eyes; sharp vs. dull knife | todo |
+| 2 Food & home | best-before-date-is-food-still-safe | What each date label means | todo |
+| 2 Food & home | airplane-food-tastes-bland | The cabin: altitude, dry air, noise, and how much weaker salt and sugar taste | todo |
+| 2 Food & home | turn-down-heat-at-night-save-money | 24-hour thermostat schedule with the 8-hour setback | todo |
+| 2 Food & home | phone-charger-plugged-in-electricity | Small vs. big standby drains | todo |
+| 2 Food & home | smart-tv-tracking-setting | What the TV sees, where it goes, and the switch to turn off | todo |
+| 3 Phones | find-my-phone-offline-turned-off | Lost phone's signal, nearby strangers' devices, the map | todo |
+| 3 Phones | phone-location-indoors-without-gps | GPS blocked indoors; Wi-Fi, Bluetooth and cell fill in | todo |
+| 3 Phones | google-maps-traffic-how-it-knows | Many phones' speeds become green, orange and red roads | todo |
+| 3 Phones | phone-battery-dies-in-cold | Battery in the cold vs. warmed up | todo |
+| 3 Phones | phone-system-data-storage | The storage bar and what's inside System Data | todo |
+| 3 Phones | how-shazam-recognizes-songs | Song to fingerprint to match | todo |
+| 3 Phones | airplane-mode-why-airlines-still-ask | Phone searching for towers from the sky | todo |
+| 3 Phones | before-you-sell-your-old-phone | The order of the steps | todo |
+| 4 Money & safety | tap-to-pay-without-pin-safe | Card number vs. the stand-in number the shop sees | todo |
+| 4 Money & safety | qr-code-scan-when-damaged | Built-in spare data, and a fake sticker over a real code | todo |
+| 4 Money & safety | does-incognito-mode-hide-browsing | Who can still see what | todo |
+| 4 Money & safety | captcha-traffic-lights-crosswalks | What the test checks besides the pictures | todo |
+| 4 Money & safety | key-fob-range-hold-to-chin | Your head helping the fob reach farther | todo |
+| 4 Money & safety | is-cheap-gas-worse | Top Tier: what the extra additives do | todo |
+| 4 Money & safety | protect-parents-ai-voice-scams | The call: hang up, call back, ask the code word | todo |
+| 5 AI & more | should-you-let-ai-shop-for-you | What the AI does vs. what you do | todo |
+| 5 AI & more | ai-toys-for-kids-what-to-check | Where a toy's words go | todo |
+| 5 AI & more | chatgpt-blood-test-report | What to cover before sharing a report | todo |
+| 5 AI & more | why-new-year-starts-january-1 | Timeline: 153 BC, 45 BC, 1582, 1752 | todo |
+| 5 AI & more | why-cats-knead | From kitten nursing to adult kneading | todo |
+| 5 AI & more | pen-cap-hole-why | The cap's hole letting air through | todo |

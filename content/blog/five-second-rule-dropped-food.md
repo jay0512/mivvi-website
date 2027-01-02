@@ -57,6 +57,10 @@ The surfaces were coated with bacteria and left to dry for five hours. Then the 
 
 Wet ones. Watermelon picked up more bacteria than any other food, and gummy candy picked up the least.
 
+:::diagram five-second-rule-transfer
+From the 2016 Rutgers tests: time matters, but how wet the food is and what it lands on matter as much.
+:::
+
 "Bacteria don't have legs, they move with the moisture, and the wetter the food, the higher the risk of transfer," [Schaffner said](https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe).
 
 The [paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC5066366/) gives the ranges. Across all the tests, between about 0.2% and 97% of the bacteria moved to watermelon. For gummy candy it was about 0.1% to 62%. Bread and buttered bread landed in between, and the butter didn't make much difference.

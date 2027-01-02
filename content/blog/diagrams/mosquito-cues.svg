@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" role="img" aria-labelledby="mosquito-cues-t mosquito-cues-d" font-weight="700" fill="#1E1716">
+<title id="mosquito-cues-t">How mosquitoes find people, and how big the difference can be</title>
+<desc id="mosquito-cues-d">Three cues female mosquitoes use: carbon dioxide in your breath, sensed by the antennae, your body heat, and how your skin smells, sensed by the palps. Below, from a 2022 study: a long bar for the top volunteer, about 100 times as appealing to mosquitoes as the least attractive volunteer, shown as a tiny bar.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">How a mosquito finds you</text>
+<rect x="40" y="80" width="640" height="74" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="114" font-size="24" text-anchor="start" font-weight="900">Carbon dioxide in your breath</text>
+<text x="64" y="140" font-size="20" text-anchor="start" font-weight="700">sensed by its antennae</text>
+<rect x="40" y="172" width="640" height="56" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="209" font-size="24" text-anchor="start" font-weight="900">Your body heat</text>
+<rect x="40" y="246" width="640" height="74" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="280" font-size="24" text-anchor="start" font-weight="900">How your skin smells</text>
+<text x="64" y="306" font-size="20" text-anchor="start" font-weight="700">sensed by its palps</text>
+<text x="40" y="390" font-size="22" text-anchor="start" font-weight="900">Skin smell made the big difference in a 2022 study:</text>
+<rect x="60" y="430" width="560" height="60" rx="10" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="80" y="470" font-size="22" text-anchor="start" font-weight="900">Top volunteer: about 100 times as appealing</text>
+<rect x="60" y="506" width="6" height="60" rx="2" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="84" y="546" font-size="22" text-anchor="start" font-weight="800">Least attractive volunteer</text>
+</svg>

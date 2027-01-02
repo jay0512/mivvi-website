@@ -792,7 +792,6 @@ function blogIndex() {
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
         <h1>The Mivvi blog</h1>
         <p class="lede">Short, sourced answers to the everyday questions you never got around to asking. Your phone, your kitchen, your body and the odd things around you.</p>
-        <p class="blog-count">${posts.length} posts. Every fact links to its source.</p>
       </div>
       <div class="blog-cast" aria-hidden="true"><div class="blog-cast-a">${cast.phone()}</div><div class="blog-cast-b">${cast.rice()}</div></div>
     </div>

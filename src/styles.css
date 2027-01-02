@@ -507,7 +507,6 @@ html:has(.steps) { scroll-padding-top: 90px; }
 .blog-head { display: grid; grid-template-columns: 1fr auto; gap: clamp(24px, 4vw, 56px); align-items: center; }
 .blog-head .topic-head h1 { max-width: none; }
 .blog-head .lede { max-width: 40ch; }
-.blog-count { font-weight: 800; font-size: 1.05rem; }
 .blog-cast { display: flex; align-items: flex-end; gap: 8px; }
 .blog-cast svg { display: block; height: auto; }
 .blog-cast-a svg { width: clamp(120px, 14vw, 180px); transform: rotate(-6deg); }

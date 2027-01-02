@@ -40,6 +40,10 @@ Scientists at Rockefeller University tested this for three years. The people mos
 
 Mostly because of the smell of your skin. In a 2022 study in the journal Cell, [Rockefeller University researchers found](https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/) that the people who attracted the most mosquitoes made much higher levels of carboxylic acids, a type of fatty acid, on their skin. Skin bacteria use these acids to produce body odor.
 
+:::diagram mosquito-cues
+Breath and heat bring mosquitoes close. Skin smell made the biggest difference between people in the 2022 study.
+:::
+
 Smell isn't the only clue mosquitoes use. The Rockefeller team says female mosquitoes track carbon dioxide, body heat and body odor to find people. [The CDC explains](https://www.cdc.gov/mosquitoes/about/index.html) that a mosquito's antennae "detect carbon dioxide from a person's breath," and organs called palps sense odor.
 
 Only females bite. The CDC says "Female mosquitoes need a blood meal to produce eggs."

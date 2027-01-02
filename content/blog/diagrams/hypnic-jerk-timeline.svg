@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 590" role="img" aria-labelledby="hypnic-jerk-timeline-t hypnic-jerk-timeline-d" font-weight="700" fill="#1E1716">
+<title id="hypnic-jerk-timeline-t">When a hypnic jerk happens</title>
+<desc id="hypnic-jerk-timeline-d">A line slopes down from awake to light sleep. A red zigzag labeled jerk sits where you drift off, between the two. Below: reported in 60% to 70% of people, usually only now and then. More often with caffeine, hard exercise, too little sleep and stress.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">The jerk comes as you drift off</text>
+<path d="M60,130 C 200,130 260,240 380,250 S 600,270 660,270" fill="none" stroke="#63BFB3" stroke-width="10" stroke-linecap="round"/>
+<path d="M60,130 C 200,130 260,240 380,250 S 600,270 660,270" fill="none" stroke="#1E1716" stroke-width="2.5"/>
+<text x="60" y="110" font-size="22" text-anchor="start" font-weight="900">Awake</text>
+<text x="660" y="310" font-size="22" text-anchor="end" font-weight="900">Light sleep</text>
+<path d="M260,220 l16,-60 l14,44 l16,-70 l14,56 l14,-36" fill="none" stroke="#FF4D4D" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="330" y="124" font-size="26" text-anchor="middle" font-weight="900">Jerk!</text>
+<text x="40" y="370" font-size="24" text-anchor="start" font-weight="800">Reported in 60% to 70% of people,</text>
+<text x="40" y="400" font-size="24" text-anchor="start" font-weight="800">usually only now and then.</text>
+<text x="40" y="452" font-size="22" text-anchor="start" font-weight="900">More often with:</text>
+<rect x="40" y="472" width="300" height="44" rx="22" fill="#FFC400" stroke="#1E1716" stroke-width="3"/><text x="190" y="501" font-size="20" text-anchor="middle" font-weight="800">Caffeine</text>
+<rect x="360" y="472" width="300" height="44" rx="22" fill="#FFC400" stroke="#1E1716" stroke-width="3"/><text x="510" y="501" font-size="20" text-anchor="middle" font-weight="800">Hard exercise</text>
+<rect x="40" y="528" width="300" height="44" rx="22" fill="#FFC400" stroke="#1E1716" stroke-width="3"/><text x="190" y="557" font-size="20" text-anchor="middle" font-weight="800">Too little sleep</text>
+<rect x="360" y="528" width="300" height="44" rx="22" fill="#FFC400" stroke="#1E1716" stroke-width="3"/><text x="510" y="557" font-size="20" text-anchor="middle" font-weight="800">Stress</text>
+</svg>

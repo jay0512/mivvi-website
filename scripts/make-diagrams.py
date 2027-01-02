@@ -152,3 +152,143 @@ b.append(T(40,600,'a firefighter holds the close button down.',23,weight=700))
 svg('elevator-buttons',720,620,'Which elevator button actually works',
  'Two elevator buttons. Left, the door-open button, with arrows pointing apart: it works and holds the doors for someone coming. Right, the door-close button, with arrows pointing together: in many US elevators it will not close the doors faster. Below: doors must stay fully open at least 3 seconds after a call from inside the car under the 2010 ADA Standards, and in firefighter mode the doors close only while a firefighter holds the close button.','\n'.join(b))
 print('done')
+
+# ---------- Batch 1: body and health ----------
+def box(x,y,w,h,fill=WHITE,rx=18,sw=3): return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" stroke="{INK}" stroke-width="{sw}"/>'
+def arrow(x1,y1,x2,y2,w=5):
+    a=math.atan2(y2-y1,x2-x1); hx,hy=x2-18*math.cos(a),y2-18*math.sin(a)
+    l=(hx-11*math.sin(a),hy+11*math.cos(a)); r=(hx+11*math.sin(a),hy-11*math.cos(a))
+    return f'<line x1="{x1}" y1="{y1}" x2="{hx:.1f}" y2="{hy:.1f}" stroke="{INK}" stroke-width="{w}" stroke-linecap="round"/><path d="M{x2},{y2} L{l[0]:.1f},{l[1]:.1f} L{r[0]:.1f},{r[1]:.1f} z" fill="{INK}"/>'
+def num(cx,cy,n,fill=Y): return f'<circle cx="{cx}" cy="{cy}" r="22" fill="{fill}" stroke="{INK}" stroke-width="3"/>'+T(cx,cy+9,str(n),24,'middle',900)
+
+# 1. Voice: two paths
+b=[T(40,44,'When you talk, you hear yourself two ways',28,weight=900)]
+def head(cx,cy):
+    return (f'<circle cx="{cx}" cy="{cy}" r="92" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>'
+            f'<path d="M{cx-92},{cy+4} q-16,8 0,16" fill="none" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
+            f'<path d="M{cx+70},{cy-20} a22,26 0 1 1 0,44" fill="{PINK}" stroke="{INK}" stroke-width="4"/>'
+            f'<circle cx="{cx+54}" cy="{cy+2}" r="9" fill="{INK}"/>')
+hx,hy=200,230
+b.append(head(hx,hy))
+b.append(f'<path d="M{hx-100},{hy+26} C {hx-90},{hy+170} {hx+120},{hy+160} {hx+84},{hy+34}" fill="none" stroke="{TEAL}" stroke-width="9" stroke-linecap="round"/>')
+b.append(f'<path d="M{hx-100},{hy+26} C {hx-90},{hy+170} {hx+120},{hy+160} {hx+84},{hy+34}" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="10 8"/>')
+b.append(f'<path d="M{hx-74},{hy+12} H{hx+44}" stroke="{PINK}" stroke-width="12" stroke-linecap="round"/><path d="M{hx-74},{hy+12} H{hx+44}" stroke="{INK}" stroke-width="2.5"/>')
+b.append(T(40,440,'Through the air',22,weight=900)); b.append(T(40,466,'(dashed)',20,weight=600))
+b.append(T(40,104,'Through your bones (solid):',22,weight=900)); b.append(T(40,130,'your skull boosts the low notes',20,weight=700))
+b.append(f'<line x1="372" y1="90" x2="372" y2="500" stroke="{INK}" stroke-width="2" stroke-dasharray="4 8"/>')
+b.append(T(400,104,'A recording',24,weight=900)); b.append(T(400,130,'gets the air only',20,weight=700))
+mx,my=600,250
+b.append(f'<rect x="{mx-28}" y="{my-70}" width="56" height="96" rx="28" fill="{TEAL}" stroke="{INK}" stroke-width="4"/>')
+b.append(f'<path d="M{mx-44},{my} a44,44 0 0 0 88,0" fill="none" stroke="{INK}" stroke-width="4"/><line x1="{mx}" y1="{my+44}" x2="{mx}" y2="{my+84}" stroke="{INK}" stroke-width="4"/><line x1="{mx-30}" y1="{my+84}" x2="{mx+30}" y2="{my+84}" stroke="{INK}" stroke-width="4"/>')
+for i,r in enumerate((30,60,90)):
+    b.append(f'<path d="M{430+i*0},{my-10} m0,0" />')
+b.append(f'<path d="M420,{my-18} C 470,{my-60} 520,{my-40} {mx-40},{my-20}" fill="none" stroke="{TEAL}" stroke-width="9" stroke-linecap="round"/><path d="M420,{my-18} C 470,{my-60} 520,{my-40} {mx-40},{my-20}" fill="none" stroke="{INK}" stroke-width="2.5" stroke-dasharray="10 8"/>')
+b.append(T(400,400,"That's also what",22,weight=800)); b.append(T(400,428,'other people hear.',22,weight=800))
+b.append(T(40,530,'So your recorded voice sounds higher and thinner',22,weight=800)); b.append(T(40,558,'than the one in your head.',22,weight=800))
+svg('voice-two-paths',720,580,'Why your voice sounds different on a recording',
+ 'Left: a head talking, with two paths to the ear. A dashed path goes through the air from the mouth around to the ear. A solid path goes straight through the head, through the bones, which boost the low notes. Right: a microphone picks up only the dashed air path, which is also what other people hear.','\n'.join(b))
+
+# 2. Fingers: the nerve chain
+b=[T(40,44,'Wrinkles are made by your nerves',28,weight=900)]
+steps=[('Warm water on your fingers',TEAL),('Nerves send a signal, on their own',PINK),('Tiny blood vessels in the fingertip narrow',Y),('The skin folds into wrinkles',TEAL)]
+for i,(t,c) in enumerate(steps):
+    y=80+i*100
+    b.append(box(40,y,640,72,c)); b.append(num(84,y+36,i+1,WHITE)); b.append(T(124,y+45,t,24,weight=800))
+    if i<3: b.append(arrow(360,y+74,360,y+98,4))
+b.append(box(40,488,640,104,CREAM))
+b.append(T(64,526,'Nerve supply cut or numbed?',24,weight=900))
+b.append(T(64,560,'The finger stays smooth, even after a long soak.',22,weight=700))
+b.append(T(64,586,'(Lewis and Pickering, 1930s)',18,weight=600,fill='#5c4c45'))
+svg('fingers-wrinkle-nerves',720,610,'How your nerves make your fingers wrinkle in water',
+ 'Four steps: warm water on your fingers, nerves send a signal on their own, tiny blood vessels in the fingertip narrow, and the skin folds into wrinkles. Below: if the nerve supply is cut or numbed, the finger stays smooth even after a long soak, as Lewis and Pickering saw in the 1930s.','\n'.join(b))
+
+# 3. Knuckles: joint before and at the pop
+b=[T(40,44,'What makes the pop',28,weight=900)]
+def joint(x0,gap,cavity):
+    o=[f'<rect x="{x0}" y="150" width="90" height="110" rx="40" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>',
+       f'<rect x="{x0+90+gap}" y="150" width="90" height="110" rx="40" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>']
+    o.insert(0,f'<rect x="{x0+50}" y="130" width="{80+gap}" height="150" rx="30" fill="{TEAL}" fill-opacity=".6" stroke="{INK}" stroke-width="3" stroke-dasharray="8 6"/>')
+    if cavity: o.append(f'<ellipse cx="{x0+90+gap/2}" cy="205" rx="{gap/2-4}" ry="34" fill="{CREAM}" stroke="{INK}" stroke-width="3"/>')
+    return '\n'.join(o)
+b.append(joint(50,14,False)); b.append(T(147,320,'Before',24,'middle',900)); b.append(T(147,348,'Joint fluid fills the gap',20,'middle',700))
+b.append(arrow(300,205,380,205,5)); b.append(T(340,180,'Pull',20,'middle',900))
+b.append(joint(410,70,True)); b.append(T(535,320,'The pop',24,'middle',900)); b.append(T(535,348,'A gas-filled space forms',20,'middle',700))
+b.append(T(535,110,'surfaces separate all at once',20,'middle',700))
+b.append(box(40,390,640,150,CREAM))
+b.append(T(64,428,'A 2015 MRI study saw the space form at the moment',22,weight=800))
+b.append(T(64,456,'of the pop, in less than 310 milliseconds.',22,weight=800))
+b.append(T(64,496,'The older idea, still on many pages:',20,weight=700))
+b.append(T(64,522,'bubbles bursting in the fluid.',20,weight=700))
+svg('knuckle-pop-joint',720,560,'What happens inside a knuckle when it pops',
+ 'Left: two bone ends with joint fluid in the gap between them. An arrow labeled pull. Right: the bone ends separate all at once and a gas-filled space forms in the fluid, which is the pop. Below: a 2015 MRI study saw the space form at the moment of the pop, in less than 310 milliseconds. The older idea, bubbles bursting in the fluid, is still on many pages.','\n'.join(b))
+
+# 4. Hypnic jerk timeline
+b=[T(40,44,'The jerk comes as you drift off',28,weight=900)]
+y=200
+b.append(f'<path d="M60,{y-70} C 200,{y-70} 260,{y+40} 380,{y+50} S 600,{y+70} 660,{y+70}" fill="none" stroke="{TEAL}" stroke-width="10" stroke-linecap="round"/>')
+b.append(f'<path d="M60,{y-70} C 200,{y-70} 260,{y+40} 380,{y+50} S 600,{y+70} 660,{y+70}" fill="none" stroke="{INK}" stroke-width="2.5"/>')
+b.append(T(60,y-90,'Awake',22,weight=900)); b.append(T(660,y+110,'Light sleep',22,'end',900))
+jx,jy=300,y+20
+b.append(f'<path d="M{jx-40},{jy} l16,-60 l14,44 l16,-70 l14,56 l14,-36" fill="none" stroke="{RED}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>')
+b.append(T(jx+30,jy-96,'Jerk!',26,'middle',900))
+b.append(T(40,y+170,'Reported in 60% to 70% of people,',24,weight=800))
+b.append(T(40,y+200,'usually only now and then.',24,weight=800))
+b.append(T(40,y+252,'More often with:',22,weight=900))
+for i,t in enumerate(['Caffeine','Hard exercise','Too little sleep','Stress']):
+    cx,cy=40+(i%2)*320,y+272+(i//2)*56
+    b.append(f'<rect x="{cx}" y="{cy}" width="300" height="44" rx="22" fill="{Y}" stroke="{INK}" stroke-width="3"/>'+T(cx+150,cy+29,t,20,'middle',800))
+svg('hypnic-jerk-timeline',720,590,'When a hypnic jerk happens',
+ 'A line slopes down from awake to light sleep. A red zigzag labeled jerk sits where you drift off, between the two. Below: reported in 60% to 70% of people, usually only now and then. More often with caffeine, hard exercise, too little sleep and stress.','\n'.join(b))
+
+# 5. Runny nose
+b=[T(40,44,'Your nose is a heater and humidifier',28,weight=900)]
+b.append(box(40,110,170,120,WHITE)); b.append(T(125,158,'Cold, dry',22,'middle',900)); b.append(T(125,186,'air in',22,'middle',900))
+b.append(arrow(214,170,262,170,5))
+b.append(box(266,90,220,160,PINK)); b.append(T(376,130,'Nose',26,'middle',900))
+b.append(T(376,166,'about 26–30°C',20,'middle',800)); b.append(T(376,192,'(79–86°F)',20,'middle',700)); b.append(T(376,226,'about 100% humid',20,'middle',800))
+b.append(arrow(490,170,538,170,5))
+b.append(box(542,110,138,120,TEAL)); b.append(T(611,158,'Warm,',22,'middle',900)); b.append(T(611,186,'wet air',22,'middle',900)); b.append(T(611,214,'to lungs',20,'middle',700))
+b.append(f'<path d="M376,262 c-16,26 -16,44 0,52 c16,-8 16,-26 0,-52 z" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(410,292,'Nerves tell the nose to make',22,weight=800)); b.append(T(410,320,'extra fluid: the drip',22,weight=800))
+b.append(box(40,370,640,110,CREAM))
+b.append(T(64,414,'You can lose up to 300–400 mL of fluid a day',22,weight=800))
+b.append(T(64,444,'through your nose (about 10–14 fl oz).',22,weight=800))
+svg('runny-nose-heater',720,500,'Why your nose runs in the cold',
+ 'Cold, dry air goes into the nose, which warms it to about 26 to 30 degrees Celsius, 79 to 86 Fahrenheit, and makes it about 100% humid before it goes to the lungs. Nerves tell the nose to make extra fluid, which drips. You can lose up to 300 to 400 milliliters of fluid a day through your nose, about 10 to 14 fluid ounces.','\n'.join(b))
+
+# 6. Mosquito cues
+b=[T(40,44,'How a mosquito finds you',28,weight=900)]
+cues=[('Carbon dioxide in your breath','sensed by its antennae',TEAL),('Your body heat','',PINK),('How your skin smells','sensed by its palps',Y)]
+y=80
+for t,s_,c in cues:
+    h=74 if s_ else 56
+    b.append(box(40,y,640,h,c)); b.append(T(64,y+(34 if s_ else 37),t,24,weight=900))
+    if s_: b.append(T(64,y+60,s_,20,weight=700))
+    y+=h+18
+b.append(T(40,390,'Skin smell made the big difference in a 2022 study:',22,weight=900))
+base=600
+b.append(f'<rect x="60" y="430" width="560" height="60" rx="10" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(80,470,'Top volunteer: about 100 times as appealing',22,weight=900))
+b.append(f'<rect x="60" y="506" width="6" height="60" rx="2" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(84,546,'Least attractive volunteer',22,weight=800))
+svg('mosquito-cues',720,590,'How mosquitoes find people, and how big the difference can be',
+ 'Three cues female mosquitoes use: carbon dioxide in your breath, sensed by the antennae, your body heat, and how your skin smells, sensed by the palps. Below, from a 2022 study: a long bar for the top volunteer, about 100 times as appealing to mosquitoes as the least attractive volunteer, shown as a tiny bar.','\n'.join(b))
+
+# 7. Five-second rule
+b=[T(40,44,"Germs don't wait five seconds",28,weight=900)]
+b.append(box(40,72,640,70,Y)); b.append(T(64,116,'Bacteria can move onto food in under 1 second.',24,weight=900))
+b.append(T(40,190,'Wetter food picked up more',24,weight=900))
+foods=[('Watermelon','most; up to about 97% in some tests',600),('Bread, buttered bread','less',330),('Gummy candy','least',170)]
+for i,(f_,note,w) in enumerate(foods):
+    y=210+i*66
+    b.append(f'<rect x="40" y="{y}" width="{w}" height="50" rx="10" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(56,y+33,f_,21,weight=900))
+    if w<560: b.append(T(40+w+16,y+33,note,20,weight=700))
+b.append(T(220,243,'most: up to about 97% in some tests',19,weight=700))
+b.append(T(40,445,'Surface matters too',24,weight=900))
+b.append(box(40,462,310,100,TEAL)); b.append(T(195,500,'Tile, wood, steel',22,'middle',900)); b.append(T(195,530,'passed on more',20,'middle',700))
+b.append(box(370,462,310,100,CREAM)); b.append(T(525,500,'Carpet',22,'middle',900)); b.append(T(525,528,'passed on fewer',20,'middle',700)); b.append(T(525,552,'(still not clean)',18,'middle',600))
+b.append(T(40,596,'Bar lengths show the order, not exact amounts.',18,weight=600,fill='#5c4c45'))
+svg('five-second-rule-transfer',720,612,'What the five-second rule tests found',
+ 'Bacteria can move onto food in under one second. Wetter food picked up more: watermelon the most, up to about 97% in some tests, then bread and buttered bread, and gummy candy the least. Surfaces matter too: tile, wood and steel passed on more bacteria, and carpet passed on fewer, though carpet is still not clean. The bars show the order, not exact amounts.','\n'.join(b))
+print('batch 1 done')
