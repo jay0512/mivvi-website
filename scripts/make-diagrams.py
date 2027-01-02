@@ -685,3 +685,98 @@ b.append(T(64,end+58,'Odd ways to pay: gift cards, crypto, wire transfers.',20,w
 svg('voice-scam-steps',720,end+166,'What to do if a call sounds like family asking for money',
  'Warning signs: a crisis, hurry, secrecy, and an odd way to pay, like gift cards, cryptocurrency or a wire transfer. What to do: hang up, call back on the number saved in your phone, or ask for the family code word. About 3 seconds of audio can be enough to clone a voice, and the caller ID can be faked too.','\n'.join(b))
 print('batch 4 done')
+
+# ---------- Batch 5: AI and more ----------
+# 1. AI shopping split
+b=[T(40,44,'Who does what when AI shops for you',26,weight=900)]
+b.append(box(40,76,310,250,TEAL)); b.append(T(195,114,'The AI',24,'middle',900))
+for i,t in enumerate(['Searches','Compares prices','Makes a shortlist']): b.append(T(195,164+i*40,t,21,'middle',800))
+b.append(box(370,76,310,250,Y)); b.append(T(525,114,'You',24,'middle',900))
+for i,t in enumerate(['Go to the shop yourself','Check the web address','Tap "buy" yourself']): b.append(T(525,164+i*40,t,20,'middle',800))
+b.append(T(40,370,'What researchers saw AI agents fall for',21,weight=900))
+for i,t in enumerate(['A fake shop','A fake bank email','Hidden instructions']):
+    x=40+i*216
+    b.append(f'<rect x="{x}" y="388" width="204" height="48" rx="24" fill="{PINK}" stroke="{INK}" stroke-width="3"/>'+T(x+102,419,t,18,'middle',800))
+b.append(T(40,480,'Turn off saved cards in any browser an AI agent uses.',20,weight=900))
+svg('ai-shopping-split',720,500,'Who should do what when an AI agent shops for you',
+ 'The AI searches, compares prices and makes a shortlist. You go to the shop yourself, check the web address and tap buy yourself. Researchers saw AI agents fall for a fake shop, a fake bank email and hidden instructions. Turn off saved cards in any browser an AI agent uses.','\n'.join(b))
+
+# 2. AI toys
+b=[T(40,44,"Where your child's words go",26,weight=900)]
+b.append(f'<circle cx="110" cy="170" r="54" fill="{PINK}" stroke="{INK}" stroke-width="4"/><circle cx="72" cy="124" r="20" fill="{PINK}" stroke="{INK}" stroke-width="4"/><circle cx="148" cy="124" r="20" fill="{PINK}" stroke="{INK}" stroke-width="4"/><circle cx="92" cy="162" r="6" fill="{INK}"/><circle cx="128" cy="162" r="6" fill="{INK}"/><rect x="96" y="184" width="28" height="14" rx="4" fill="{INK}"/>')
+b.append(T(110,256,'The toy hears',19,'middle',900)); b.append(T(110,280,'(microphone)',18,'middle',700))
+b.append(arrow(176,170,250,170,4)); b.append(T(213,150,'internet',16,'middle',800))
+b.append(f'<path d="M270,200 a30,30 0 0 1 20,-52 a38,38 0 0 1 72,-6 a30,30 0 0 1 28,58 z" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(330,236,"A company's",19,'middle',900)); b.append(T(330,260,'AI chatbot',19,'middle',900))
+b.append(arrow(400,170,470,170,4))
+b.append(box(476,120,204,100,CREAM)); b.append(T(578,160,'Words saved,',19,'middle',900)); b.append(T(578,186,'sometimes shared',19,'middle',800)); b.append(T(578,208,'with others',19,'middle',800))
+b.append(f'<path d="M330,280 C 330,320 110,320 110,300" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="6 6"/>'); b.append(T(220,340,'The answer comes back out loud',18,'middle',800))
+b.append(box(40,370,640,130,Y))
+b.append(T(64,408,'Child 5 or under? Experts say skip AI toys.',22,weight=900))
+b.append(T(64,440,'Older? Test it yourself first, turn off',20,weight=800)); b.append(T(64,466,'always-listening, and opt out of data collection.',20,weight=800))
+svg('ai-toy-data',720,520,"Where an AI toy sends your child's words",
+ "A plush toy hears your child through a microphone and sends the words over the internet to a company's AI chatbot. The words are saved and sometimes shared with others, and the answer comes back out loud. If your child is 5 or under, experts say skip AI toys. If older, test it yourself first, turn off always-listening and opt out of data collection.",'\n'.join(b))
+
+# 3. Blood test report
+b=[T(40,44,'Before you share a blood test report',26,weight=900)]
+b.append(f'<rect x="40" y="76" width="330" height="400" rx="10" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>')
+for i,(lab,w) in enumerate([('Name',200),('ID',140),('Address',220)]):
+    y=104+i*40; b.append(T(60,y+20,lab,17,weight=800)); b.append(f'<rect x="150" y="{y}" width="{w-20}" height="26" rx="4" fill="{INK}"/>')
+b.append(f'<line x1="56" y1="230" x2="354" y2="230" stroke="{INK}" stroke-width="2"/>')
+for i,(t,v) in enumerate([('Hemoglobin','13.8'),('Glucose','96'),('Cholesterol','182'),('TSH','2.1')]):
+    y=268+i*48; b.append(f'<rect x="56" y="{y-30}" width="298" height="40" rx="6" fill="{TEAL}" fill-opacity=".55"/>'); b.append(T(70,y-3,t,18,weight=800)); b.append(T(340,y-3,v,18,'end',900))
+b.append(T(205,466,'Cover these. Keep the tests.',16,'middle',800,fill=GREY))
+b.append(box(394,76,286,180,TEAL)); b.append(T(537,112,'Ask it to',21,'middle',900))
+for i,t in enumerate(['explain the words','list questions for','your doctor']): b.append(T(537,152+i*30,t,19,'middle',800))
+b.append(box(394,272,286,100,PINK)); b.append(T(537,310,"Don't ask it",21,'middle',900)); b.append(T(537,340,"what's wrong with you",19,'middle',800))
+b.append(box(394,388,286,88,Y)); b.append(T(537,424,'Marked urgent?',20,'middle',900)); b.append(T(537,452,'Call your doctor',19,'middle',800))
+b.append(T(40,512,'Example numbers. Use the normal range on your own report.',18,weight=600,fill=GREY))
+svg('blood-test-share',720,530,'What to cover and what to ask before sharing a blood test report with a chatbot',
+ "A lab report with the name, ID and address blacked out and the test names and numbers kept, with example values. Ask the chatbot to explain the words and list questions for your doctor. Don't ask it what's wrong with you. If a result is marked urgent, call your doctor. Use the normal range printed on your own report.",'\n'.join(b))
+
+# 4. New Year timeline
+b=[T(40,44,'How January 1 became New Year\'s Day',26,weight=900)]
+ev=[('222 BC','Rome: new officials start March 15',WHITE),('153 BC','Rome moves it to January 1',Y),('45 BC','Caesar\'s calendar keeps January 1',TEAL),('After Rome','Many places use Dec. 25 or March 25',PINK),('1582','Pope Gregory\'s calendar; Jan. 1 spreads',TEAL),('1752','Britain and its colonies switch',Y)]
+b.append(f'<line x1="150" y1="90" x2="150" y2="{90+(len(ev)-1)*76}" stroke="{INK}" stroke-width="4"/>')
+for i,(d,t,c) in enumerate(ev):
+    y=90+i*76
+    b.append(f'<circle cx="150" cy="{y}" r="14" fill="{c}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(124,y+8,d,20,'end',900)); b.append(box(180,y-26,500,52,c,14,3)); b.append(T(200,y+8,t,20,weight=800))
+b.append(T(40,90+len(ev)*76-10,'Britain also dropped 11 days: Sept. 2, 1752 was followed by Sept. 14.',18,weight=700,fill=GREY))
+svg('new-year-timeline',720,90+len(ev)*76+10,"How January 1 became New Year's Day",
+ "A timeline. 222 BC: in Rome, new officials start their year on March 15. 153 BC: Rome moves it to January 1. 45 BC: Caesar's calendar keeps January 1. After Rome falls, many places use December 25 or March 25. 1582: Pope Gregory's calendar, and January 1 spreads. 1752: Britain and its colonies switch. Britain also dropped 11 days: September 2, 1752 was followed by September 14.",'\n'.join(b))
+
+# 5. Cats knead
+b=[T(40,44,'Why cats knead',26,weight=900)]
+def paw(cx,cy,fill=PINK,s=1):
+    o=[f'<ellipse cx="{cx}" cy="{cy+14*s}" rx="{26*s}" ry="{22*s}" fill="{fill}" stroke="{INK}" stroke-width="3"/>']
+    for dx,dy in [(-26,-16),(-9,-28),(9,-28),(26,-16)]: o.append(f'<ellipse cx="{cx+dx*s}" cy="{cy+dy*s}" rx="{9*s}" ry="{11*s}" fill="{fill}" stroke="{INK}" stroke-width="3"/>')
+    return ''.join(o)
+b.append(box(40,76,310,200,CREAM)); b.append(paw(195,140)); b.append(T(195,220,'As a kitten',22,'middle',900)); b.append(T(195,250,'kneading helps milk flow',19,'middle',700))
+b.append(arrow(356,176,364,176,4))
+b.append(box(370,76,310,200,CREAM)); b.append(paw(525,140,TEAL)); b.append(T(525,220,'As an adult',22,'middle',900)); b.append(T(525,250,'the habit stays for life',19,'middle',700))
+b.append(T(40,320,'When your cat kneads on you, it may be',21,weight=900))
+for i,(h,s_) in enumerate([('Feeling safe and calm','a habit from kittenhood'),('Leaving its scent','from glands in its paw pads'),('Saying you belong',"a sign you're in its group")]):
+    y=340+i*70
+    b.append(box(40,y,640,58,[WHITE,TEAL,Y][i])); b.append(T(64,y+37,h,21,weight=900)); b.append(T(330,y+37,s_,17,weight=700))
+svg('cats-knead',720,560,'Why cats knead',
+ "As a kitten, kneading helps the mother's milk flow. As an adult, the habit stays for life. When your cat kneads on you, it may be feeling safe and calm, a habit from kittenhood; leaving its scent, from glands in its paw pads; or saying you belong, a sign you're in its group.",'\n'.join(b))
+
+# 6. Pen cap hole
+b=[T(40,44,'Why pen caps have a hole',26,weight=900)]
+b.append(f'<path d="M120,90 h60 v40 l10,180 q0,20 -20,20 h-40 q-20,0 -20,-20 l10,-180 z" fill="{TEAL}" stroke="{INK}" stroke-width="4"/>')
+b.append(f'<rect x="138" y="84" width="24" height="30" rx="8" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(150,370,'The vent at the top',19,'middle',900))
+b.append(f'<path d="M330,80 v120 q0,40 40,60 q40,-20 40,-60 v-120" fill="none" stroke="{INK}" stroke-width="4"/>')
+b.append(f'<path d="M370,260 v80 M370,300 l-60,40 M370,300 l60,40" fill="none" stroke="{INK}" stroke-width="12" stroke-linecap="round"/>')
+b.append(f'<path d="M370,260 v80 M370,300 l-60,40 M370,300 l60,40" fill="none" stroke="{PINK}" stroke-width="6" stroke-linecap="round"/>')
+b.append(f'<rect x="352" y="254" width="36" height="30" rx="6" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<path d="M370,235 v25" stroke="{INK}" stroke-width="3" stroke-dasharray="4 4"/>'); b.append(f'<path d="M370,296 v30" stroke="{INK}" stroke-width="3" stroke-dasharray="4 4"/>')
+b.append(T(440,272,'A stuck cap can still',19,weight=900)); b.append(T(440,296,'let some air through',19,weight=900))
+b.append(T(370,70,'Airway',18,'middle',800))
+b.append(box(40,400,640,130,PINK))
+b.append(T(64,438,'It is still an emergency. Can\'t breathe, talk or',21,weight=900)); b.append(T(64,466,'cough? Call 911 and start choking first aid.',21,weight=900))
+b.append(T(64,504,'Safety standard ISO 11540 asks for the vent.',19,weight=700))
+svg('pen-cap-vent',720,550,'Why pen caps have a hole',
+ "A pen cap with a vent hole at the top. Next to it, a simple airway with a cap stuck where it branches: the vent can still let some air through. It is still an emergency: if someone can't breathe, talk or cough, call 911 and start choking first aid. The safety standard ISO 11540 asks for the vent.",'\n'.join(b))
+print('batch 5 done')

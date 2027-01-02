@@ -41,6 +41,10 @@ It's a small design choice with a serious reason behind it, and there's an inter
 
 The hole is there so that an inhaled cap doesn't block all air. [BIC says](https://www.yahoo.com/lifestyle/fact-check-posts-claim-ballpoint-180000251.html), in its website FAQ as quoted by Snopes, that "Our vented caps comply with international safety standards ISO11540." It adds: "These standards attempt to minimize the risk to children from accidental inhalation of pen caps."
 
+:::diagram pen-cap-vent
+The vent is there so an inhaled cap doesn't block all air. A stuck cap is still an emergency.
+:::
+
 BIC's own [75th anniversary press kit](https://mediabic.bic.com/image/upload/v1758021347/Press_kit_BIC_Cristal_75_ans_EN_6d77fc7443.pdf) for the Cristal, its classic clear ballpoint, labels the cap as having a hole "so as to conform to the BS 7272-1 norm". BS 7272 is a British safety standard for pen caps.
 
 Doctors have seen the vent at work. In a [2016 report in Indian Pediatrics](https://www.indianpediatrics.net/oct2016/oct-936.htm), doctors in Chennai described seven boys, aged 3 to 9, who had inhaled the plug from the back end of a pen. Every plug "had a perforation at the rear end," which the authors say "allowed sufficient air entry when lodged in the bronchus." That's why trouble breathing was not the main symptom.

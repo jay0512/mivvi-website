@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" role="img" aria-labelledby="blood-test-share-t blood-test-share-d" font-weight="700" fill="#1E1716">
+<title id="blood-test-share-t">What to cover and what to ask before sharing a blood test report with a chatbot</title>
+<desc id="blood-test-share-d">A lab report with the name, ID and address blacked out and the test names and numbers kept, with example values. Ask the chatbot to explain the words and list questions for your doctor. Don't ask it what's wrong with you. If a result is marked urgent, call your doctor. Use the normal range printed on your own report.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Before you share a blood test report</text>
+<rect x="40" y="76" width="330" height="400" rx="10" fill="#FFFBF0" stroke="#1E1716" stroke-width="4"/>
+<text x="60" y="124" font-size="17" text-anchor="start" font-weight="800">Name</text>
+<rect x="150" y="104" width="180" height="26" rx="4" fill="#1E1716"/>
+<text x="60" y="164" font-size="17" text-anchor="start" font-weight="800">ID</text>
+<rect x="150" y="144" width="120" height="26" rx="4" fill="#1E1716"/>
+<text x="60" y="204" font-size="17" text-anchor="start" font-weight="800">Address</text>
+<rect x="150" y="184" width="200" height="26" rx="4" fill="#1E1716"/>
+<line x1="56" y1="230" x2="354" y2="230" stroke="#1E1716" stroke-width="2"/>
+<rect x="56" y="238" width="298" height="40" rx="6" fill="#63BFB3" fill-opacity=".55"/>
+<text x="70" y="265" font-size="18" text-anchor="start" font-weight="800">Hemoglobin</text>
+<text x="340" y="265" font-size="18" text-anchor="end" font-weight="900">13.8</text>
+<rect x="56" y="286" width="298" height="40" rx="6" fill="#63BFB3" fill-opacity=".55"/>
+<text x="70" y="313" font-size="18" text-anchor="start" font-weight="800">Glucose</text>
+<text x="340" y="313" font-size="18" text-anchor="end" font-weight="900">96</text>
+<rect x="56" y="334" width="298" height="40" rx="6" fill="#63BFB3" fill-opacity=".55"/>
+<text x="70" y="361" font-size="18" text-anchor="start" font-weight="800">Cholesterol</text>
+<text x="340" y="361" font-size="18" text-anchor="end" font-weight="900">182</text>
+<rect x="56" y="382" width="298" height="40" rx="6" fill="#63BFB3" fill-opacity=".55"/>
+<text x="70" y="409" font-size="18" text-anchor="start" font-weight="800">TSH</text>
+<text x="340" y="409" font-size="18" text-anchor="end" font-weight="900">2.1</text>
+<text x="205" y="466" font-size="16" text-anchor="middle" font-weight="800" fill="#5c4c45">Cover these. Keep the tests.</text>
+<rect x="394" y="76" width="286" height="180" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="537" y="112" font-size="21" text-anchor="middle" font-weight="900">Ask it to</text>
+<text x="537" y="152" font-size="19" text-anchor="middle" font-weight="800">explain the words</text>
+<text x="537" y="182" font-size="19" text-anchor="middle" font-weight="800">list questions for</text>
+<text x="537" y="212" font-size="19" text-anchor="middle" font-weight="800">your doctor</text>
+<rect x="394" y="272" width="286" height="100" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="537" y="310" font-size="21" text-anchor="middle" font-weight="900">Don't ask it</text>
+<text x="537" y="340" font-size="19" text-anchor="middle" font-weight="800">what's wrong with you</text>
+<rect x="394" y="388" width="286" height="88" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="537" y="424" font-size="20" text-anchor="middle" font-weight="900">Marked urgent?</text>
+<text x="537" y="452" font-size="19" text-anchor="middle" font-weight="800">Call your doctor</text>
+<text x="40" y="512" font-size="18" text-anchor="start" font-weight="600" fill="#5c4c45">Example numbers. Use the normal range on your own report.</text>
+</svg>

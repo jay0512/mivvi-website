@@ -41,6 +41,10 @@ The nursing part is the one explanation all the sources in this post agree on. T
 
 The main idea is that cats hold on to some kitten behaviors for life. Scientists call this neoteny. The Adelaide researchers define it as when an animal "retains their juvenile physical or behaviour traits into adulthood." Kneading is one of those traits.
 
+:::diagram cats-knead
+Kneading starts as a kitten feeding habit and stays for life. On your lap, it is usually a good sign.
+:::
+
 [Scientific American](https://www.scientificamerican.com/article/why-do-cats-knead-like-theyre-making-biscuits/) spoke to three experts. An animal behaviorist at Unity Environmental University said adult kneading usually means a cat feels happy, friendly and safe. She added that it "can also be that affiliative, social behavior that can help build a bond." In other words, it is a way of getting close to someone the cat likes.
 
 Here is how the main explanations stack up:

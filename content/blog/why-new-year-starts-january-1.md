@@ -72,6 +72,10 @@ Scotland broke away first. The [University of Nottingham's manuscripts guide](ht
 
 The Pope's calendar reform of 1582 helped January 1 stick on much of the continent. Pope Gregory XIII fixed Caesar's leap-year error: [NPR explains](https://www.npr.org/2025/12/29/nx-s1-5624238/new-year-calendar-january-history) that a century year, like 2000, counts as a leap year only if it divides by 400. [National Geographic](https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why) says that "only with Gregory's 1582 reform did January 1 really stick as the beginning of the new year—for many."
 
+:::diagram new-year-timeline
+Rome picked January 1 for political reasons. Europe drifted away from it and came back over centuries.
+:::
+
 To line the calendar back up, Gregory also skipped 10 days. The [Folger](https://www.folger.edu/blogs/collation/2019/02/untangling-dating/) says Thursday, October 4, 1582 was followed by Friday, October 15. Roughly speaking, it adds, Catholic areas took up the reform and Protestant areas did not.
 
 Britain waited 170 years. Parliament passed its calendar act in 1751, after Lord Chesterfield brought a bill into the House of Lords that February, [the History of Parliament says](https://historyofparliament.com/2017/04/12/calendar-change-1752/). The act did two things:

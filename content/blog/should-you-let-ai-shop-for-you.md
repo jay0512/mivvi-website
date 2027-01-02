@@ -67,6 +67,10 @@ The rules are still being written. In India, [Reuters reported in September 2026
 
 Treat it like a helpful assistant who's new to the internet: let it do the legwork, and check its work before money moves.
 
+:::diagram ai-shopping-split
+Let the AI do the research. Keep the paying part for yourself.
+:::
+
 - **Let it search, you buy.** Ask it to find options, compare prices and read reviews. Then go to the shop yourself, by typing its address or using its official app, rather than clicking the AI's links.
 - **Check the web address** before any payment. Look at the address bar: it should be the shop's real name, such as walmart.com, not something like walmart-deals.shop.
 - **Read any confirmation screen.** OpenAI says its agents are designed to ask before certain important actions, such as completing a purchase. Not every agent does. If one asks, check what's being bought, from whom, and what details are being shared.

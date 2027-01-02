@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="ai-toy-data-t ai-toy-data-d" font-weight="700" fill="#1E1716">
+<title id="ai-toy-data-t">Where an AI toy sends your child's words</title>
+<desc id="ai-toy-data-d">A plush toy hears your child through a microphone and sends the words over the internet to a company's AI chatbot. The words are saved and sometimes shared with others, and the answer comes back out loud. If your child is 5 or under, experts say skip AI toys. If older, test it yourself first, turn off always-listening and opt out of data collection.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Where your child's words go</text>
+<circle cx="110" cy="170" r="54" fill="#D59BB4" stroke="#1E1716" stroke-width="4"/><circle cx="72" cy="124" r="20" fill="#D59BB4" stroke="#1E1716" stroke-width="4"/><circle cx="148" cy="124" r="20" fill="#D59BB4" stroke="#1E1716" stroke-width="4"/><circle cx="92" cy="162" r="6" fill="#1E1716"/><circle cx="128" cy="162" r="6" fill="#1E1716"/><rect x="96" y="184" width="28" height="14" rx="4" fill="#1E1716"/>
+<text x="110" y="256" font-size="19" text-anchor="middle" font-weight="900">The toy hears</text>
+<text x="110" y="280" font-size="18" text-anchor="middle" font-weight="700">(microphone)</text>
+<line x1="176" y1="170" x2="232.0" y2="170.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M250,170 L232.0,181.0 L232.0,159.0 z" fill="#1E1716"/>
+<text x="213" y="150" font-size="16" text-anchor="middle" font-weight="800">internet</text>
+<path d="M270,200 a30,30 0 0 1 20,-52 a38,38 0 0 1 72,-6 a30,30 0 0 1 28,58 z" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="330" y="236" font-size="19" text-anchor="middle" font-weight="900">A company's</text>
+<text x="330" y="260" font-size="19" text-anchor="middle" font-weight="900">AI chatbot</text>
+<line x1="400" y1="170" x2="452.0" y2="170.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M470,170 L452.0,181.0 L452.0,159.0 z" fill="#1E1716"/>
+<rect x="476" y="120" width="204" height="100" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="578" y="160" font-size="19" text-anchor="middle" font-weight="900">Words saved,</text>
+<text x="578" y="186" font-size="19" text-anchor="middle" font-weight="800">sometimes shared</text>
+<text x="578" y="208" font-size="19" text-anchor="middle" font-weight="800">with others</text>
+<path d="M330,280 C 330,320 110,320 110,300" fill="none" stroke="#1E1716" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="220" y="340" font-size="18" text-anchor="middle" font-weight="800">The answer comes back out loud</text>
+<rect x="40" y="370" width="640" height="130" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="408" font-size="22" text-anchor="start" font-weight="900">Child 5 or under? Experts say skip AI toys.</text>
+<text x="64" y="440" font-size="20" text-anchor="start" font-weight="800">Older? Test it yourself first, turn off</text>
+<text x="64" y="466" font-size="20" text-anchor="start" font-weight="800">always-listening, and opt out of data collection.</text>
+</svg>

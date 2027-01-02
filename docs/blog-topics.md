@@ -90,9 +90,9 @@ One diagram per post, drawn only from what the post says, plus a 1200px PNG for 
 | 4 Money & safety | key-fob-range-hold-to-chin | Your head helping the fob reach farther | done |
 | 4 Money & safety | is-cheap-gas-worse | Top Tier: what the extra additives do | done |
 | 4 Money & safety | protect-parents-ai-voice-scams | The call: hang up, call back, ask the code word | done |
-| 5 AI & more | should-you-let-ai-shop-for-you | What the AI does vs. what you do | todo |
-| 5 AI & more | ai-toys-for-kids-what-to-check | Where a toy's words go | todo |
-| 5 AI & more | chatgpt-blood-test-report | What to cover before sharing a report | todo |
-| 5 AI & more | why-new-year-starts-january-1 | Timeline: 153 BC, 45 BC, 1582, 1752 | todo |
-| 5 AI & more | why-cats-knead | From kitten nursing to adult kneading | todo |
-| 5 AI & more | pen-cap-hole-why | The cap's hole letting air through | todo |
+| 5 AI & more | should-you-let-ai-shop-for-you | What the AI does vs. what you do | done |
+| 5 AI & more | ai-toys-for-kids-what-to-check | Where a toy's words go | done |
+| 5 AI & more | chatgpt-blood-test-report | What to cover before sharing a report | done |
+| 5 AI & more | why-new-year-starts-january-1 | Timeline: 153 BC, 45 BC, 1582, 1752 | done |
+| 5 AI & more | why-cats-knead | From kitten nursing to adult kneading | done |
+| 5 AI & more | pen-cap-hole-why | The cap's hole letting air through | done |

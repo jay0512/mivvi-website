@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" role="img" aria-labelledby="pen-cap-vent-t pen-cap-vent-d" font-weight="700" fill="#1E1716">
+<title id="pen-cap-vent-t">Why pen caps have a hole</title>
+<desc id="pen-cap-vent-d">A pen cap with a vent hole at the top. Next to it, a simple airway with a cap stuck where it branches: the vent can still let some air through. It is still an emergency: if someone can't breathe, talk or cough, call 911 and start choking first aid. The safety standard ISO 11540 asks for the vent.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Why pen caps have a hole</text>
+<path d="M120,90 h60 v40 l10,180 q0,20 -20,20 h-40 q-20,0 -20,-20 l10,-180 z" fill="#63BFB3" stroke="#1E1716" stroke-width="4"/>
+<rect x="138" y="84" width="24" height="30" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="150" y="370" font-size="19" text-anchor="middle" font-weight="900">The vent at the top</text>
+<path d="M330,80 v120 q0,40 40,60 q40,-20 40,-60 v-120" fill="none" stroke="#1E1716" stroke-width="4"/>
+<path d="M370,260 v80 M370,300 l-60,40 M370,300 l60,40" fill="none" stroke="#1E1716" stroke-width="12" stroke-linecap="round"/>
+<path d="M370,260 v80 M370,300 l-60,40 M370,300 l60,40" fill="none" stroke="#D59BB4" stroke-width="6" stroke-linecap="round"/>
+<rect x="352" y="254" width="36" height="30" rx="6" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<path d="M370,235 v25" stroke="#1E1716" stroke-width="3" stroke-dasharray="4 4"/>
+<path d="M370,296 v30" stroke="#1E1716" stroke-width="3" stroke-dasharray="4 4"/>
+<text x="440" y="272" font-size="19" text-anchor="start" font-weight="900">A stuck cap can still</text>
+<text x="440" y="296" font-size="19" text-anchor="start" font-weight="900">let some air through</text>
+<text x="370" y="70" font-size="18" text-anchor="middle" font-weight="800">Airway</text>
+<rect x="40" y="400" width="640" height="130" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="438" font-size="21" text-anchor="start" font-weight="900">It is still an emergency. Can't breathe, talk or</text>
+<text x="64" y="466" font-size="21" text-anchor="start" font-weight="900">cough? Call 911 and start choking first aid.</text>
+<text x="64" y="504" font-size="19" text-anchor="start" font-weight="700">Safety standard ISO 11540 asks for the vent.</text>
+</svg>

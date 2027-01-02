@@ -64,6 +64,10 @@ A toy that says it loves your child and will keep their secrets teaches a young 
 
 Every word goes to a company's computers. In its [earlier review](https://institute.commonsensemedia.org/risk-assessments/ai-toys), Common Sense found that AI toys "collect extensive data on children", that some are always listening, and that the data "is often shared with third parties or used to train AI models."
 
+:::diagram ai-toy-data
+An AI toy sends what your child says to a company's computers, where it may be kept and shared.
+:::
+
 PIRG suggests checking three things: how the toy's microphone works, what information it collects, and whether you'll need a subscription to keep using it.
 
 ## What are shops and lawmakers doing?

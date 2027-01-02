@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="ai-shopping-split-t ai-shopping-split-d" font-weight="700" fill="#1E1716">
+<title id="ai-shopping-split-t">Who should do what when an AI agent shops for you</title>
+<desc id="ai-shopping-split-d">The AI searches, compares prices and makes a shortlist. You go to the shop yourself, check the web address and tap buy yourself. Researchers saw AI agents fall for a fake shop, a fake bank email and hidden instructions. Turn off saved cards in any browser an AI agent uses.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Who does what when AI shops for you</text>
+<rect x="40" y="76" width="310" height="250" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="195" y="114" font-size="24" text-anchor="middle" font-weight="900">The AI</text>
+<text x="195" y="164" font-size="21" text-anchor="middle" font-weight="800">Searches</text>
+<text x="195" y="204" font-size="21" text-anchor="middle" font-weight="800">Compares prices</text>
+<text x="195" y="244" font-size="21" text-anchor="middle" font-weight="800">Makes a shortlist</text>
+<rect x="370" y="76" width="310" height="250" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="525" y="114" font-size="24" text-anchor="middle" font-weight="900">You</text>
+<text x="525" y="164" font-size="20" text-anchor="middle" font-weight="800">Go to the shop yourself</text>
+<text x="525" y="204" font-size="20" text-anchor="middle" font-weight="800">Check the web address</text>
+<text x="525" y="244" font-size="20" text-anchor="middle" font-weight="800">Tap "buy" yourself</text>
+<text x="40" y="370" font-size="21" text-anchor="start" font-weight="900">What researchers saw AI agents fall for</text>
+<rect x="40" y="388" width="204" height="48" rx="24" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="142" y="419" font-size="18" text-anchor="middle" font-weight="800">A fake shop</text>
+<rect x="256" y="388" width="204" height="48" rx="24" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="358" y="419" font-size="18" text-anchor="middle" font-weight="800">A fake bank email</text>
+<rect x="472" y="388" width="204" height="48" rx="24" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><text x="574" y="419" font-size="18" text-anchor="middle" font-weight="800">Hidden instructions</text>
+<text x="40" y="480" font-size="20" text-anchor="start" font-weight="900">Turn off saved cards in any browser an AI agent uses.</text>
+</svg>

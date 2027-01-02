@@ -71,6 +71,10 @@ A result just outside the range isn't automatically bad news. Normal ranges are 
 
 Not completely, so share as little as you need. A report can carry your name, age, ID numbers, address and doctor's details, and none of that is needed to explain a number.
 
+:::diagram blood-test-share
+Share the test names and numbers, not who you are. Ask for explanations, not a diagnosis.
+:::
+
 - **Cover or crop personal details** before you upload a photo, or simply type the test names, your values and the ranges.
 - **Check your settings.** [On personal ChatGPT accounts](https://help.openai.com/en/articles/7730893-data-controls-faq) (Free, Plus and Pro), chats can be used to improve OpenAI's models by default. You can turn this off in Settings, under Data controls, by switching off "Improve the model for everyone".
 - **Or use a temporary chat.** OpenAI says temporary chats aren't used to improve its models and don't appear in your history, though they may be kept for up to 30 days for safety.
