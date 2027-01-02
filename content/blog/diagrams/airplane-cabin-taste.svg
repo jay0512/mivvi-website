@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="airplane-cabin-taste-t airplane-cabin-taste-d" font-weight="700" fill="#1E1716">
+<title id="airplane-cabin-taste-t">Why food tastes blander on a plane</title>
+<desc id="airplane-cabin-taste-d">A plane cabin. Its pressure is like being 6,000 to 8,000 feet up, the air is only 10 to 20% humid, and there is loud engine noise. Below, from Fraunhofer tests for Lufthansa: salt tasted 20 to 30% less intense and sugar 15 to 20% less intense.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">At cruising altitude, your taste dims</text>
+<path d="M40,170 Q40,90 140,90 H620 Q680,90 680,150 V190 Q680,230 620,230 H140 Q40,230 40,170 z" fill="#FFFBF0" stroke="#1E1716" stroke-width="4"/>
+<rect x="170" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="234" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="298" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="362" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="426" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="490" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="554" y="120" width="34" height="42" rx="15" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="360" y="210" font-size="22" text-anchor="middle" font-weight="900">The cabin</text>
+<rect x="40" y="262" width="200" height="86" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="140" y="296" font-size="19" text-anchor="middle" font-weight="800">Pressure like</text>
+<text x="140" y="326" font-size="18" text-anchor="middle" font-weight="900">6,000–8,000 ft up</text>
+<rect x="260" y="262" width="200" height="86" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="360" y="296" font-size="19" text-anchor="middle" font-weight="800">Air only</text>
+<text x="360" y="326" font-size="18" text-anchor="middle" font-weight="900">10–20% humid</text>
+<rect x="480" y="262" width="200" height="86" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="580" y="296" font-size="19" text-anchor="middle" font-weight="800">Loud</text>
+<text x="580" y="326" font-size="18" text-anchor="middle" font-weight="900">engine noise</text>
+<text x="40" y="400" font-size="21" text-anchor="start" font-weight="900">How much less intense (Fraunhofer tests for Lufthansa)</text>
+<text x="40" y="458" font-size="22" text-anchor="start" font-weight="900">Salt</text>
+<rect x="130" y="424" width="540" height="48" rx="8" fill="#FBEFD5" stroke="#1E1716" stroke-width="2"/>
+<rect x="130" y="424" width="405" height="48" rx="8" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="150" y="456" font-size="21" text-anchor="start" font-weight="900">20–30% less</text>
+<text x="40" y="528" font-size="22" text-anchor="start" font-weight="900">Sugar</text>
+<rect x="130" y="494" width="540" height="48" rx="8" fill="#FBEFD5" stroke="#1E1716" stroke-width="2"/>
+<rect x="130" y="494" width="270" height="48" rx="8" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="150" y="526" font-size="21" text-anchor="start" font-weight="900">15–20% less</text>
+</svg>

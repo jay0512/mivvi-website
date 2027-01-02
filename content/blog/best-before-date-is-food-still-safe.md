@@ -47,6 +47,10 @@ The wording isn't standardized either. The FDA says you may see "Sell By, Best B
 
 It's a quality date. The FDA and USDA ask food companies to voluntarily use "Best if Used By" as the standard label. [In their words](https://www.fda.gov/news-events/press-announcements/usda-fda-seek-information-about-food-date-labeling-aim-provide-further-clarity-transparency-and-cost), it marks "the date after which quality may decline but the product may still be consumed."
 
+:::diagram food-date-labels
+Most dates are about quality. The one to follow every time is the date on infant formula.
+:::
+
 That's the part most people miss. In a 2024 request for public comment, the two agencies asked whether shoppers are confused, "especially if they believe the dates determine whether food is safe when in fact, they indicate quality." Commenters told them the mix of phrases can "lead to the premature disposal of wholesome and safe food."
 
 "May still be consumed" is not a promise that food lasts forever. It means the date alone doesn't tell you the food has gone bad. How it was stored and how it looks now matter too.

@@ -292,3 +292,128 @@ b.append(T(40,596,'Bar lengths show the order, not exact amounts.',18,weight=600
 svg('five-second-rule-transfer',720,612,'What the five-second rule tests found',
  'Bacteria can move onto food in under one second. Wetter food picked up more: watermelon the most, up to about 97% in some tests, then bread and buttered bread, and gummy candy the least. Surfaces matter too: tile, wood and steel passed on more bacteria, and carpet passed on fewer, though carpet is still not clean. The bars show the order, not exact amounts.','\n'.join(b))
 print('batch 1 done')
+
+# ---------- Batch 2: food and home ----------
+# 1. Chicken: the splash zone
+b=[T(40,44,'Rinsing spreads it around',28,weight=900)]
+b.append(f'<rect x="60" y="150" width="300" height="160" rx="26" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>')
+b.append(f'<rect x="90" y="176" width="240" height="110" rx="20" fill="{CREAM}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<path d="M210,150 v-50 h40" fill="none" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>')
+b.append(f'<ellipse cx="210" cy="246" rx="70" ry="30" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(210,254,'Raw chicken',18,'middle',900))
+for dx,dy,r in [(60,-40,7),(110,-70,6),(160,-60,8),(220,-30,6),(130,-20,5)]:
+    b.append(f'<circle cx="{300+dx}" cy="{200+dy}" r="{r}" fill="{TEAL}" stroke="{INK}" stroke-width="2"/>')
+b.append(f'<path d="M280,190 C 360,90 460,90 520,170" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="6 7"/>')
+b.append(f'<path d="M520,170 l-4,-20 l-14,14 z" fill="{INK}"/>')
+b.append(f'<path d="M470,200 h140 l-18,90 h-104 z" fill="{TEAL}" stroke="{INK}" stroke-width="4"/>')
+for k in range(4): b.append(f'<circle cx="{500+k*28}" cy="190" r="16" fill="#8fcf8f" stroke="{INK}" stroke-width="2.5"/>')
+b.append(T(540,330,'Salad nearby',22,'middle',900))
+b.append(T(210,346,'Sink',22,'middle',900))
+b.append(box(40,380,640,144,CREAM))
+b.append(T(64,418,'2019 test kitchens (USDA and NC State):',22,weight=900))
+b.append(T(64,450,'In the group given no tips, nearly 30% of rinsers',21,weight=700)); b.append(T(64,476,'got chicken germs in their salad.',21,weight=700))
+b.append(T(64,506,'1 in 7 still had germs in the sink after cleaning it.',21,weight=700))
+b.append(box(40,544,640,80,Y))
+b.append(T(64,592,'What makes it safe: cook it to 165°F (74°C) inside.',23,weight=900))
+svg('chicken-splash-zone',720,646,'Why rinsing raw chicken spreads germs',
+ 'Raw chicken in a sink under the tap, with water droplets splashing across to a colander of salad nearby. In 2019 test kitchens run by the USDA and NC State, among people given no food safety tips, nearly 30% of those who rinsed their chicken got its germs in their salad, and 1 in 7 still had germs in the sink after cleaning it. What makes chicken safe is cooking it to 165 degrees Fahrenheit, 74 Celsius, inside.','\n'.join(b))
+
+# 2. Onions: the tear chain
+b=[T(40,44,'From knife to tears',28,weight=900)]
+steps=[('You cut: the cells break open',WHITE),('An enzyme (alliinase) makes an acid',TEAL),('A second enzyme turns it into a gas',PINK),('The gas reaches your eyes: tears',Y)]
+for i,(t,c) in enumerate(steps):
+    y=80+i*92
+    b.append(box(40,y,640,68,c)); b.append(num(84,y+34,i+1,WHITE)); b.append(T(124,y+43,t,23,weight=800))
+    if i<3: b.append(arrow(360,y+70,360,y+90,4))
+b.append(T(40,480,'Sharp knives help',24,weight=900))
+b.append(f'<rect x="40" y="500" width="16" height="50" rx="4" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>'); b.append(T(70,533,'Sharp blade',21,weight=800))
+b.append(f'<rect x="40" y="566" width="640" height="50" rx="8" fill="{PINK}" stroke="{INK}" stroke-width="3"/>'); b.append(T(58,599,'Blunt blade: up to 40 times more droplets',21,weight=900))
+b.append(T(40,648,'Cornell study. Faster cuts also threw out about 4 times more.',18,weight=600,fill='#5c4c45'))
+svg('onion-tear-chain',720,665,'How cutting an onion makes you cry',
+ 'Four steps: you cut and the cells break open, an enzyme called alliinase makes an acid, a second enzyme turns it into a gas, and the gas reaches your eyes and makes tears. Below: in a Cornell study, a blunt blade threw out up to 40 times more droplets than a sharp one, and faster cuts about 4 times more.','\n'.join(b))
+
+# 3. Date labels
+b=[T(40,44,'What the date on the package means',28,weight=900)]
+cards=[('Best if Used By',TEAL,'Quality, not safety.','Look, smell, check storage.'),
+       ('Use by, on infant formula',PINK,'Follow it every time.','The only date US law requires.')]
+for i,(h,c,l1,l2) in enumerate(cards):
+    x=40+i*330
+    b.append(box(x,80,310,200,c)); b.append(f'<rect x="{x+20}" y="100" width="270" height="56" rx="8" fill="{WHITE}" stroke="{INK}" stroke-width="3" stroke-dasharray="6 5"/>')
+    b.append(T(x+155,136,h,20 if len(h)>18 else 22,'middle',900)); b.append(T(x+155,200,l1,21,'middle',900)); b.append(T(x+155,232,l2,19,'middle',700))
+b.append(T(40,330,'Storage matters as much as the date',24,weight=900))
+b.append(box(40,350,310,100,WHITE)); b.append(T(195,390,'Fridge',22,'middle',900)); b.append(T(195,424,'40°F (4°C) or below',21,'middle',800))
+b.append(box(370,350,310,100,WHITE)); b.append(T(525,390,'Freezer',22,'middle',900)); b.append(T(525,424,'0°F (-18°C) or below',21,'middle',800))
+b.append(T(40,490,'Sell By, Best By and other phrases are up to the company.',19,weight=700))
+svg('food-date-labels',720,510,'What food date labels mean in the US',
+ 'Two labels. Best if Used By is about quality, not safety: look, smell and check how the food was stored. Use by on infant formula: follow it every time; it is the only date US law requires. Below: storage matters as much as the date. Keep the fridge at 40 degrees Fahrenheit, 4 Celsius, or below, and the freezer at 0 Fahrenheit, minus 18 Celsius, or below. Phrases like Sell By and Best By are up to the company.','\n'.join(b))
+
+# 4. Airplane food
+b=[T(40,44,'At cruising altitude, your taste dims',28,weight=900)]
+b.append(f'<path d="M40,170 Q40,90 140,90 H620 Q680,90 680,150 V190 Q680,230 620,230 H140 Q40,230 40,170 z" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>')
+for k in range(7): b.append(f'<rect x="{170+k*64}" y="120" width="34" height="42" rx="15" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(360,210,'The cabin',22,'middle',900))
+facts=[('Pressure like','6,000–8,000 ft up'),('Air only','10–20% humid'),('Loud','engine noise')]
+for i,(a,c) in enumerate(facts):
+    x=40+i*220
+    b.append(box(x,262,200,86,CREAM)); b.append(T(x+100,296,a,19,'middle',800)); b.append(T(x+100,326,c,18,'middle',900))
+b.append(T(40,400,'How much less intense (Fraunhofer tests for Lufthansa)',21,weight=900))
+for i,(lab,lo,hi,c) in enumerate([('Salt',20,30,PINK),('Sugar',15,20,Y)]):
+    y=424+i*70
+    b.append(T(40,y+34,lab,22,weight=900))
+    b.append(f'<rect x="130" y="{y}" width="540" height="48" rx="8" fill="{CREAM}" stroke="{INK}" stroke-width="2"/>')
+    b.append(f'<rect x="130" y="{y}" width="{540*hi/40:.0f}" height="48" rx="8" fill="{c}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(150,y+32,f'{lo}–{hi}% less',21,weight=900))
+svg('airplane-cabin-taste',720,580,'Why food tastes blander on a plane',
+ 'A plane cabin. Its pressure is like being 6,000 to 8,000 feet up, the air is only 10 to 20% humid, and there is loud engine noise. Below, from Fraunhofer tests for Lufthansa: salt tasted 20 to 30% less intense and sugar 15 to 20% less intense.','\n'.join(b))
+
+# 5. Thermostat night setback
+b=[T(40,44,'Where the saving comes from',28,weight=900)]
+x0,x1,yHi,yLo=90,680,130,290
+b.append(f'<line x1="{x0}" y1="330" x2="{x1}" y2="330" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<line x1="{x0}" y1="100" x2="{x0}" y2="330" stroke="{INK}" stroke-width="3"/>')
+b.append(T(80,yHi+8,'68°F',20,'end',900)); b.append(T(80,yLo+8,'60°F',20,'end',900))
+path=f'M{x0},{yHi} H180 C 240,{yHi} 250,{yLo} 320,{yLo} H520 C 560,{yLo} 570,{yHi} 600,{yHi} H{x1}'
+b.append(f'<path d="M320,{yHi} H520 V{yLo} H320 z" fill="{Y}" fill-opacity=".55"/>')
+b.append(T(420,220,'You save',22,'middle',900)); b.append(T(420,248,'while it stays low',20,'middle',700))
+b.append(f'<path d="{path}" fill="none" stroke="{PINK}" stroke-width="8" stroke-linecap="round"/><path d="{path}" fill="none" stroke="{INK}" stroke-width="2"/>')
+b.append(T(140,360,'Evening',19,'middle',700)); b.append(T(420,360,'Night (8 hours)',19,'middle',800)); b.append(T(640,360,'Morning',19,'middle',700))
+b.append(box(40,392,640,104,CREAM))
+b.append(T(64,428,'Reheating uses about what you saved as it cooled.',21,weight=800))
+b.append(T(64,458,'Set it back 7–10°F for 8 hours: up to 10% a year',21,weight=900))
+b.append(T(64,484,'off heating and cooling (US Department of Energy).',21,weight=800))
+b.append(T(40,530,'Heat pump? Change it by less than 3°F at a time.',21,weight=900))
+svg('thermostat-night-setback',720,550,'How turning the heat down at night saves money',
+ 'A line for indoor temperature over the night. It starts at 68 degrees Fahrenheit in the evening, drops to 60 for 8 hours at night, and rises back to 68 in the morning. The flat low part is shaded and labeled you save while it stays low. Reheating uses about what you saved as the house cooled. Setting it back 7 to 10 degrees for 8 hours can save up to 10% a year on heating and cooling, according to the US Department of Energy. With a heat pump, change it by less than 3 degrees at a time.','\n'.join(b))
+
+# 6. Standby power
+b=[T(40,44,'Plugged in, doing nothing, all year',28,weight=900)]
+b.append(T(40,104,'Empty phone charger: 0.1 watt or less',22,weight=900))
+b.append(f'<rect x="40" y="122" width="8" height="56" rx="2" fill="{TEAL}" stroke="{INK}" stroke-width="2"/>'); b.append(T(64,158,'about 16 cents a year',22,weight=800))
+b.append(T(40,232,'Cable box on standby: about 15 watts',22,weight=900))
+b.append(f'<rect x="40" y="250" width="640" height="56" rx="8" fill="{PINK}" stroke="{INK}" stroke-width="3"/>'); b.append(T(60,286,'about $24.49 a year: about 150 times as much',22,weight=900))
+b.append(T(40,336,'Bar lengths not to scale; the real gap is even bigger.',18,weight=600,fill='#5c4c45'))
+b.append(box(40,364,640,118,CREAM))
+b.append(T(64,402,'Check the things that wait for a remote or a voice:',21,weight=900))
+b.append(T(64,434,'cable and satellite boxes, game consoles.',21,weight=700))
+b.append(T(64,464,'Standby is 5–10% of home energy use (US DOE).',21,weight=700))
+b.append(T(40,516,'Using 18.64 cents per kWh, the US average for October 2026.',18,weight=600,fill='#5c4c45'))
+svg('standby-power-costs',720,536,'What things cost when they sit on standby all year',
+ 'An empty phone charger draws 0.1 watt or less, about 16 cents a year, shown as a tiny bar. A cable box on standby draws about 15 watts, about 24 dollars and 49 cents a year, about 150 times as much, shown as a long bar. Check the things that wait for a remote or a voice, like cable and satellite boxes and game consoles. Standby is 5 to 10% of home energy use, according to the US Department of Energy. Costs use 18.64 cents per kilowatt-hour, the US average for October 2026.','\n'.join(b))
+
+# 7. Smart TV ACR
+b=[T(40,44,'How a smart TV knows what you watch',28,weight=900)]
+b.append(f'<rect x="40" y="90" width="250" height="160" rx="14" fill="{INK}"/><rect x="54" y="104" width="222" height="132" rx="6" fill="{TEAL}"/>')
+b.append(f'<rect x="140" y="250" width="50" height="18" fill="{INK}"/><rect x="110" y="266" width="110" height="10" rx="4" fill="{INK}"/>')
+for k in range(3): b.append(f'<rect x="{82+k*56}" y="{130+k*12}" width="50" height="36" rx="4" fill="{WHITE}" stroke="{INK}" stroke-width="2.5"/>')
+b.append(T(165,220,'samples of the picture',17,'middle',800))
+b.append(arrow(300,170,400,170,5)); b.append(T(350,150,'sent',18,'middle',800))
+b.append(box(410,110,270,120,PINK)); b.append(T(545,160,'Matched against',21,'middle',800)); b.append(T(545,190,'shows, movies, ads',21,'middle',900))
+b.append(T(545,262,'Used for ads and',19,'middle',800)); b.append(T(545,286,'recommendations',19,'middle',800))
+b.append(box(40,314,640,80,Y)); b.append(T(64,348,'Up to 7,200 images an hour (The Markup).',22,weight=900)); b.append(T(64,378,'It also sees your cable box, antenna and console.',20,weight=700))
+b.append(T(40,436,'To turn it off, look in settings for:',22,weight=900))
+for i,t in enumerate(['Viewing Information','Live Plus','Viewing Data','ACR']):
+    cx,cy=40+(i%2)*320,456+(i//2)*56
+    b.append(f'<rect x="{cx}" y="{cy}" width="300" height="44" rx="22" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>'+T(cx+150,cy+29,t,20,'middle',800))
+svg('smart-tv-acr',720,590,'How smart TV tracking, called ACR, works',
+ 'A TV takes small samples of the picture and sends them off, where they are matched against a database of shows, movies and ads, and used for ads and recommendations. Some TVs capture up to 7,200 images an hour, according to The Markup, and it also sees what comes from your cable box, antenna and game console. To turn it off, look in settings for Viewing Information, Live Plus, Viewing Data or ACR.','\n'.join(b))
+print('batch 2 done')

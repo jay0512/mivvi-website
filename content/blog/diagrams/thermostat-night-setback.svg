@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 550" role="img" aria-labelledby="thermostat-night-setback-t thermostat-night-setback-d" font-weight="700" fill="#1E1716">
+<title id="thermostat-night-setback-t">How turning the heat down at night saves money</title>
+<desc id="thermostat-night-setback-d">A line for indoor temperature over the night. It starts at 68 degrees Fahrenheit in the evening, drops to 60 for 8 hours at night, and rises back to 68 in the morning. The flat low part is shaded and labeled you save while it stays low. Reheating uses about what you saved as the house cooled. Setting it back 7 to 10 degrees for 8 hours can save up to 10% a year on heating and cooling, according to the US Department of Energy. With a heat pump, change it by less than 3 degrees at a time.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">Where the saving comes from</text>
+<line x1="90" y1="330" x2="680" y2="330" stroke="#1E1716" stroke-width="3"/>
+<line x1="90" y1="100" x2="90" y2="330" stroke="#1E1716" stroke-width="3"/>
+<text x="80" y="138" font-size="20" text-anchor="end" font-weight="900">68°F</text>
+<text x="80" y="298" font-size="20" text-anchor="end" font-weight="900">60°F</text>
+<path d="M320,130 H520 V290 H320 z" fill="#FFC400" fill-opacity=".55"/>
+<text x="420" y="220" font-size="22" text-anchor="middle" font-weight="900">You save</text>
+<text x="420" y="248" font-size="20" text-anchor="middle" font-weight="700">while it stays low</text>
+<path d="M90,130 H180 C 240,130 250,290 320,290 H520 C 560,290 570,130 600,130 H680" fill="none" stroke="#D59BB4" stroke-width="8" stroke-linecap="round"/><path d="M90,130 H180 C 240,130 250,290 320,290 H520 C 560,290 570,130 600,130 H680" fill="none" stroke="#1E1716" stroke-width="2"/>
+<text x="140" y="360" font-size="19" text-anchor="middle" font-weight="700">Evening</text>
+<text x="420" y="360" font-size="19" text-anchor="middle" font-weight="800">Night (8 hours)</text>
+<text x="640" y="360" font-size="19" text-anchor="middle" font-weight="700">Morning</text>
+<rect x="40" y="392" width="640" height="104" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="428" font-size="21" text-anchor="start" font-weight="800">Reheating uses about what you saved as it cooled.</text>
+<text x="64" y="458" font-size="21" text-anchor="start" font-weight="900">Set it back 7–10°F for 8 hours: up to 10% a year</text>
+<text x="64" y="484" font-size="21" text-anchor="start" font-weight="800">off heating and cooling (US Department of Energy).</text>
+<text x="40" y="530" font-size="21" text-anchor="start" font-weight="900">Heat pump? Change it by less than 3°F at a time.</text>
+</svg>

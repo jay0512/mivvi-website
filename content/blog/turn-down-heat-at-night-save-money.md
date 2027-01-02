@@ -59,6 +59,10 @@ So when you let the house cool to 60 °F instead of holding it at 68 °F, the ga
 
 No. The same DOE fact sheet calls this "a common misconception" and says it "has been dispelled by years of research and numerous studies."
 
+:::diagram thermostat-night-setback
+The saving comes from the hours the house stays cooler. The longer the setback, the more you save.
+:::
+
 Here is how it adds up, in the fact sheet's words: "The fuel required to reheat a building to a comfortable temperature is roughly equal to the fuel saved as the building drops to the lower temperature." The real saving comes after that. "You save fuel between the time that the temperature stabilizes at the lower level and the next time heat is needed."
 
 That's why longer setbacks save more. As the fact sheet puts it, "the longer your house remains at the lower temperature, the more energy you save."

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 665" role="img" aria-labelledby="onion-tear-chain-t onion-tear-chain-d" font-weight="700" fill="#1E1716">
+<title id="onion-tear-chain-t">How cutting an onion makes you cry</title>
+<desc id="onion-tear-chain-d">Four steps: you cut and the cells break open, an enzyme called alliinase makes an acid, a second enzyme turns it into a gas, and the gas reaches your eyes and makes tears. Below: in a Cornell study, a blunt blade threw out up to 40 times more droplets than a sharp one, and faster cuts about 4 times more.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">From knife to tears</text>
+<rect x="40" y="80" width="640" height="68" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="114" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="123" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="123" font-size="23" text-anchor="start" font-weight="800">You cut: the cells break open</text>
+<line x1="360" y1="150" x2="360.0" y2="152.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M360,170 L349.0,152.0 L371.0,152.0 z" fill="#1E1716"/>
+<rect x="40" y="172" width="640" height="68" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="206" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="215" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="215" font-size="23" text-anchor="start" font-weight="800">An enzyme (alliinase) makes an acid</text>
+<line x1="360" y1="242" x2="360.0" y2="244.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M360,262 L349.0,244.0 L371.0,244.0 z" fill="#1E1716"/>
+<rect x="40" y="264" width="640" height="68" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="298" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="307" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="307" font-size="23" text-anchor="start" font-weight="800">A second enzyme turns it into a gas</text>
+<line x1="360" y1="334" x2="360.0" y2="336.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M360,354 L349.0,336.0 L371.0,336.0 z" fill="#1E1716"/>
+<rect x="40" y="356" width="640" height="68" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="390" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="399" font-size="24" text-anchor="middle" font-weight="900">4</text>
+<text x="124" y="399" font-size="23" text-anchor="start" font-weight="800">The gas reaches your eyes: tears</text>
+<text x="40" y="480" font-size="24" text-anchor="start" font-weight="900">Sharp knives help</text>
+<rect x="40" y="500" width="16" height="50" rx="4" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="70" y="533" font-size="21" text-anchor="start" font-weight="800">Sharp blade</text>
+<rect x="40" y="566" width="640" height="50" rx="8" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="58" y="599" font-size="21" text-anchor="start" font-weight="900">Blunt blade: up to 40 times more droplets</text>
+<text x="40" y="648" font-size="18" text-anchor="start" font-weight="600" fill="#5c4c45">Cornell study. Faster cuts also threw out about 4 times more.</text>
+</svg>

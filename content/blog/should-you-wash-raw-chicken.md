@@ -55,6 +55,10 @@ It doesn't take much. The [Food Standards Agency](https://www.gov.uk/government/
 
 In test kitchens, rinsing spread the chicken's bacteria around. In 2019, the USDA and North Carolina State University watched 300 people cook chicken and make a salad in NC State test kitchens. [NBC News reported](https://www.nbcnews.com/health/health-news/washing-raw-chicken-won-t-clean-it-it-could-make-n1043706) that 61 percent of the group who got no food safety tips rinsed their raw chicken, and bacteria from the chicken turned up in nearly 30 percent of those people's salads.
 
+:::diagram chicken-splash-zone
+Rinsing doesn't make chicken safe. It splashes germs onto nearby food. Cooking to 165°F (74°C) is what works.
+:::
+
 The researchers didn't use dangerous germs. According to [NC State](https://news.ncsu.edu/2022/04/raw-chicken-and-food-safety/), the chicken was coated with "a harmless strain of bacteria" they could trace, and the cooks didn't know. Then the team swabbed the kitchen and tested the salads.
 
 NBC reported that investigators found contamination on sinks and counters even after people had cleaned them. The [CDC](https://www.cdc.gov/food-safety/foods/chicken.html) sums up one finding from the USDA study: "1 in 7 people who cleaned their sink after washing chicken still had germs in the sink."

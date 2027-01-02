@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 536" role="img" aria-labelledby="standby-power-costs-t standby-power-costs-d" font-weight="700" fill="#1E1716">
+<title id="standby-power-costs-t">What things cost when they sit on standby all year</title>
+<desc id="standby-power-costs-d">An empty phone charger draws 0.1 watt or less, about 16 cents a year, shown as a tiny bar. A cable box on standby draws about 15 watts, about 24 dollars and 49 cents a year, about 150 times as much, shown as a long bar. Check the things that wait for a remote or a voice, like cable and satellite boxes and game consoles. Standby is 5 to 10% of home energy use, according to the US Department of Energy. Costs use 18.64 cents per kilowatt-hour, the US average for October 2026.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">Plugged in, doing nothing, all year</text>
+<text x="40" y="104" font-size="22" text-anchor="start" font-weight="900">Empty phone charger: 0.1 watt or less</text>
+<rect x="40" y="122" width="8" height="56" rx="2" fill="#63BFB3" stroke="#1E1716" stroke-width="2"/>
+<text x="64" y="158" font-size="22" text-anchor="start" font-weight="800">about 16 cents a year</text>
+<text x="40" y="232" font-size="22" text-anchor="start" font-weight="900">Cable box on standby: about 15 watts</text>
+<rect x="40" y="250" width="640" height="56" rx="8" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="60" y="286" font-size="22" text-anchor="start" font-weight="900">about $24.49 a year: about 150 times as much</text>
+<text x="40" y="336" font-size="18" text-anchor="start" font-weight="600" fill="#5c4c45">Bar lengths not to scale; the real gap is even bigger.</text>
+<rect x="40" y="364" width="640" height="118" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="402" font-size="21" text-anchor="start" font-weight="900">Check the things that wait for a remote or a voice:</text>
+<text x="64" y="434" font-size="21" text-anchor="start" font-weight="700">cable and satellite boxes, game consoles.</text>
+<text x="64" y="464" font-size="21" text-anchor="start" font-weight="700">Standby is 5–10% of home energy use (US DOE).</text>
+<text x="40" y="516" font-size="18" text-anchor="start" font-weight="600" fill="#5c4c45">Using 18.64 cents per kWh, the US average for October 2026.</text>
+</svg>

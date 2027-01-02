@@ -51,6 +51,10 @@ So a dish that tastes right in a kitchen on the ground can taste flat at 35,000 
 
 The cabin air is thinner and much drier than the air on the ground, and both dull your senses. A plane's cabin isn't pressurized to sea level. US rules say cabins must provide a [cabin pressure altitude of not more than 8,000 feet](https://www.law.cornell.edu/cfr/text/14/25.841) in normal flight. The [CDC says](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/air-travel.html) cabins are typically kept at the equivalent of about 6,000 to 8,000 feet above sea level. That's like eating lunch on a mountain.
 
+:::diagram airplane-cabin-taste
+Low pressure, dry air and noise make salt and sugar taste weaker, so plane food tastes flat.
+:::
+
 The air is also very dry. The CDC says cabin air is usually 10 to 20% humidity, which "can cause dryness of the mucous membranes of the upper airway and eyes." The [Hong Kong Observatory](https://www.hko.gov.hk/en/education/weather/meteorology-basics/00503-why-does-food-taste-bland-on-airplanes.html) says cabin humidity at cruising altitude falls "to the region of 20 percent or below."
 
 Fraunhofer explains one way the low pressure works: it lowers the amount of oxygen in your blood, which makes your smell and taste receptors work less well. The researchers add that an unfamiliar cabin also changes how you perceive things, so it takes a stronger taste to notice it.

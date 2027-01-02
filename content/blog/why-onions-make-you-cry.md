@@ -38,6 +38,10 @@ And the way you cut changes how much of it reaches your face. Here's what's goin
 
 Cutting breaks open the onion's cells, and that lets chemicals that were kept apart mix and react. Onions take up sulfur from the soil they grow in, and store some of it in a sulfur compound. The [Royal Society of Chemistry explains](https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article) that damaged cells release "little biological bags filled with alliinase," an enzyme (a natural molecule that speeds up a reaction). Alliinase turns the sulfur compound into a sulfur-containing acid.
 
+:::diagram onion-tear-chain
+Two enzymes turn a sulfur compound into the gas that reaches your eyes. A sharp knife breaks fewer cells.
+:::
+
 Then a second enzyme, called lachrymatory-factor synthase, quickly turns that acid into a gas named syn-propanethial-S-oxide. "Lachrymatory" just means "tear-making." This gas is what gets into your eyes.
 
 ## Who figured out the second step?

@@ -68,13 +68,13 @@ One diagram per post, drawn only from what the post says, plus a 1200px PNG for 
 | 1 Body | cold-weather-runny-nose | Cold, dry air in; the nose warms and wets it; extra fluid drips | done |
 | 1 Body | mosquitoes-bite-some-people-more | How a mosquito finds you: breath from far, heat and smell up close | done |
 | 1 Body | five-second-rule-dropped-food | Wet vs. dry food, short vs. long contact | done |
-| 2 Food & home | should-you-wash-raw-chicken | Sink splash zone, and the 165°F (74°C) line | todo |
-| 2 Food & home | why-onions-make-you-cry | Cut, chemical reaction, gas, eyes; sharp vs. dull knife | todo |
-| 2 Food & home | best-before-date-is-food-still-safe | What each date label means | todo |
-| 2 Food & home | airplane-food-tastes-bland | The cabin: altitude, dry air, noise, and how much weaker salt and sugar taste | todo |
-| 2 Food & home | turn-down-heat-at-night-save-money | 24-hour thermostat schedule with the 8-hour setback | todo |
-| 2 Food & home | phone-charger-plugged-in-electricity | Small vs. big standby drains | todo |
-| 2 Food & home | smart-tv-tracking-setting | What the TV sees, where it goes, and the switch to turn off | todo |
+| 2 Food & home | should-you-wash-raw-chicken | Sink splash zone, and the 165°F (74°C) line | done |
+| 2 Food & home | why-onions-make-you-cry | Cut, chemical reaction, gas, eyes; sharp vs. dull knife | done |
+| 2 Food & home | best-before-date-is-food-still-safe | What each date label means | done |
+| 2 Food & home | airplane-food-tastes-bland | The cabin: altitude, dry air, noise, and how much weaker salt and sugar taste | done |
+| 2 Food & home | turn-down-heat-at-night-save-money | 24-hour thermostat schedule with the 8-hour setback | done |
+| 2 Food & home | phone-charger-plugged-in-electricity | Small vs. big standby drains | done |
+| 2 Food & home | smart-tv-tracking-setting | What the TV sees, where it goes, and the switch to turn off | done |
 | 3 Phones | find-my-phone-offline-turned-off | Lost phone's signal, nearby strangers' devices, the map | todo |
 | 3 Phones | phone-location-indoors-without-gps | GPS blocked indoors; Wi-Fi, Bluetooth and cell fill in | todo |
 | 3 Phones | google-maps-traffic-how-it-knows | Many phones' speeds become green, orange and red roads | todo |

@@ -40,6 +40,10 @@ Checking takes a minute, and turning it off doesn't change how the TV works.
 
 The feature is called automatic content recognition, or ACR. [The Markup](https://themarkup.org/privacy/2023/12/12/your-smart-tv-knows-what-youre-watching) describes it as "a Shazam-like service constantly running in the background while your TV is on." The TV grabs small samples of the picture and compares them to a huge database of shows, movies and ads, so it knows what's on the screen.
 
+:::diagram smart-tv-acr
+ACR samples what is on your screen, even from a cable box or console, and matches it. You can turn it off in settings.
+:::
+
 :::stat 7,200
 images an hour, about two every second, that some smart TVs can capture and identify, [according to The Markup](https://themarkup.org/privacy/2023/12/12/your-smart-tv-knows-what-youre-watching).
 :::

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" role="img" aria-labelledby="food-date-labels-t food-date-labels-d" font-weight="700" fill="#1E1716">
+<title id="food-date-labels-t">What food date labels mean in the US</title>
+<desc id="food-date-labels-d">Two labels. Best if Used By is about quality, not safety: look, smell and check how the food was stored. Use by on infant formula: follow it every time; it is the only date US law requires. Below: storage matters as much as the date. Keep the fridge at 40 degrees Fahrenheit, 4 Celsius, or below, and the freezer at 0 Fahrenheit, minus 18 Celsius, or below. Phrases like Sell By and Best By are up to the company.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">What the date on the package means</text>
+<rect x="40" y="80" width="310" height="200" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="60" y="100" width="270" height="56" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="195" y="136" font-size="22" text-anchor="middle" font-weight="900">Best if Used By</text>
+<text x="195" y="200" font-size="21" text-anchor="middle" font-weight="900">Quality, not safety.</text>
+<text x="195" y="232" font-size="19" text-anchor="middle" font-weight="700">Look, smell, check storage.</text>
+<rect x="370" y="80" width="310" height="200" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<rect x="390" y="100" width="270" height="56" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="525" y="136" font-size="20" text-anchor="middle" font-weight="900">Use by, on infant formula</text>
+<text x="525" y="200" font-size="21" text-anchor="middle" font-weight="900">Follow it every time.</text>
+<text x="525" y="232" font-size="19" text-anchor="middle" font-weight="700">The only date US law requires.</text>
+<text x="40" y="330" font-size="24" text-anchor="start" font-weight="900">Storage matters as much as the date</text>
+<rect x="40" y="350" width="310" height="100" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="195" y="390" font-size="22" text-anchor="middle" font-weight="900">Fridge</text>
+<text x="195" y="424" font-size="21" text-anchor="middle" font-weight="800">40°F (4°C) or below</text>
+<rect x="370" y="350" width="310" height="100" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="525" y="390" font-size="22" text-anchor="middle" font-weight="900">Freezer</text>
+<text x="525" y="424" font-size="21" text-anchor="middle" font-weight="800">0°F (-18°C) or below</text>
+<text x="40" y="490" font-size="19" text-anchor="start" font-weight="700">Sell By, Best By and other phrases are up to the company.</text>
+</svg>

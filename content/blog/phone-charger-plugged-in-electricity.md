@@ -80,6 +80,10 @@ Now run the same math for a box that draws 15 watts, the low end of the EIA's ra
 
 That one box costs about 150 times as much as the empty charger. Those figures are from 2014 and 2015, and newer models may draw less. But the lesson holds: the things that wait for a remote or a voice command are the ones worth checking.
 
+:::diagram standby-power-costs
+An empty charger costs pennies a year. Boxes that wait for a remote cost far more.
+:::
+
 ## How much of my bill is standby power?
 
 Usually somewhere between 5 and 10 percent. The US Department of Energy says standby power [accounts for "5 percent to 10 percent of residential energy use"](https://content.govdelivery.com/accounts/USEERE/bulletins/309dea2?reqfrom=share) and "could cost the average U.S. household as much as $100 per year." [Berkeley Lab gives the same range](https://standby.lbl.gov/node/7) for most developed countries, while noting that nobody knows the exact total.
