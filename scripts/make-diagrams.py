@@ -1087,3 +1087,298 @@ for i,(d,t,c) in enumerate(items):
     b.append(T(124,y+8,str(i+1),22,'end',900))
 svg('path-act-refund-hold',720,96+(len(items)-1)*92+58,'How the PATH Act hold works for an EITC or ACTC refund',
  'A timeline in six steps. 1: the filing season opens; the IRS has not announced the 2027 date. 2, you file online and choose direct deposit. 3, the hold: the IRS cannot send the whole refund yet. 4, February 15: the earliest date the law allows the refund. 5, late February: check Where\'s My Refund for your date. 6, your bank may need time, and weekends and holidays add days.','\n'.join(b))
+
+# groundhog-phil-scorecard
+b=[T(40,44,"Phil's forecasts vs. real US temperatures",25,weight=900)]
+b.append(T(40,74,'NOAA scorecard, 2016 to 2025',19,weight=700,fill=GREY))
+data=[(2016,0,1),(2017,1,0),(2018,1,0),(2019,0,0),(2020,0,1),(2021,1,0),(2022,1,0),(2023,1,0),(2024,0,1),(2025,1,0)]
+tw,th,gap=116,150,15
+for i,(yr,sh,ok) in enumerate(data):
+    r,c=divmod(i,5); x=40+c*(tw+gap); y=100+r*(th+20)
+    b.append(box(x,y,tw,th,TEAL if ok else WHITE,rx=14))
+    b.append(T(x+tw/2,y+36,str(yr),24,'middle',900))
+    if sh: b.append(T(x+tw/2,y+86,'Shadow',19,'middle',800))
+    else: b.append(T(x+tw/2,y+72,'No',19,'middle',800)); b.append(T(x+tw/2,y+96,'shadow',19,'middle',800))
+    b.append(T(x+tw/2,y+134,'RIGHT' if ok else 'wrong',21 if ok else 20,'middle',900 if ok else 700))
+ly=100+2*(th+20)+14
+b.append(T(40,ly+16,'Shadow = six more weeks of winter.',20,weight=800))
+b.append(T(40,ly+46,'No shadow = early spring.',20,weight=800))
+b.append(box(40,ly+72,640,70,Y))
+b.append(T(360,ly+117,'Right in 3 of 10 years: 30%',26,'middle',900))
+svg('groundhog-phil-scorecard',720,ly+170,"Punxsutawney Phil's forecasts vs. real US temperatures, 2016 to 2025",
+ "Ten tiles, one for each year from 2016 to 2025, from NOAA's scorecard. Phil saw his shadow, meaning six more weeks of winter, in 2017, 2018, 2021, 2022, 2023 and 2025, and was wrong every time. He did not see his shadow, meaning an early spring, in 2016, 2019, 2020 and 2024. He was right in 2016, 2020 and 2024, and wrong in 2019. In total he was right in 3 of 10 years, or 30 percent.",'\n'.join(b))
+
+# bear-hibernation-waste
+b=[T(40,44,'Where the waste goes in a hibernating bear',25,weight=900)]
+b.append(T(40,74,'For months, no eating, drinking, peeing or pooping',19,weight=700,fill=GREY))
+# left: urine
+b.append(box(40,100,310,330,TEAL))
+b.append(T(195,140,'Pee: recycled',24,'middle',900))
+b.append(box(70,164,250,56,WHITE,rx=12)); b.append(T(195,200,'Urea (in urine)',20,'middle',800))
+b.append(arrow(195,222,195,262,4))
+b.append(box(70,264,250,56,WHITE,rx=12)); b.append(T(195,300,'Kidneys nearly stop',20,'middle',800))
+b.append(arrow(195,322,195,352,4))
+b.append(box(70,354,250,60,Y,rx=12)); b.append(T(195,380,'Turned into protein',20,'middle',900)); b.append(T(195,404,'for muscles and organs',18,'middle',700))
+# right: feces
+b.append(box(370,100,310,330,PINK))
+b.append(T(525,140,'Poop: stored as a plug',24,'middle',900))
+b.append(f'<rect x="420" y="160" width="210" height="48" rx="24" fill="#8a6a55" stroke="{INK}" stroke-width="3"/>')
+b.append(T(525,232,'Fecal plug, in the lower gut',18,'middle',800))
+items=['Cells shed by the gut','Hairs from grooming','Bits of plants','Pieces of foot pads']
+for i,t in enumerate(items):
+    y=274+i*40
+    b.append(f'<circle cx="398" cy="{y-6}" r="7" fill="{INK}"/>'); b.append(T(414,y,t,19,weight=800))
+# bottom
+b.append(box(40,450,640,96,CREAM))
+b.append(T(360,488,'Water and food come from stored fat.',21,'middle',900))
+b.append(T(360,522,'Some bears in very long dens go near the entrance.',19,'middle',700))
+svg('bear-hibernation-waste',720,566,'Where the waste goes in a hibernating bear',
+ "Two panels. Left, pee: urea, a major part of urine, is not passed. The kidneys nearly stop, and the urea is turned into protein for muscles and organs. Right, poop: waste is stored as a dry fecal plug in the lower gut, made of cells shed by the gut, hairs from grooming, bits of plants from raking and pieces of foot pads. Below: water and food come from stored fat, and some bears in very long dens go near the den entrance.",'\n'.join(b))
+
+# bird-leg-heat-swap
+b=[T(40,44,"How a bird's legs keep the heat in",25,weight=900)]
+b.append(T(40,74,'Countercurrent heat exchange',19,weight=700,fill=GREY))
+# body
+b.append(f'<ellipse cx="190" cy="180" rx="120" ry="72" fill="{Y}" stroke="{INK}" stroke-width="4"/>')
+b.append(T(190,172,'Body',24,'middle',900)); b.append(T(190,202,'about 104°F',21,'middle',800))
+# two vessels down the leg
+ax,vx,top,bot=172,208,250,520
+b.append(f'<line x1="{ax}" y1="{top}" x2="{ax}" y2="{bot}" stroke="{RED}" stroke-width="14" stroke-linecap="round"/>')
+b.append(f'<line x1="{vx}" y1="{top}" x2="{vx}" y2="{bot}" stroke="{TEAL}" stroke-width="14" stroke-linecap="round"/>')
+b.append(f'<line x1="{ax}" y1="{top}" x2="{ax}" y2="{bot}" stroke="{INK}" stroke-width="2"/>')
+b.append(f'<line x1="{vx}" y1="{top}" x2="{vx}" y2="{bot}" stroke="{INK}" stroke-width="2"/>')
+b.append(arrow(140,300,140,380,4)); b.append(arrow(240,460,240,380,4))
+# heat arrows between vessels
+for y in (300,360,420,480):
+    b.append(f'<path d="M{ax+9},{y} h18" stroke="{INK}" stroke-width="3"/><path d="M{vx-8},{y} l-9,-6 v12 z" fill="{INK}"/>')
+# foot
+b.append(f'<path d="M190,530 L110,590 M190,530 L190,600 M190,530 L270,590" stroke="{INK}" stroke-width="10" stroke-linecap="round" fill="none"/>')
+b.append(f'<rect x="60" y="604" width="260" height="22" rx="8" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(190,660,'Ice',22,'middle',900))
+# labels right
+b.append(box(340,250,340,80,WHITE,rx=14)); b.append(T(360,284,'Warm blood goes down',21,weight=900)); b.append(T(360,312,'to the feet',19,weight=700))
+b.append(box(340,350,340,80,Y,rx=14)); b.append(T(360,384,'Heat moves across',21,weight=900)); b.append(T(360,412,'into the returning blood',19,weight=700))
+b.append(box(340,450,340,80,TEAL,rx=14)); b.append(T(360,484,'Cold blood comes back',21,weight=900)); b.append(T(360,512,'and gets warmed',19,weight=700))
+b.append(box(340,550,340,80,CREAM,rx=14)); b.append(T(360,584,'Feet: just above',21,weight=900)); b.append(T(360,612,'freezing',21,weight=900))
+svg('bird-leg-heat-swap',720,690,"How a bird's legs keep the heat in",
+ "A duck or gull's body at about 104 degrees Fahrenheit, with two blood vessels running side by side down its leg to a foot standing on ice. Warm blood goes down to the feet in one. Cold blood comes back up in the other. Small arrows show heat moving across from the warm vessel into the returning blood, so the blood coming back gets warmed and the heat stays in the body. The feet stay just above freezing.",'\n'.join(b))
+
+# frozen-pipe-pressure-plug
+b=[T(40,44,"Why a frozen pipe bursts where there's no ice",26,weight=900)]
+def pipe_row(yc,right_fill):
+    o=[f'<rect x="40" y="{yc-30}" width="560" height="60" fill="{TEAL}" stroke="{INK}" stroke-width="4"/>']
+    o.append(f'<rect x="240" y="{yc-30}" width="360" height="60" fill="{right_fill}" stroke="{INK}" stroke-width="4"/>')
+    o.append(f'<rect x="140" y="{yc-30}" width="100" height="60" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>')
+    for x in (148,162,206,220): o.append(f'<line x1="{x}" y1="{yc+22}" x2="{x+12}" y2="{yc-22}" stroke="{TEAL}" stroke-width="3"/>')
+    o.append(T(190,yc+8,'Ice',22,'middle',900))
+    o.append(arrow(56,yc,120,yc,4))
+    o.append(f'<rect x="600" y="{yc-40}" width="44" height="80" rx="8" fill="{Y}" stroke="{INK}" stroke-width="4"/>')
+    o.append(f'<rect x="608" y="{yc-60}" width="28" height="20" rx="4" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+    return o
+# 1. closed faucet
+b.append(T(40,90,'Faucet closed',24,weight=900))
+yc=200
+b+=pipe_row(yc,PINK)
+bx,by=430,yc-30
+pts=[(round(x*.75),round(y*.75)) for x,y in [(0,-34),(9,-12),(30,-22),(16,0),(34,14),(8,8),(0,30),(-8,8),(-34,14),(-16,0),(-30,-22),(-9,-12)]]
+b.append('<path d="M'+' L'.join(f'{bx+x},{by+y}' for x,y in pts)+f' z" fill="{RED}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(400,122,"Bursts here, where there's almost no ice",21,'middle',900))
+b.append(T(400,262,'Trapped water: pressure climbs',20,'middle',800))
+b.append(T(400,288,'from 40-50 psi to over 4,000 psi',20,'middle',800))
+b.append(T(680,262,'Closed',20,'end',800)); b.append(T(680,288,'faucet',20,'end',800))
+b.append(f'<line x1="40" y1="322" x2="680" y2="322" stroke="{INK}" stroke-width="2" stroke-dasharray="4 8"/>')
+# 2. dripping faucet
+b.append(T(40,372,'Faucet dripping',24,weight=900))
+yc=456
+b+=pipe_row(yc,TEAL)
+b.append(f'<rect x="644" y="{yc-12}" width="28" height="24" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<rect x="650" y="{yc+12}" width="16" height="22" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+b.append(drop(658,yc+58)); b.append(drop(658,yc+92))
+b.append(T(40,530,'The water has somewhere to go.',21,weight=800))
+b.append(T(40,560,"Pressure can't build, so the pipe doesn't burst.",21,weight=800))
+svg('frozen-pipe-pressure-plug',720,590,"Why a frozen pipe bursts where there's no ice",
+ "Two pipes, each with a plug of ice partway along. Top: the faucet at the end is closed. The water trapped between the ice and the closed faucet has nowhere to go, and its pressure climbs from 40 to 50 psi to over 4,000 psi. The pipe bursts in that stretch, where there's almost no ice. Bottom: the faucet is dripping. The water has somewhere to go, so pressure can't build and the pipe doesn't burst.",'\n'.join(b))
+
+# smoke-alarm-night-chirp
+b=[T(40,44,'Why the chirp starts in the middle of the night',26,weight=900)]
+X0,X1=80,660
+def hx(h): return X0+(X1-X0)*h/10      # h = hours after 10 p.m.
+b.append(f'<rect x="{hx(4)}" y="70" width="{hx(8)-hx(4)}" height="384" fill="{CREAM}" stroke="{INK}" stroke-width="2" stroke-dasharray="6 6"/>')
+b.append(T((hx(4)+hx(8))/2,104,'Coolest:',21,'middle',900))
+b.append(T((hx(4)+hx(8))/2,130,'2 a.m. to 6 a.m.',21,'middle',900))
+def curve(y0,ymin,y1,col,c1=2.6,c2=3.6):
+    d=f'M{X0},{y0} C {hx(c1)},{y0} {hx(c2)},{ymin} {hx(6)},{ymin} C {hx(8.4)},{ymin} {hx(9.2)},{y1+6} {X1},{y1}'
+    return (f'<path d="{d}" fill="none" stroke="{col}" stroke-width="10" stroke-linecap="round"/>'
+            f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="2.5" stroke-linecap="round"/>')
+b.append(T(X0,164,'House temperature',20,weight=800))
+b.append(curve(186,262,196,TEAL))
+b.append(T(X0,300,"Weak battery's power",20,weight=800))
+b.append(curve(322,404,332,PINK,3.4,4.0))
+b.append(f'<line x1="{X0}" y1="384" x2="{X1}" y2="384" stroke="{INK}" stroke-width="3" stroke-dasharray="10 7"/>')
+b.append(T(X0,412,'Chirp line',20,weight=800))
+b.append(T(hx(6),436,'Chirp!',21,'middle',900))
+b.append(f'<line x1="{X0}" y1="454" x2="{X1}" y2="454" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+for h,lab in [(0,'10 p.m.'),(4,'2 a.m.'),(8,'6 a.m.'),(10,'8 a.m.')]:
+    b.append(f'<line x1="{hx(h)}" y1="444" x2="{hx(h)}" y2="464" stroke="{INK}" stroke-width="4"/>')
+    b.append(T(hx(h),492,lab,20,'middle',800))
+b.append(T(40,536,"Cold raises the battery's resistance, so its",21,weight=800))
+b.append(T(40,564,'voltage drops and the alarm chirps.',21,weight=800))
+b.append(T(40,596,'Not to scale.',18,weight=600,fill=GREY))
+svg('smoke-alarm-night-chirp',720,614,'Why a smoke alarm chirps in the middle of the night',
+ "A timeline of one night, from 10 p.m. to 8 a.m., with the coolest hours, 2 a.m. to 6 a.m., shaded. The house temperature line dips during those hours. Below it, the line for a weak battery's power dips at the same time and falls under a dashed chirp line, where the alarm chirps. Cold raises the battery's resistance, so its voltage drops and the alarm chirps. Not to scale.",'\n'.join(b))
+
+# tire-pressure-cold-light
+b=[T(40,44,'How a cold night can turn on the tire light',26,weight=900)]
+for i,(c,l1,l2) in enumerate([(WHITE,'70°F day','31 psi'),(TEAL,'20°F morning','about 26 psi'),(Y,'Tire light','comes on')]):
+    x=40+i*226
+    b.append(box(x,76,188,120,c)); b.append(T(x+94,128,l1,22,'middle',900)); b.append(T(x+94,162,l2,22,'middle',800))
+    if i<2: b.append(arrow(x+192,136,x+222,136,4))
+b.append(T(40,240,'About 1 psi lower for every 10°F colder',21,weight=800))
+def px(p): return 80+(p-20)*28
+yb=350
+b.append(f'<rect x="{px(20)}" y="{yb-22}" width="{px(40)-px(20)}" height="44" rx="10" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<rect x="{px(20)}" y="{yb-22}" width="{px(26.25)-px(20)}" height="44" rx="10" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+b.append(T((px(20)+px(26.25))/2,yb-38,'Light on',20,'middle',900))
+b.append(f'<line x1="{px(26.25)}" y1="{yb-30}" x2="{px(26.25)}" y2="{yb+30}" stroke="{INK}" stroke-width="3" stroke-dasharray="6 5"/>')
+b.append(f'<line x1="{px(35)}" y1="{yb-30}" x2="{px(35)}" y2="{yb+30}" stroke="{INK}" stroke-width="4"/>')
+b.append(T(px(35),yb-38,'Door sticker: 35 psi',20,'middle',900))
+for p_,fill,lab in [(31,WHITE,'Before: 31'),(26,TEAL,'After: 26')]:
+    b.append(f'<circle cx="{px(p_)}" cy="{yb}" r="11" fill="{fill}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(px(p_),yb+58,lab,20,'middle',800))
+b.append(T(40,458,'Dashed line: 25% below the door sticker,',21,weight=800))
+b.append(T(40,486,'about 26 psi. The light must come on here.',21,weight=800))
+b.append(T(40,520,'Example numbers. Not to scale.',18,weight=600,fill=GREY))
+svg('tire-pressure-cold-light',720,540,'How a cold night can turn on the tire pressure light',
+ 'Three steps: on a 70°F day a tire has 31 psi. On a 20°F morning it has about 26 psi. The tire light comes on. Tire pressure drops about 1 psi for every 10°F colder. Below, a pressure scale shows the door sticker pressure of 35 psi and a dashed warning line 25% below it, at about 26 psi. The tire moved from 31 psi before to 26 psi after, into the zone where the light is on. Example numbers, not to scale.','\n'.join(b))
+
+# deicing-two-steps
+b=[T(40,44,'Two sprays before a winter takeoff',28,weight=900)]
+rows=[(80,Y,'1','Orange: Type I fluid','Sprayed hot, at least 60°C (140°F)','Washes off ice, snow and frost'),
+      (272,TEAL,'2','Green: Type IV fluid','A thick coat, usually sprayed cold','Stops new ice from forming')]
+for y,c,n,a,s1,s2 in rows:
+    b.append(box(40,y,640,152,c)); b.append(num(92,y+76,n,WHITE))
+    b.append(T(140,y+50,a,26,weight=900)); b.append(T(140,y+88,s1,21,weight=800)); b.append(T(140,y+122,s2,21,weight=800))
+b.append(arrow(360,236,360,268,4))
+# holdover clock
+y=466
+b.append(box(40,y,640,136,CREAM))
+cx,cy=104,y+68
+b.append(f'<circle cx="{cx}" cy="{cy}" r="40" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>')
+b.append(f'<line x1="{cx}" y1="{cy}" x2="{cx}" y2="{cy-28}" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>')
+b.append(f'<line x1="{cx}" y1="{cy}" x2="{cx+20}" y2="{cy+8}" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>')
+b.append(f'<circle cx="{cx}" cy="{cy}" r="5" fill="{INK}"/>')
+b.append(T(170,y+44,'Holdover time: the clock starts',22,weight=900))
+b.append(T(170,y+74,'when step 2 starts.',22,weight=900))
+b.append(T(170,y+108,'Runs out? Check the wings or spray again.',20,weight=800))
+b.append(T(40,y+172,'On takeoff, the green coat flows off the wings.',21,weight=800))
+svg('deicing-two-steps',720,y+196,'Two sprays before a winter takeoff',
+ 'Step 1: orange Type I fluid, sprayed hot, at least 60 degrees Celsius, 140 Fahrenheit, washes off ice, snow and frost. Step 2: green Type IV fluid, a thick coat usually sprayed cold, stops new ice from forming. Holdover time: the clock starts when step 2 starts. If it runs out, the wings must be checked or the plane sprayed again. On takeoff, the green coat flows off the wings.','\n'.join(b))
+
+# refund-decision-tree
+b=[T(40,44,'Canceled flight: do you get your money back?',26,weight=900)]
+b.append(box(40,74,640,96,WHITE))
+b.append(T(360,112,'The airline canceled your flight,',22,'middle',900))
+b.append(T(360,144,'or changed it a lot. Weather counts too.',22,'middle',900))
+b.append(arrow(360,172,360,212,4))
+b.append(box(40,214,640,70,CREAM))
+b.append(T(360,258,'Did you accept a new flight or a voucher?',22,'middle',900))
+b.append(arrow(250,286,190,334,4)); b.append(arrow(470,286,530,334,4))
+b.append(T(196,306,'No',22,'end',900)); b.append(T(524,306,'Yes',22,'start',900))
+b.append(box(40,338,310,150,TEAL))
+for i,t in enumerate(['Cash refund','7 business days (credit card)','20 days (other payments)']):
+    b.append(T(195,378+i*40,t,26 if i==0 else 20,'middle',900 if i==0 else 800))
+b.append(box(370,338,310,150,PINK))
+for i,t in enumerate(['No cash refund','You travel on the new','flight or use the voucher']):
+    b.append(T(525,378+i*40,t,26 if i==0 else 20,'middle',900 if i==0 else 800))
+b.append(T(40,534,'"Changed a lot" includes:',21,weight=900))
+for i,t in enumerate(['3+ hours earlier or later (domestic), 6+ hours (international)','A different airport, more connections or a lower class']):
+    b.append(T(40,566+i*30,t,19,weight=700))
+svg('refund-decision-tree',720,616,'Canceled flight: do you get your money back?',
+ 'A decision tree. Start: the airline canceled your flight or changed it a lot, and weather counts too. Did you accept a new flight or a voucher? If no: cash refund, within 7 business days for a credit card or 20 days for other payments. If yes: no cash refund, you travel on the new flight or use the voucher. Changed a lot includes leaving or arriving 3 or more hours earlier or later on a domestic trip, 6 or more hours on an international trip, a different airport, more connections or a lower class of service.','\n'.join(b))
+
+# teen-sleep-clock
+b=[T(40,44,"Why teens can't fall asleep early",28,weight=900)]
+steps=[('At puberty, melatonin comes later','The sleep hormone is released and peaks later.',WHITE),
+ ('Teens feel sleepy later at night','Evening light and screens push it later still.',PINK),
+ ('The school bell stays early','So teens get less sleep than they need.',Y)]
+y0,h,gap=72,96,26
+for i,(a,s_,c) in enumerate(steps):
+    y=y0+i*(h+gap)
+    b.append(box(40,y,640,h,c)); b.append(num(84,y+h/2,i+1,WHITE))
+    b.append(T(124,y+40,a,23,weight=900)); b.append(T(124,y+72,s_,20,weight=700))
+    if i<len(steps)-1: b.append(arrow(360,y+h+2,360,y+h+gap-2,3))
+y=y0+3*(h+gap)+6
+b.append(box(40,y,310,124,TEAL)); b.append(box(370,y,310,124,CREAM))
+b.append(T(195,y+40,'Teens 13 to 18 need',20,'middle',800)); b.append(T(195,y+78,'8 to 10 hours',28,'middle',900)); b.append(T(195,y+108,'CDC',18,'middle',700))
+b.append(T(525,y+40,'Middle and high school start',20,'middle',800)); b.append(T(525,y+78,'8:30 a.m. or later',28,'middle',900)); b.append(T(525,y+108,'AAP, 2014',18,'middle',700))
+svg('teen-sleep-clock',720,y+150,"Why teens can't fall asleep early",
+ 'Three steps. One: at puberty, melatonin comes later; the sleep hormone is released and peaks later. Two: teens feel sleepy later at night, and evening light and screens push it later still. Three: the school bell stays early, so teens get less sleep than they need. Below: the CDC says teens 13 to 18 need 8 to 10 hours. The American Academy of Pediatrics said in 2014 that middle and high schools should start at 8:30 a.m. or later.','\n'.join(b))
+
+# alcohol-cooking-retention
+b=[T(40,44,'How much alcohol stays in the food',28,weight=900)]
+b.append(T(40,74,'USDA Table of Nutrient Retention Factors',19,weight=700,fill=GREY))
+rows=[('Added to boiling liquid, off the heat',85,PINK),('Flamed',75,PINK),('No heat, overnight',70,PINK),
+ ('Baked 25 min, not stirred in',45,Y),('Stirred in, 15 min',40,TEAL),('30 min',35,TEAL),('1 hour',25,TEAL),
+ ('1.5 hours',20,TEAL),('2 hours',10,TEAL),('2.5 hours',5,TEAL)]
+x0,bw,y0,h,gap=40,440,124,28,32
+for i,(lab,v,c) in enumerate(rows):
+    y=y0+i*(h+gap)
+    b.append(T(x0,y-9,lab,19,weight=800))
+    b.append(f'<rect x="{x0}" y="{y}" width="{bw}" height="{h}" rx="8" fill="{WHITE}" stroke="{INK}" stroke-width="2"/>')
+    b.append(f'<rect x="{x0}" y="{y}" width="{bw*v/100:.1f}" height="{h}" rx="8" fill="{c}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(x0+bw+16,y+22,f'{v}%',22,weight=900))
+yl=y0+len(rows)*(h+gap)
+b.append(f'<line x1="560" y1="{y0+4*(h+gap)-26}" x2="560" y2="{yl-gap+2}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(576,y0+6*(h+gap)+6,'Baked or',19,weight=800)); b.append(T(576,y0+6*(h+gap)+30,'simmered,',19,weight=800)); b.append(T(576,y0+6*(h+gap)+54,'stirred in',19,weight=800))
+b.append(T(40,yl+16,'Even after 2.5 hours, 5% was still there.',21,weight=900))
+svg('alcohol-cooking-retention',720,yl+40,'How much alcohol stays in food after cooking',
+ 'A bar chart from the USDA Table of Nutrient Retention Factors showing the share of alcohol that stays in food. Added to a boiling liquid and then taken off the heat: 85 percent. Flamed: 75 percent. No heat, stored overnight: 70 percent. Baked 25 minutes, not stirred in: 45 percent. Baked or simmered with the alcohol stirred in: 40 percent after 15 minutes, 35 percent after 30 minutes, 25 percent after 1 hour, 20 percent after 1.5 hours, 10 percent after 2 hours and 5 percent after 2.5 hours. Even after 2.5 hours, 5 percent was still there.','\n'.join(b))
+
+# eggs-us-vs-eu
+b=[T(40,44,'Two ways to handle eggs',28,weight=900)]
+def egg(cx,cy,coat):
+    o=''
+    if coat: o+=f'<ellipse cx="{cx}" cy="{cy}" rx="54" ry="70" fill="none" stroke="{TEAL}" stroke-width="12"/>'
+    o+=f'<ellipse cx="{cx}" cy="{cy}" rx="46" ry="62" fill="{CREAM}" stroke="{INK}" stroke-width="4"/>'
+    if coat: o+=f'<ellipse cx="{cx}" cy="{cy}" rx="56" ry="72" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="4 7"/>'
+    return o
+cols=[(190,'United States',False,'Washed and sanitized',('Natural coating','(cuticle) comes off'),('Kept at 45°F or below','from 36 hours after laying'),('Keep in the fridge','at home, 40°F or below'),WHITE),
+      (530,'European Union',True,'Class A: not washed',('Natural coating','(cuticle) stays on'),('Not chilled below','5°C (41°F) before sale'),('Pack advises: keep','chilled after buying'),CREAM)]
+for cx,head,coat,l1,l2,l3,l4,bg in cols:
+    b.append(box(cx-160,70,320,520,bg,18))
+    b.append(T(cx,110,head,26,'middle',900))
+    b.append(egg(cx,206,coat))
+    b.append(T(cx,320,l1,21,'middle',900))
+    b.append(T(cx,366,l2[0],20,'middle',800)); b.append(T(cx,392,l2[1],20,'middle',800))
+    b.append(T(cx,442,l3[0],20,'middle',800)); b.append(T(cx,468,l3[1],20,'middle',800))
+    b.append(f'<rect x="{cx-140}" y="{494}" width="280" height="76" rx="12" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(cx,526,l4[0],20,'middle',900)); b.append(T(cx,554,l4[1],20,'middle',800))
+b.append(T(612,152,'Cuticle',19,weight=800))
+b.append(f'<line x1="608" y1="160" x2="584" y2="176" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>')
+b.append(T(360,630,'Either way: once eggs are cold, keep them cold.',21,'middle',900))
+svg('eggs-us-vs-eu',720,656,'How the US and the EU handle eggs',
+ 'Two columns. United States: eggs are washed and sanitized, so the natural coating, the cuticle, comes off. They are kept at 45 degrees Fahrenheit or below from 36 hours after laying. At home, keep them in the fridge at 40 degrees or below. European Union: Class A eggs are not washed, so the cuticle stays on, drawn as a teal ring around the egg. They are not chilled below 5 degrees Celsius, 41 Fahrenheit, before sale, and the pack advises keeping them chilled after buying. Either way, once eggs are cold, keep them cold.','\n'.join(b))
+
+# heart-symbol-timeline
+b=[T(40,44,"The heart shape's story, as far as we know",26,weight=900)]
+def hrt(cx,cy,s,fill):
+    return (f'<path d="M{cx},{cy+22*s} C {cx-34*s},{cy} {cx-30*s},{cy-24*s} {cx-14*s},{cy-24*s} '
+            f'C {cx-5*s},{cy-24*s} {cx},{cy-16*s} {cx},{cy-10*s} C {cx},{cy-16*s} {cx+5*s},{cy-24*s} {cx+14*s},{cy-24*s} '
+            f'C {cx+30*s},{cy-24*s} {cx+34*s},{cy} {cx},{cy+22*s} z" fill="{fill}" stroke="{INK}" stroke-width="3"/>')
+ev=[('510-490 BC','Cyrene coin shows a silphium','seed, heart-shaped',TEAL),
+    ('1200s','Roman de la poire: a heart','is given in a love poem',WHITE),
+    ('1344','First known heart icon','with two lobes and a point',PINK),
+    ('1400s','Hearts spread: coats of arms,','playing cards, combs',WHITE),
+    ('Late 1700s','First commercial valentines','appear in England',PINK),
+    ('1999','First emoji for phones:','5 of 176 are about the heart',Y)]
+x=170; y0,step=100,96
+b.append(f'<line x1="{x}" y1="{y0}" x2="{x}" y2="{y0+step*(len(ev)-1)}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+for i,(d,a,c,f) in enumerate(ev):
+    y=y0+i*step
+    b.append(hrt(x,y,1,f))
+    b.append(T(x-42,y+8,d,19,'end',900))
+    b.append(T(x+46,y-4,a,21,weight=900)); b.append(T(x+46,y+22,c,20,weight=700))
+yl=y0+step*(len(ev)-1)+78
+b.append(T(40,yl,'Where the shape came from is still a theory.',21,weight=900))
+svg('heart-symbol-timeline',720,yl+24,'Key dates in the story of the heart shape',
+ 'A timeline of six small hearts. 510 to 490 BC: a coin from Cyrene shows a heart-shaped silphium seed. The 1200s: in the French love poem Roman de la poire, a heart is given. 1344: the first known heart icon with two lobes and a point. The 1400s: hearts spread onto coats of arms, playing cards and combs. The late 1700s: the first commercial valentines appear in England. 1999: the first emoji made for phones, where 5 of 176 symbols are about the heart. Where the shape came from is still a theory.','\n'.join(b))
