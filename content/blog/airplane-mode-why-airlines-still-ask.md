@@ -4,6 +4,10 @@ seoTitle: "Why do you need airplane mode on a plane?"
 description: A phone won't bring down a plane. In the US, airplane mode is mostly about a federal ban that protects cell networks on the ground, plus caution about radio noise in the cockpit.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
+  - travel
+  - myths
 boxTitle: Before your next flight
 forParents:
   - "Turn on airplane mode before takeoff. Leave it on until the crew says otherwise."

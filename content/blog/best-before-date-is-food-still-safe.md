@@ -4,6 +4,10 @@ seoTitle: "Is food bad after the best by date?"
 description: In the US, the date on most packaged food is about quality, not safety, and federal law only requires one on infant formula. Check how the food was stored and whether it has changed before you throw it out.
 published: 2027-01-02
 topic: Money
+tags:
+  - food
+  - money
+  - myths
 boxTitle: Before you throw it out
 forParents:
   - Treat a "Best if Used By" date as a quality date. The FDA says food may still be eaten after it.

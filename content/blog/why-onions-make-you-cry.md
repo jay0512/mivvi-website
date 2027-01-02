@@ -4,6 +4,9 @@ seoTitle: "Why onions make you cry and how to stop it"
 description: Cutting an onion breaks its cells and sets off a two-enzyme reaction that makes an eye-stinging gas. A sharp knife, slow cuts and goggles have the best evidence.
 published: 2027-01-02
 topic: Home
+tags:
+  - food
+  - science
 boxTitle: Before you chop the next onion
 forParents:
   - Use a sharp knife. In a Cornell study, blunt blades threw out up to 40 times more droplets.

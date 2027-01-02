@@ -502,3 +502,42 @@ html:has(.steps) { scroll-padding-top: 90px; }
 .prompt-status { font-weight: 600; min-height: 1.4em; }
 .prompt-status:empty { display: none; }
 @media print { .prompt .btn, .prompt-status { display: none !important; } .prompt { box-shadow: none; } }
+
+/* ---------- Blog list: hero, tag filters, search ---------- */
+.blog-head { display: grid; grid-template-columns: 1fr auto; gap: clamp(24px, 4vw, 56px); align-items: center; }
+.blog-head .topic-head h1 { max-width: none; }
+.blog-head .lede { max-width: 40ch; }
+.blog-count { font-weight: 800; font-size: 1.05rem; }
+.blog-cast { display: flex; align-items: flex-end; gap: 8px; }
+.blog-cast svg { display: block; height: auto; }
+.blog-cast-a svg { width: clamp(120px, 14vw, 180px); transform: rotate(-6deg); }
+.blog-cast-b svg { width: clamp(100px, 11vw, 150px); transform: rotate(5deg) translateY(8px); }
+.blog-list { padding-block: clamp(32px, 5vw, 56px) clamp(56px, 8vw, 96px); }
+.blog-tools { display: grid; gap: 16px; margin-bottom: 28px; }
+.blog-search input {
+  width: 100%; max-width: 34rem; min-height: 52px; padding: .5em 1em; font: inherit; font-size: 1.05rem;
+  border: var(--line); border-radius: 999px; background: var(--white); box-shadow: var(--pop-sm);
+}
+.blog-search input:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.blog-tags { margin: 0; gap: 8px; }
+.blog-tags .chip-btn { min-height: 40px; padding: .3em .9em; font-size: .95rem; }
+.chip-n { font-weight: 600; opacity: .7; margin-left: .15em; }
+.chip-btn[aria-pressed="true"] .chip-n { opacity: .85; }
+.blog-status { font-weight: 700; min-height: 1.5em; margin: 0; }
+.blog-empty { font-weight: 700; font-size: 1.1rem; }
+.card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.card-meta { gap: 10px; align-items: flex-start; }
+.card-meta > span:last-child { white-space: nowrap; padding-top: .25em; }
+.post-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+@media (max-width: 700px) {
+  .blog-head { grid-template-columns: 1fr; }
+  .blog-cast { display: none; }
+  /* One row you swipe sideways, so the posts start near the top of the screen. */
+  .blog-tags {
+    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
+    margin-inline: calc(var(--gutter) * -1); padding: 4px var(--gutter) 8px;
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+  .blog-tags::-webkit-scrollbar { display: none; }
+  .blog-tags .chip-btn { flex: none; }
+}

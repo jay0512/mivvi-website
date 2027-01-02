@@ -120,7 +120,7 @@ test('markdown copy tolerates stray spaces around prompt markers', async () => {
   const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
   cpSync('tests/fixtures/content', content, { recursive: true });
   const fs = await import('node:fs');
-  fs.writeFileSync(join(content, 'blog/loose-prompt.md'), ['---','title: Loose prompt','description: A prompt with stray spaces.','published: 2026-01-01','topic: AI','---','Intro.','',':::prompt ','Say hello.','::: ','',':::tip','Keep this tip.',':::',''].join('\n'));
+  fs.writeFileSync(join(content, 'blog/loose-prompt.md'), ['---','title: Loose prompt','description: A prompt with stray spaces.','published: 2026-01-01','topic: AI','tags:','  - tech','---','Intro.','',':::prompt ','Say hello.','::: ','',':::tip','Keep this tip.',':::',''].join('\n'));
   execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' });
   const md = fs.readFileSync(join(out, 'blog/loose-prompt.md'), 'utf8');
   assert.ok(md.includes('```text\nSay hello.\n```'), md);
@@ -132,7 +132,7 @@ test('checklist box heading can be set per post, default stays "For your parents
   const fs = await import('node:fs');
   const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
   fs.cpSync('tests/fixtures/content', content, { recursive: true });
-  fs.writeFileSync(join(content, 'blog/own-box.md'), ['---','title: Own box','description: A post with its own box title.','published: 2026-01-01','topic: AI','boxTitle: Before you fill up','forParents:','  - Look for the sign.','---','Intro.',''].join('\n'));
+  fs.writeFileSync(join(content, 'blog/own-box.md'), ['---','title: Own box','description: A post with its own box title.','published: 2026-01-01','topic: AI','tags:','  - tech','boxTitle: Before you fill up','forParents:','  - Look for the sign.','---','Intro.',''].join('\n'));
   execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' });
   const h = fs.readFileSync(join(out, 'blog/own-box/index.html'), 'utf8');
   assert.ok(h.includes('<h2 id="fp-title">Before you fill up</h2>'), 'html heading');
@@ -419,4 +419,35 @@ test('watch player: closing returns focus to the tile you tapped, not the last "
   const js = readFileSync('src/app.js', 'utf8');
   const close = js.slice(js.indexOf("watch.addEventListener('close'"));
   assert.match(close.slice(0, 300), /opener\?\.focus\(\{ preventScroll: true \}\)/);
+});
+
+test('blog page: one filter button per tag in use, with its count, and no hub button', () => {
+  const html = site.read('blog/index.html');
+  assert.match(html, /data-tag="" aria-pressed="true">All <span class="chip-n">3<\/span>/);
+  assert.match(html, /data-tag="tech" aria-pressed="false">Tech &amp; AI <span class="chip-n">3<\/span>/);
+  assert.match(html, /data-tag="money" aria-pressed="false">Money <span class="chip-n">3<\/span>/);
+  assert.ok(!html.includes('data-tag="food"'), 'a tag no post uses gets no button');
+  assert.ok(!html.includes('href="/blog/ai-safety/"'), 'the hub is no longer a button on the blog page');
+});
+test('blog page: filters are hidden until the script runs, so without JavaScript every post shows', () => {
+  const html = site.read('blog/index.html');
+  assert.match(html, /<div class="blog-tools" data-blog-filter hidden>/);
+  assert.equal((html.match(/<li data-tags="/g) || []).length, 3);
+  assert.ok(!/<li[^>]*hidden/.test(html));
+});
+test('post cards: colored by the first tag, with its tags and searchable text', () => {
+  const html = site.read('blog/index.html');
+  assert.match(html, /<li data-tags="tech money" data-text="[^"]*tech &amp; ai money"><article class="card c-teal">/);
+  assert.ok(!html.includes('<span class="tag">Blog</span>'));
+});
+test('post page: tags link to the filtered blog list, and go into JSON-LD and the Markdown copy', () => {
+  const html = site.read('blog/full-post/index.html');
+  assert.ok(html.includes('<a class="tag" href="/blog/#tech">Tech &amp; AI</a>'));
+  assert.equal(jsonld(html).find(j => j['@type'] === 'BlogPosting').keywords, 'Tech & AI, Money');
+  assert.ok(site.read('blog/full-post.md').includes('- Tags: Tech & AI, Money'));
+});
+test('blog filter script: reads the tag from the address and keeps it there', () => {
+  const js = site.read('app.js');
+  assert.ok(js.includes('[data-blog-filter]') && js.includes("addEventListener('hashchange', fromHash)"));
+  assert.ok(js.includes("history.replaceState(history.state, '', tag ? `#${tag}`"));
 });

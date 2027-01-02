@@ -7,7 +7,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cast } from './src/characters.mjs';
 import { loadReels, TOPICS } from './src/reels.mjs';
-import { loadBlog } from './src/blog.mjs';
+import { loadBlog, TAGS } from './src/blog.mjs';
 
 const root = dirname(fileURLToPath(import.meta.url));
 // Version stylesheet and script URLs by content, so browsers never mix a new page with an old cached file.
@@ -220,8 +220,10 @@ const linkCard = (x) => `<li><article class="card ${colorOf(x)}"><a class="mini-
   <span class="hook">${esc(x.hook)}</span><span class="visually-hidden">${esc(x.title)}</span>
 </a></article></li>`;
 
-const postCard = (p, i = 0) => `<li><article class="card ${['c-yellow', 'c-teal', 'c-pink'][i % 3]}"><a class="mini-card" href="${postUrl(p)}">
-  <span class="card-meta"><span class="tag">Blog</span><span>${p.minutes} min read</span></span>
+// Post cards are colored by their first tag. data-tags and data-text let the blog page filter them.
+const tagLink = (t) => `<a class="tag" href="/blog/#${t}">${esc(TAGS[t].label)}</a>`;
+const postCard = (p) => `<li data-tags="${p.tags.join(' ')}" data-text="${esc(`${p.title} ${p.description} ${p.tags.map(t => TAGS[t].label).join(' ')}`.toLowerCase())}"><article class="card c-${TAGS[p.tags[0]].color}"><a class="mini-card" href="${postUrl(p)}">
+  <span class="card-meta"><span class="card-tags">${p.tags.slice(0, 2).map(t => `<span class="tag">${esc(TAGS[t].label)}</span>`).join('')}</span><span>${p.minutes} min read</span></span>
   <span class="hook">${esc(p.title)}</span>
   <span class="topic-desc">${esc(p.description)}</span>
 </a></article></li>`;
@@ -646,7 +648,7 @@ const blogPostingLd = (p) => ({
   headline: p.title, description: p.description, url: `${SITE}${postUrl(p)}`, mainEntityOfPage: `${SITE}${postUrl(p)}`,
   datePublished: p.published, dateModified: p.updated || p.published,
   author: { '@id': `${SITE}/#org` }, publisher: { '@id': `${SITE}/#org` }, isPartOf: { '@id': `${SITE}/#website` },
-  inLanguage: p.lang, isAccessibleForFree: true, wordCount: p.words, articleSection: p.topic,
+  inLanguage: p.lang, isAccessibleForFree: true, wordCount: p.words, articleSection: p.topic, keywords: p.tags.map(t => TAGS[t].label).join(', '),
   image: `${SITE}${p.og || '/og.png'}`,
   about: { '@type': 'Thing', name: hubOf(p)?.title || TOPICS[p.topic].heading },
   ...(p.sources.length ? { citation: p.sources.map(x => ({ '@type': 'CreativeWork', name: x.name, ...(x.url ? { url: x.url } : {}) })) } : {}),
@@ -676,9 +678,10 @@ function postPage(p) {
   const hub = hubOf(p);
   const crumbs = [['Mivvi', '/'], ['Blog', '/blog/'], ...(hub ? [[hub.title, hubUrl(hub)]] : []), [p.title, postUrl(p)]];
   const siblings = posts.filter(x => p.translationOf && x.translationOf === p.translationOf);
-  // Hub posts first; otherwise posts on the same topic, topped up with the newest, so every post links onward.
+  // Hub posts first; otherwise the posts sharing the most tags (newest first on a tie), so every post links onward.
+  const shared = (x) => x.tags.filter(t => p.tags.includes(t)).length;
   const more = hub ? hub.posts.filter(x => x !== p).slice(0, 3)
-    : [...posts.filter(x => x !== p && x.topic === p.topic), ...posts.filter(x => x !== p && x.topic !== p.topic)].slice(0, 3);
+    : posts.filter(x => x !== p).map((x, i) => ({ x, i, n: shared(x) })).sort((a, b) => b.n - a.n || a.i - b.i).slice(0, 3).map(o => o.x);
   const reelsHere = p.relatedReels.map(slug => reels.find(r => r.slug === slug));
   const jsonld = [breadcrumbs(crumbs), blogPostingLd(p), ...(p.faq.length ? [faqLd(p.faq)] : [])];
   return head({
@@ -696,6 +699,7 @@ function postPage(p) {
       <h1>${esc(p.title)}</h1>
       <p class="lede post-lede">${esc(p.description)}</p>
       <p class="byline">By <a href="/about/">the Mivvi team</a> · <time datetime="${p.published}">${postDate(p.published)}</time>${p.updated ? ` · Updated <time datetime="${p.updated}">${postDate(p.updated)}</time>` : ''} · ${p.minutes} min read</p>
+      <p class="post-tags"><span class="visually-hidden">Tags: </span>${p.tags.map(tagLink).join('')}</p>
     </div>
   </div>
   ${stepBar(p)}
@@ -766,29 +770,47 @@ function hubPage(h) {
 }
 
 function blogIndex() {
+  const desc = 'Short, sourced answers to everyday questions: your phone, your kitchen, your body and the odd things around you. Filter by tag or search.';
   const jsonld = [breadcrumbs([['Mivvi', '/'], ['Blog', '/blog/']]), {
-    '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mivvi blog', url: `${SITE}/blog/`, publisher: { '@id': `${SITE}/#org` },
-    blogPost: posts.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}${postUrl(p)}`, datePublished: p.published })),
+    '@context': 'https://schema.org', '@type': 'Blog', name: 'The Mivvi blog', description: desc, url: `${SITE}/blog/`, publisher: { '@id': `${SITE}/#org` },
+    blogPost: posts.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE}${postUrl(p)}`, datePublished: p.published, keywords: p.tags.map(t => TAGS[t].label).join(', ') })),
   }];
-  return head({ title: 'Blog | Mivvi', description: 'Practical guides from Mivvi: plain advice about the technology in your everyday life, starting with how to use AI safely.', path: '/blog/', jsonld }) + siteHeader() + `
+  const used = Object.keys(TAGS).filter(t => posts.some(p => p.tags.includes(t)));
+  const chip = (t, label, n, on = false) => `<button class="chip-btn" type="button" data-tag="${t}" aria-pressed="${on}">${esc(label)} <span class="chip-n">${n}</span></button>`;
+  return head({ title: 'Blog | Mivvi', description: desc, path: '/blog/', jsonld }) + siteHeader() + `
 <main id="main">
-  <div class="reel-hero">
-    <div class="wrap topic-head">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
-      <h1>The Mivvi blog</h1>
-      <p class="lede">Practical guides about the technology in your everyday life. Written to be read, and passed on.</p>
-      ${hubs.filter(h => h.posts.length).length ? `<div class="topics">${hubs.filter(h => h.posts.length).map(h => `<a class="chip-btn" href="${hubUrl(h)}">${esc(h.title)}</a>`).join('')}</div>` : ''}
+  <div class="reel-hero blog-hero">
+    <div class="wrap blog-head">
+      <div class="topic-head">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Blog</nav>
+        <h1>The Mivvi blog</h1>
+        <p class="lede">Short, sourced answers to the everyday questions you never got around to asking. Your phone, your kitchen, your body and the odd things around you.</p>
+        <p class="blog-count">${posts.length} posts. Every fact links to its source.</p>
+      </div>
+      <div class="blog-cast" aria-hidden="true"><div class="blog-cast-a">${cast.phone()}</div><div class="blog-cast-b">${cast.rice()}</div></div>
     </div>
   </div>
-  <section aria-label="All posts">
-    <div class="wrap"><ul class="cards">${posts.map(postCard).join('')}</ul></div>
+  <section class="blog-list" aria-labelledby="all-title">
+    <div class="wrap">
+      <h2 id="all-title" class="visually-hidden">All posts</h2>
+      <div class="blog-tools" data-blog-filter hidden>
+        <label class="blog-search"><span class="visually-hidden">Search posts</span><input type="search" placeholder="Search posts, like “onions” or “battery”" autocomplete="off" data-blog-q></label>
+        <div class="topics blog-tags" role="group" aria-label="Filter by tag">
+          ${chip('', 'All', posts.length, true)}
+          ${used.map(t => chip(t, TAGS[t].label, posts.filter(p => p.tags.includes(t)).length)).join('\n          ')}
+        </div>
+        <p class="blog-status" aria-live="polite" data-blog-status></p>
+      </div>
+      <ul class="cards" data-blog-list>${posts.map(postCard).join('')}</ul>
+      <p class="blog-empty" data-blog-empty hidden>No posts match that yet. <button class="text-btn" type="button" data-blog-reset>Show all posts</button></p>
+    </div>
   </section>
 </main>` + footer();
 }
 
 const postMd = (p, h = '#') => [
   `${h} ${p.title}`, '', `> ${p.description}`, '',
-  `- By: the Mivvi team`, `- Published: ${p.published}`, ...(p.updated ? [`- Updated: ${p.updated}${p.updateNote ? ` (${p.updateNote})` : ''}`] : []),
+  `- By: the Mivvi team`, `- Published: ${p.published}`, `- Tags: ${p.tags.map(t => TAGS[t].label).join(', ')}`, ...(p.updated ? [`- Updated: ${p.updated}${p.updateNote ? ` (${p.updateNote})` : ''}`] : []),
   `- Page: ${abs(postUrl(p))}`, '',
   ...(p.forParents.length ? [`${h}# ${p.boxTitle}`, '', ...p.forParents.map((x, i) => `${i + 1}. ${x}`), ''] : []),
   postBodyText(p, h), '',

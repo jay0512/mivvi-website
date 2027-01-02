@@ -288,3 +288,50 @@ document.addEventListener('click', async (e) => {
   addEventListener('resize', update);
   update();
 })();
+
+// Blog page: filter the posts by tag and by a search word. The tag lives in the address
+// (/blog/#phones) so a filtered list can be shared. Without JavaScript, every post shows.
+(() => {
+  const tools = document.querySelector('[data-blog-filter]');
+  if (!tools) return;
+  const list = document.querySelector('[data-blog-list]');
+  const items = [...list.children];
+  const chips = [...tools.querySelectorAll('[data-tag]')];
+  const input = tools.querySelector('[data-blog-q]');
+  const status = tools.querySelector('[data-blog-status]');
+  const empty = document.querySelector('[data-blog-empty]');
+  const valid = new Set(chips.map(c => c.dataset.tag));
+  const labelOf = (t) => chips.find(c => c.dataset.tag === t).firstChild.textContent.trim();
+  let tag = '';
+  tools.hidden = false;
+
+  const apply = () => {
+    const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const li of items) {
+      const ok = (!tag || li.dataset.tags.split(' ').includes(tag)) && words.every(w => li.dataset.text.includes(w));
+      li.hidden = !ok;
+      if (ok) shown++;
+    }
+    chips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.tag === tag)));
+    const n = `${shown} post${shown === 1 ? '' : 's'}`;
+    status.textContent = tag || words.length ? `Showing ${n}${tag ? ` tagged ${labelOf(tag)}` : ''}${words.length ? ` matching “${input.value.trim()}”` : ''}.` : '';
+    empty.hidden = shown > 0;
+  };
+  const setTag = (t) => {
+    tag = valid.has(t) ? t : '';
+    history.replaceState(history.state, '', tag ? `#${tag}` : location.pathname + location.search);
+    apply();
+  };
+  const row = tools.querySelector('.blog-tags');
+  // On phones the buttons are one sideways row: bring the chosen one into view, without scrolling the page.
+  const showChip = () => { const c = chips.find(x => x.dataset.tag === tag); if (c && row.scrollWidth > row.clientWidth) row.scrollLeft = c.offsetLeft - (row.clientWidth - c.offsetWidth) / 2; };
+  const fromHash = () => { const t = decodeURIComponent(location.hash.slice(1)); tag = valid.has(t) ? t : ''; apply(); showChip(); };
+
+  chips.forEach(c => c.addEventListener('click', () => setTag(c.dataset.tag === tag ? '' : c.dataset.tag)));
+  let timer;
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(apply, 120); });
+  document.querySelector('[data-blog-reset]').addEventListener('click', () => { input.value = ''; setTag(''); input.focus(); });
+  addEventListener('hashchange', fromHash);
+  fromHash();
+})();

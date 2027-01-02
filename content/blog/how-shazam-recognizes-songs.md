@@ -4,6 +4,9 @@ seoTitle: "How does Shazam work? Song recognition explained"
 description: Shazam doesn't listen to a song the way you do. It turns a few seconds of sound into a pattern of the loudest peaks, then matches pairs of peaks against a huge database.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
+  - tech
 boxTitle: Three quick ways to name that song
 forParents:
   - "On iPhone, add Recognize Music to Control Center once. After that, one tap names the song."

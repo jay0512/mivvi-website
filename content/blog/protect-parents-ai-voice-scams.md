@@ -4,6 +4,11 @@ seoTitle: "How to protect your parents from AI voice scams"
 description: Scammers can now copy a family member's voice from a few seconds of audio. The defense is simple: hang up, call back on the number you already have, and agree on a family code word.
 published: 2026-12-31
 topic: AI
+tags:
+  - tech
+  - family
+  - privacy
+  - money
 hub: ai-safety
 relatedReels:
   - chatgpt-confidence-trap

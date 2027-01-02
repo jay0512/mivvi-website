@@ -4,6 +4,10 @@ seoTitle: "Is tap to pay safe? Why no PIN is needed"
 description: Tapping is usually safer than swiping, because each tap sends a one-time code that can't be reused. Phone wallets hide your real card number, and US law limits what you owe for fraud.
 published: 2027-01-02
 topic: Money
+tags:
+  - money
+  - privacy
+  - phones
 boxTitle: Before your next tap
 relatedReels:
   - bank-fraud-score

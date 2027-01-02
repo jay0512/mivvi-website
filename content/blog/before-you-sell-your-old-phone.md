@@ -4,6 +4,10 @@ seoTitle: "What to do before you sell or give away your old phone"
 description: Before your old phone goes to a buyer, a trade-in or a family member, check that everything moved across, then sign out and erase it properly. Skip a step and you can lose chats and login codes, or lock the next person out.
 published: 2026-12-31
 topic: Phones
+tags:
+  - phones
+  - privacy
+  - money
 boxTitle: Before the old phone leaves your hands
 relatedReels:
   - tsmc-iphone-chip

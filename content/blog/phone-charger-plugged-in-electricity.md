@@ -4,6 +4,10 @@ seoTitle: "Does a phone charger use electricity when not in use?"
 description: Barely. A US phone charger made since 2016 may draw at most 0.1 watt with nothing attached, about 16 cents a year. TV boxes and game consoles are the real standby drains.
 published: 2027-01-02
 topic: Home
+tags:
+  - home
+  - money
+  - myths
 boxTitle: Where your standby power really goes
 forParents:
   - "Don't worry about an empty phone charger. It costs pennies a year."

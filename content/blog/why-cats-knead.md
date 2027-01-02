@@ -4,6 +4,8 @@ seoTitle: "Why do cats knead? The real reasons cats make biscuits"
 description: Kittens knead their mother's belly to get milk flowing, and many cats keep doing it as adults. It usually means a cat feels relaxed, and it may also leave the cat's scent behind.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - animals
 boxTitle: If your cat kneads you
 forParents:
   - If the claws hurt, put a thick blanket on your lap.

@@ -4,6 +4,10 @@ seoTitle: "How to turn off smart TV tracking (ACR)"
 description: Many smart TVs can recognize what's on the screen, even from a cable box or game console, and use it for ads. A new TV asks whether that's OK during setup, and it's easy to agree without noticing. Here's how to check your answer and change it.
 published: 2027-01-02
 topic: Home
+tags:
+  - home
+  - tech
+  - privacy
 boxTitle: Before you settle in with the new TV
 forParents:
   - "Find the setting called something like \"Viewing Information\", \"Live Plus\", \"Viewing Data\" or \"ACR\". Turn it off."

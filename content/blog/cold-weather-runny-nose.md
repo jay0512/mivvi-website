@@ -4,6 +4,9 @@ seoTitle: "Why does cold weather make your nose run?"
 description: A runny nose in the cold is usually not a cold. Your nose makes extra fluid to warm and moisten icy air.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - health
+  - science
 boxTitle: Handling a runny nose in the cold
 forParents:
   - If your nose runs only in the cold and stops indoors, don't worry. That's usually your nose at work, not an illness.

@@ -4,6 +4,10 @@ seoTitle: "Does incognito mode hide your browsing?"
 description: Only from other people who use your device. Private mode stops the browser saving your history, cookies and form entries, but websites, Google and whoever runs your network can still see what you do.
 published: 2027-01-02
 topic: Computers
+tags:
+  - tech
+  - privacy
+  - myths
 boxTitle: What private mode does and doesn't hide
 forParents:
   - "Use private mode to hide your browsing from the next person on the same device. That is all it is built for."

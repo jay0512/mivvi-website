@@ -4,6 +4,8 @@ seoTitle: "What is System Data on iPhone and can you clear it?"
 description: The grey "Other" or System Data slice is mostly caches, logs, Siri voices and other system files. Your phone clears much of it when it needs space, so free space with the built-in tools instead.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
 boxTitle: Freeing up phone storage safely
 relatedReels:
   - electron-prison

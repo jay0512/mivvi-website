@@ -40,7 +40,26 @@ export function parseFrontMatter(src) {
   return { data, body: m[2] };
 }
 
-const REQUIRED = ['title', 'description', 'published', 'topic'];
+// The fixed tag list. A post takes 1 to 4 of these; the blog page filters by them.
+// Order here is the order of the filter buttons. Colors are the card colors.
+export const TAGS = {
+  food: { label: 'Food', color: 'yellow' },
+  health: { label: 'Health & body', color: 'pink' },
+  science: { label: 'Science', color: 'teal' },
+  myths: { label: 'Myth or fact', color: 'yellow' },
+  phones: { label: 'Phones', color: 'pink' },
+  tech: { label: 'Tech & AI', color: 'teal' },
+  privacy: { label: 'Privacy & safety', color: 'pink' },
+  money: { label: 'Money', color: 'yellow' },
+  home: { label: 'Home', color: 'teal' },
+  travel: { label: 'Travel', color: 'teal' },
+  family: { label: 'Kids & family', color: 'pink' },
+  cars: { label: 'Cars', color: 'yellow' },
+  history: { label: 'History', color: 'yellow' },
+  animals: { label: 'Animals', color: 'teal' },
+};
+
+const REQUIRED = ['title', 'description', 'published', 'topic', 'tags'];
 const asList = (v) => Array.isArray(v) ? v : v ? [v] : [];
 
 function toPost(file, src, reelSlugs) {
@@ -48,6 +67,10 @@ function toPost(file, src, reelSlugs) {
   const name = basename(file);
   for (const f of REQUIRED) if (!data[f]) throw new Error(`${name}: missing "${f}" in the front matter.`);
   if (!TOPICS[data.topic]) throw new Error(`${name}: topic "${data.topic}" isn't a site topic. Use one of: ${Object.keys(TOPICS).join(', ')}.`);
+  const tags = asList(data.tags);
+  if (tags.length < 1 || tags.length > 4) throw new Error(`${name}: give 1 to 4 tags.`);
+  for (const t of tags) if (!TAGS[t]) throw new Error(`${name}: tag "${t}" isn't on the list. Use one of: ${Object.keys(TAGS).join(', ')}.`);
+  if (new Set(tags).size !== tags.length) throw new Error(`${name}: a tag is listed twice.`);
   const relatedReels = asList(data.relatedReels);
   for (const r of relatedReels) if (!reelSlugs.has(r)) throw new Error(`${name}: relatedReels has "${r}", but no reel has that slug.`);
   const { html, headings } = renderMarkdown(body);
@@ -57,7 +80,7 @@ function toPost(file, src, reelSlugs) {
     title: data.title, seoTitle: data.seoTitle || data.title, description: data.description,
     published: data.published, updated: data.updated || null, updateNote: data.updateNote || null,
     topic: data.topic, hub: data.hub || null, lang: data.lang || 'en', translationOf: data.translationOf || null,
-    relatedReels,
+    tags, relatedReels,
     faq: asList(data.faq).filter(f => f && f.q && f.a).map(f => ({ q: f.q, a: f.a })),
     forParents: asList(data.forParents), boxTitle: data.boxTitle || 'For your parents',
     sources: asList(data.sources).map(s => {

@@ -4,6 +4,9 @@ seoTitle: "Why do your fingers wrinkle in water?"
 description: Pruney fingers aren't just skin soaking up water. Your nervous system narrows the blood vessels under your fingertips, and the skin above them folds into wrinkles.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - health
+  - science
 boxTitle: Wrinkly fingers, in short
 forParents:
   - Don't worry about wrinkly fingers after a bath or a swim. Cleveland Clinic says it's harmless and happens to everyone.

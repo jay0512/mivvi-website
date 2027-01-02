@@ -4,6 +4,9 @@ seoTitle: "Is cracking your knuckles bad for you?"
 description: Cracking your knuckles has not been shown to cause arthritis. The pop comes from a gas-filled space forming in the fluid inside the joint, as a 2015 MRI study filmed.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - health
+  - myths
 boxTitle: If you crack your knuckles
 forParents:
   - Don't worry about arthritis. Studies have not linked knuckle cracking to it.

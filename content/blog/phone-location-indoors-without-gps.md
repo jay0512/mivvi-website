@@ -4,6 +4,9 @@ seoTitle: "How does my phone know my location indoors?"
 description: Indoors, your phone leans on the Wi-Fi networks and cell towers around it, matched against a huge map of where those signals are. GPS is only part of the answer.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
+  - privacy
 boxTitle: Better indoor location, less oversharing
 relatedReels:
   - which-way-is-up

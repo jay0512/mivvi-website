@@ -45,16 +45,32 @@ for (const field of ['title', 'description', 'published']) {
   test(`missing required field throws: ${field}`, () => {
     const lines = { title: 'title: T', description: 'description: D', published: 'published: 2026-01-01' };
     delete lines[field];
-    const dir = tmpContent({ 'bad.md': `---\n${Object.values(lines).join('\n')}\ntopic: AI\n---\nx` });
+    const dir = tmpContent({ 'bad.md': `---\n${Object.values(lines).join('\n')}\ntopic: AI\ntags:\n  - tech\n---\nx` });
     assert.throws(() => loadBlog(dir, { reelSlugs, includeDrafts: false }), (e) => e.message.includes('bad.md') && e.message.includes(field));
   });
 }
+test('tags: at least one is required', () => {
+  const dir = tmpContent({ 'n.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\n---\nx' });
+  assert.throws(() => loadBlog(dir, { reelSlugs, includeDrafts: false }), (e) => e.message.includes('n.md') && e.message.includes('tags'));
+});
+test('tags: one that is not on the list throws and names it', () => {
+  const dir = tmpContent({ 'u.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\ntags:\n  - gardening\n---\nx' });
+  assert.throws(() => loadBlog(dir, { reelSlugs, includeDrafts: false }), /gardening/);
+});
+test('tags: more than 4 throws', () => {
+  const dir = tmpContent({ 'm.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\ntags:\n  - tech\n  - food\n  - money\n  - home\n  - cars\n---\nx' });
+  assert.throws(() => loadBlog(dir, { reelSlugs, includeDrafts: false }), /1 to 4 tags/);
+});
+test('tags: they load in the order written', () => {
+  const dir = tmpContent({ 'o.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\ntags:\n  - money\n  - tech\n---\nx' });
+  assert.deepEqual(loadBlog(dir, { reelSlugs, includeDrafts: false }).posts[0].tags, ['money', 'tech']);
+});
 test('unknown reel slug throws', () => {
-  const dir = tmpContent({ 'r.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\nrelatedReels:\n  - no-such-reel\n---\nx' });
+  const dir = tmpContent({ 'r.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\ntags:\n  - tech\nrelatedReels:\n  - no-such-reel\n---\nx' });
   assert.throws(() => loadBlog(dir, { reelSlugs, includeDrafts: false }), (e) => e.message.includes('no-such-reel') && e.message.includes('r.md'));
 });
 test('topic must be an existing site topic', () => {
-  const dir = tmpContent({ 't.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: Gardening\n---\nx' });
+  const dir = tmpContent({ 't.md': '---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: Gardening\ntags:\n  - tech\n---\nx' });
   assert.throws(() => loadBlog(dir, { reelSlugs, includeDrafts: false }), /Gardening/);
 });
 test('drafts only with includeDrafts', () => {
@@ -67,7 +83,7 @@ test('posts are newest first', () => {
 test('minutes = ceil(words / 200), at least 1', () => {
   const p = load().posts.find(x => x.slug === 'minimal-post');
   assert.equal(p.minutes, 1);
-  const long = tmpContent({ 'l.md': `---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\n---\n${'word '.repeat(401)}` });
+  const long = tmpContent({ 'l.md': `---\ntitle: T\ndescription: D\npublished: 2026-01-01\ntopic: AI\ntags:\n  - tech\n---\n${'word '.repeat(401)}` });
   assert.equal(loadBlog(long, { reelSlugs, includeDrafts: false }).posts[0].minutes, 3);
 });
 test('hubs are loaded with their posts', () => {

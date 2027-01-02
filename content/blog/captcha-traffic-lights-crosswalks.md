@@ -4,6 +4,9 @@ seoTitle: "Why CAPTCHAs ask you to click traffic lights"
 description: The "I'm not a robot" tests long doubled as free work, reading old books and Street View photos. Today the checkbox mostly watches how you behave, so often there's no puzzle.
 published: 2027-01-02
 topic: AI
+tags:
+  - tech
+  - privacy
 boxTitle: Getting past "I'm not a robot"
 forParents:
   - "If a picture is hard, click the reload arrow to get a new one."

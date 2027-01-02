@@ -4,6 +4,10 @@ seoTitle: "Does turning the heat down at night save money?"
 description: Yes. The US Department of Energy says setting the thermostat back 7–10 °F for 8 hours a day can save as much as 10% a year. Heat pumps and radiant floors are the exceptions.
 published: 2027-01-02
 topic: Home
+tags:
+  - home
+  - money
+  - myths
 boxTitle: Before you turn the heat down tonight
 forParents:
   - If you have a furnace, set the thermostat 7–10 °F (about 4–6 °C) lower for 8 hours while you sleep or are away.

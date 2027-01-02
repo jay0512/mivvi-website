@@ -4,6 +4,10 @@ seoTitle: "Should you let AI shop for you? AI shopping agents, safely"
 description: AI browsers and assistants can now find a product, fill in your details and pay. They're great for comparing prices, but they can be fooled by fake shops and hidden instructions. Let AI do the searching, and make the final purchase yourself.
 published: 2026-12-31
 topic: AI
+tags:
+  - tech
+  - money
+  - privacy
 hub: ai-safety
 relatedReels:
   - chatgpt-confidence-trap

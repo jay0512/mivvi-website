@@ -4,6 +4,10 @@ seoTitle: "Is the five-second rule real? What science says"
 description: Not really. Rutgers researchers found bacteria can jump onto dropped food in under a second, and that how wet the food is and what it lands on matter as much as time.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - food
+  - health
+  - myths
 boxTitle: Before you pick it up and eat it
 forParents:
   - Don't count on a quick grab. Bacteria can move onto dropped food in less than one second.

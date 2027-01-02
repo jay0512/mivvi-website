@@ -4,6 +4,9 @@ seoTitle: "Why does my phone battery die in the cold?"
 description: The charge doesn't vanish in the cold. A cold battery can't deliver power fast enough, so the phone drains fast or shuts off, and it recovers once it warms up.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
+  - science
 boxTitle: Keeping your phone alive in the cold
 forParents:
   - "If your phone dies in the cold, warm it up. The charge usually comes back."

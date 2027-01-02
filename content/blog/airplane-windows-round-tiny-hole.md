@@ -4,6 +4,10 @@ seoTitle: "Why are airplane windows round? And the tiny hole?"
 description: Sharp corners pile up stress in a pressurized cabin, a lesson the first jet airliner taught in 1954. The tiny hole lets the outer pane carry the pressure and stops fogging.
 published: 2027-01-02
 topic: History
+tags:
+  - travel
+  - history
+  - science
 boxTitle: Next time you get a window seat
 forParents:
   - Look for the tiny hole in the window. It's in the middle pane, not the one you can touch.

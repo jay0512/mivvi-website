@@ -4,6 +4,8 @@ seoTitle: "Why does the new year start on January 1?"
 description: January 1 goes back to ancient Rome, where officials started their year on that day from 153 BC. But England and its American colonies began the year on March 25 until 1752.
 published: 2027-01-02
 topic: History
+tags:
+  - history
 boxTitle: Spot the old new year
 relatedReels:
   - september-is-lying

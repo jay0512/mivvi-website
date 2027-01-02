@@ -4,6 +4,10 @@ seoTitle: "Are AI toys safe for kids? What to check this week"
 description: Talking AI toys were a big gift this year, and safety testers found serious problems with many of them. Here's what they found, and what to do if one is already in your home.
 published: 2026-12-31
 topic: AI
+tags:
+  - tech
+  - family
+  - privacy
 hub: ai-safety
 relatedReels:
   - chatgpt-confidence-trap

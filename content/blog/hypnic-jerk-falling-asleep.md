@@ -4,6 +4,9 @@ seoTitle: "Why do I jerk awake when falling asleep? (hypnic jerk)"
 description: That sudden jolt is a hypnic jerk, or sleep start, and up to about 70% of people get them. They're usually harmless, and caffeine, stress and too little sleep can make them happen more.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - health
+  - science
 boxTitle: Fewer jolts at bedtime
 forParents:
   - Have your last caffeine before the afternoon starts.

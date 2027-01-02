@@ -4,6 +4,9 @@ seoTitle: "How Find My finds a phone that's off or offline"
 description: A lost phone sends out a short-range Bluetooth signal that nearby strangers' phones pick up and pass on, encrypted and anonymous. Some iPhones can still be found for up to 24 hours after they're turned off.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
+  - privacy
 boxTitle: Set this up before you lose your phone
 forParents:
   - "On an iPhone, go to Settings, tap your name, then Find My, then Find My iPhone. Turn on Find My iPhone, Find My network and Send Last Location."

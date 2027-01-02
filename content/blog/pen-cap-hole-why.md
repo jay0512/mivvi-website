@@ -4,6 +4,10 @@ seoTitle: "Why do pen caps have a hole in the top?"
 description: The hole is a safety vent. If someone inhales a pen cap, it can let a little air through while the person gets help, which is why a safety standard for children's pen caps exists.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - family
+  - health
+  - history
 boxTitle: Pen caps and small kids
 forParents:
   - Don't chew pen caps or hold them in your mouth, and teach kids the same.

@@ -4,6 +4,10 @@ seoTitle: "Why are school buses yellow?"
 description: In 1939, officials from all 48 states met to set school bus standards. They chose yellow because black lettering on it is easiest to see in early-morning and late-afternoon light.
 published: 2027-01-02
 topic: History
+tags:
+  - history
+  - family
+  - cars
 boxTitle: Around the school bus
 forParents:
   - If a school bus has flashing red lights and its stop arm out, stop your car. Wait until the lights stop, the arm folds back and the bus moves.

@@ -6,6 +6,9 @@ published: 2026-12-31
 updated: 2027-01-05
 updateNote: Added the Canada reporting link.
 topic: AI
+tags:
+  - tech
+  - money
 hub: ai-safety
 relatedReels:
   - chatgpt-confidence-trap

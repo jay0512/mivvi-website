@@ -4,6 +4,9 @@ seoTitle: "Why do prices end in .99? The left-digit effect"
 description: Prices end in .99 because we read numbers left to right and anchor on the first digit, so $2.99 feels closer to $2 than to $3. Field tests show it can really change what people buy.
 published: 2027-01-02
 topic: Money
+tags:
+  - money
+  - science
 boxTitle: Before you trust a .99 price
 forParents:
   - Round every price that ends in 9 up to the next dollar before you compare.

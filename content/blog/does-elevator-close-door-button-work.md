@@ -4,6 +4,9 @@ seoTitle: "Does the elevator close door button work?"
 description: In many US elevators, the close-door button won't speed things up for regular riders. It's set up for firefighters, who use it in a special key mode. The door-open button is the one that reliably works.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - myths
+  - tech
 boxTitle: Which buttons are worth pressing
 forParents:
   - "If someone is coming, press the door-open button. It is the button that reliably works."

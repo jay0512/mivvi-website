@@ -4,6 +4,10 @@ seoTitle: "Is cheap gas worse? What Top Tier gas means"
 description: Gas from different brands often travels through the same pipes. What makes a difference is the cleaning additive mixed in at the end, and the price doesn't tell you how much is in there. A sign called Top Tier does.
 published: 2026-12-31
 topic: Everyday
+tags:
+  - cars
+  - money
+  - myths
 boxTitle: Before you fill up
 relatedReels:
   - is-expensive-gas-really-better

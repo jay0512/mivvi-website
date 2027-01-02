@@ -4,6 +4,10 @@ seoTitle: "Should you wash raw chicken before cooking?"
 description: No. Food safety agencies in the US and UK say rinsing raw chicken doesn't make it safe and can splash germs around your kitchen. Cooking it to 165°F (74°C) is what makes it safe.
 published: 2027-01-02
 topic: Home
+tags:
+  - food
+  - health
+  - myths
 boxTitle: Handling raw chicken safely
 forParents:
   - Don't rinse raw chicken. The CDC says it's ready to cook as it comes.

@@ -4,6 +4,10 @@ seoTitle: "Why does airplane food taste bland?"
 description: At cruising altitude, low cabin pressure, very dry air and engine noise dull your sense of smell and your taste for salt and sugar. The food is often seasoned more, not less.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - food
+  - travel
+  - science
 boxTitle: Before your next in-flight meal
 forParents:
   - Choose dishes with strong flavors, like spicy or Asian-style dishes. They hold up best in the air.

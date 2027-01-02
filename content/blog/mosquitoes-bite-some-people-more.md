@@ -4,6 +4,10 @@ seoTitle: "Why do mosquitoes bite some people more than others?"
 description: It's mostly how your skin smells. A 2022 study found that "mosquito magnets" had far more of certain skin acids, and they stayed magnets for years.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - health
+  - animals
+  - science
 boxTitle: Before you head outside
 forParents:
   - Use an insect repellent that is registered with the EPA. Follow the label.

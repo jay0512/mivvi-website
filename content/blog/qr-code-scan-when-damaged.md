@@ -4,6 +4,10 @@ seoTitle: "Why QR codes still scan when damaged or covered"
 description: QR codes carry spare data, so a reader can rebuild what's missing. At the highest setting, about 30% of the code can be damaged and it still reads.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - phones
+  - privacy
+  - money
 boxTitle: Before you scan a QR code
 forParents:
   - "Before you tap the web address your phone shows, read it. Check for misspellings or switched letters."

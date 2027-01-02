@@ -4,6 +4,9 @@ seoTitle: "Why does my voice sound different on recordings?"
 description: When you talk, you hear your voice through the air and through your skull, which makes it sound deeper to you. A recording only catches the air part, the version everyone else hears.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - science
+  - health
 boxTitle: The short version
 forParents:
   - Expect your recorded voice to sound higher and thinner. A microphone picks up only the sound that travels through the air.

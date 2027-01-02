@@ -4,6 +4,10 @@ seoTitle: "Does holding a key fob to your chin boost its range?"
 description: Often, a little. The water in your head can couple with the fob's tiny antenna and steer its signal toward the car. Tests and a simulation found a real but modest effect.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - cars
+  - science
+  - myths
 boxTitle: Next time the car won't answer
 forParents:
   - "Hold the key fob against your chin or the side of your head. Then press the button."

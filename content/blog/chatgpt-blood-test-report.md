@@ -4,6 +4,10 @@ seoTitle: "Using ChatGPT to understand a blood test report, safely"
 description: ChatGPT can explain the words and numbers on a blood test report in plain language. It can't tell you what they mean for you. Cover your personal details, trust the range on your own report, and take your questions to your doctor.
 published: 2026-12-31
 topic: AI
+tags:
+  - tech
+  - health
+  - privacy
 hub: ai-safety
 relatedReels:
   - chatgpt-confidence-trap

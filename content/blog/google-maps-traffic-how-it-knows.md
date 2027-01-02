@@ -4,6 +4,10 @@ seoTitle: "How does Google Maps know about traffic?"
 description: Mostly from other people's phones. Phones with location turned on send Google speed and location data, and when many of them slow down on one road, that road turns red.
 published: 2027-01-02
 topic: Phones
+tags:
+  - phones
+  - cars
+  - privacy
 boxTitle: Traffic on your phone, in 4 steps
 forParents:
   - "To see traffic, tap the layers button in Google Maps and turn on Traffic. Green means no delays, orange some traffic, red delays."

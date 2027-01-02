@@ -4,6 +4,10 @@ seoTitle: "How do noise-canceling headphones work?"
 description: They fight sound with more sound. Tiny microphones hear the noise around you, and the headphones play an opposite sound wave that cancels much of it, especially steady low rumbles.
 published: 2027-01-02
 topic: Everyday
+tags:
+  - tech
+  - science
+  - travel
 boxTitle: Getting the most from noise canceling
 forParents:
   - "Use noise canceling for steady noise like planes, trains, buses and air conditioners."
