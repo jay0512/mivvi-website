@@ -3,6 +3,8 @@ title: Why are school buses yellow? A 1939 meeting picked the color
 seoTitle: "Why are school buses yellow?"
 description: In 1939, officials from all 48 states met to set school bus standards. They chose yellow because black lettering on it is easiest to see in early-morning and late-afternoon light.
 published: 2027-01-02
+updated: 2027-01-02
+updateNote: changed the curb waiting distance to 10 feet, to match NHTSA's current advice
 topic: History
 tags:
   - history
@@ -13,7 +15,7 @@ forParents:
   - If a school bus has flashing red lights and its stop arm out, stop your car. Wait until the lights stop, the arm folds back and the bus moves.
   - If a school bus has flashing yellow lights, slow down and get ready to stop.
   - Get your child to the bus stop at least 5 minutes before the bus is due.
-  - Teach your child to wait at least 6 feet (three giant steps) from the curb.
+  - Teach your child to wait at least 10 feet (five giant steps) from the curb.
   - Teach your child to cross only at least 10 feet (five giant steps) in front of the bus.
 faq:
   - q: Why are school buses yellow?
@@ -26,6 +28,7 @@ sources:
   - Teachers College, Columbia University, Frank W. Cyr, "Father of the Yellow School Bus," dies at the age of 95 (1995) | https://www.tc.columbia.edu/articles/1995/august/frank-w-cyr-father-of-the-yellow-school-bus-dies-at-the
   - Teachers College, Columbia University, School bus yellow (2006) | https://www.tc.columbia.edu/articles/2006/august/school-bus-yellow/
   - Teachers College, Columbia University, Smithsonian profiles the father of the yellow school bus (2019) | https://www.tc.columbia.edu/articles/2019/september/smithsonian-profiles-the-father-of-the-yellow-school-bus-/
+  - NHTSA, School bus safety | https://www.nhtsa.gov/road-safety/school-bus-safety
   - NHTSA, School bus safety (archived 2018) | https://webharvest.gov/congress115th/20181203191356/https://www.nhtsa.gov/road-safety/school-bus-safety
   - NTSB, School bus safety | https://www.ntsb.gov/Advocacy/SafetyIssues/pages/School-Bus-Safety.aspx
   - Georgia Department of Driver Services, CDL manual section 10, School buses | https://dds.georgia.gov/section-10
@@ -99,7 +102,7 @@ The danger zone, using the distances in Georgia's driver manual and NHTSA's advi
 **If you're a parent**, NHTSA says:
 
 - **Arrive early.** Get your child to the stop at least five minutes before the bus is due.
-- **Stand back.** Teach your child to wait at least six feet, or three giant steps, from the curb.
+- **Stand back.** Teach your child to wait at least 10 feet, or five giant steps, from the curb, [NHTSA's current page says](https://www.nhtsa.gov/road-safety/school-bus-safety). Some older NHTSA material says six feet; the larger distance is the safer one.
 - **Cross in front, far ahead.** Teach your child to cross only at least 10 feet, or five giant steps, in front of the bus.
 
 :::warning

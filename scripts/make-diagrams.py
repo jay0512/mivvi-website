@@ -89,12 +89,12 @@ b.append(f'<path d="M515,446 V182" stroke="{INK}" stroke-width="4" stroke-dashar
 b.append(f'<rect x="0" y="446" width="720" height="16" fill="#cfc3b0" stroke="{INK}" stroke-width="3"/>')
 b.append(T(700,492,'Curb',22,'end',800))
 b.append(f'<circle cx="62" cy="522" r="13" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>')
-b.append(T(86,530,'Wait 6 ft (3 giant steps) back from the curb.',21,weight=700))
+b.append(T(86,530,'Wait 10 ft (5 giant steps) back from the curb.',21,weight=700))
 b.append(T(40,578,'Cross at least 10 ft (5 giant steps) in front',21,weight=700))
 b.append(T(40,606,'of the bus, along the dotted line.',21,weight=700))
 b.append(T(40,636,'Not to scale.',18,weight=600,fill='#5c4c45'))
 svg('school-bus-danger-zone',720,650,'The danger zone around a school bus',
- 'Top-down view of a school bus facing right. A shaded zone surrounds it: 10 feet on the left side, which is always dangerous because of passing cars, 10 feet on the right side, 10 feet behind, and up to 30 feet in front, where the first 10 feet are the most dangerous. A child waits 6 feet, or three giant steps, back from the curb. A dotted line shows crossing at least 10 feet, or five giant steps, in front of the bus. Not to scale.','\n'.join(b))
+ 'Top-down view of a school bus facing right. A shaded zone surrounds it: 10 feet on the left side, which is always dangerous because of passing cars, 10 feet on the right side, 10 feet behind, and up to 30 feet in front, where the first 10 feet are the most dangerous. A child waits 10 feet, or five giant steps, back from the curb. A dotted line shows crossing at least 10 feet, or five giant steps, in front of the bus. Not to scale.','\n'.join(b))
 
 # 4. Airplane window: corners + panes
 b=[]
