@@ -6,7 +6,7 @@ published: 2027-01-02
 topic: Home
 boxTitle: Before you turn the heat down tonight
 forParents:
-  - Set the thermostat 7–10 °F (about 4–6 °C) lower for 8 hours while you sleep or are away.
+  - If you have a furnace, set the thermostat 7–10 °F (about 4–6 °C) lower for 8 hours while you sleep or are away.
   - If you have a heat pump, change the setting by less than 3 °F (about 2 °C) at a time.
   - If you have radiant floor heating, keep one steady temperature.
   - If an older adult or a baby lives with you, keep the home above 68 °F (20 °C).
@@ -59,7 +59,7 @@ Here is how it adds up, in the fact sheet's words: "The fuel required to reheat 
 
 That's why longer setbacks save more. As the fact sheet puts it, "the longer your house remains at the lower temperature, the more energy you save."
 
-A second myth goes with it. Turning the thermostat way up doesn't warm the house faster. The DOE fact sheet says a furnace puts out the same amount of heat "no matter how high the thermostat is set"; only the time it runs changes.
+A second myth goes with it. Turning the thermostat way up doesn't warm the house faster. The 1997 DOE fact sheet says a furnace puts out the same amount of heat "no matter how high the thermostat is set"; only the time it runs changes. That describes a standard furnace. Some newer furnaces can run at more than one speed.
 
 ## How much will I actually save?
 

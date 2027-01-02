@@ -36,7 +36,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 23 | Why do you jerk awake just as you fall asleep? | A "hypnic jerk", and most people get them | Everyday | | published: /blog/hypnic-jerk-falling-asleep/ |
 | 24 | Why do mosquitoes bite some people more? | Your skin's smell (2022 Rockefeller study) | Everyday | | published: /blog/mosquitoes-bite-some-people-more/ |
 | 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | published: /blog/airplane-windows-round-tiny-hole/ |
-| 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | todo |
+| 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | published: /blog/turn-down-heat-at-night-save-money/ |
 | 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | published: /blog/why-prices-end-in-99/ |
 | 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | todo |
 | 29 | Why does the new year start on January 1? | Roman politics; not everyone has always used it | History | | published: /blog/why-new-year-starts-january-1/ |
