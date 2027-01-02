@@ -81,7 +81,7 @@ Jay asked for the best 15 topics across many areas, researched and published ("m
 | 54 | Why are stores rounding cash totals now? | The penny stopped being made in 2025, with no federal rounding rule | Money | | published: /blog/why-stores-round-cash-totals/ |
 | 55 | Why are some tax refunds held until late February? | A 2015 anti-fraud law for EITC/ACTC claims | Money | | published: /blog/tax-refund-held-until-late-february/ |
 | 56 | Why are planes sprayed orange and green in winter? | Orange removes ice, green stops new ice | Everyday | | published: /blog/planes-sprayed-orange-green-deicing/ |
-| 57 | Flight canceled in a snowstorm: are you owed a refund? | Yes, in cash, if you decline rebooking, even for weather | Money | | planned |
+| 57 | Flight canceled in a snowstorm: are you owed a refund? | Yes, in cash, if you decline rebooking, even for weather | Money | | published: /blog/flight-canceled-snowstorm-refund/ |
 | 58 | Why can't teenagers fall asleep early? | Puberty shifts the body clock later | Everyday | | planned |
 
 ## How each post is written
