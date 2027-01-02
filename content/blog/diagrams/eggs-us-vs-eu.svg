@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 656" role="img" aria-labelledby="eggs-us-vs-eu-t eggs-us-vs-eu-d" font-weight="700" fill="#1E1716">
+<title id="eggs-us-vs-eu-t">How the US and the EU handle eggs</title>
+<desc id="eggs-us-vs-eu-d">Two columns. United States: eggs are washed and sanitized, so the natural coating, the cuticle, comes off. They are kept at 45 degrees Fahrenheit or below from 36 hours after laying. At home, keep them in the fridge at 40 degrees or below. European Union: Class A eggs are not washed, so the cuticle stays on, drawn as a teal ring around the egg. They are not chilled below 5 degrees Celsius, 41 Fahrenheit, before sale, and the pack advises keeping them chilled after buying. Either way, once eggs are cold, keep them cold.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">Two ways to handle eggs</text>
+<rect x="30" y="70" width="320" height="520" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="190" y="110" font-size="26" text-anchor="middle" font-weight="900">United States</text>
+<ellipse cx="190" cy="206" rx="46" ry="62" fill="#FBEFD5" stroke="#1E1716" stroke-width="4"/>
+<text x="190" y="320" font-size="21" text-anchor="middle" font-weight="900">Washed and sanitized</text>
+<text x="190" y="366" font-size="20" text-anchor="middle" font-weight="800">Natural coating</text>
+<text x="190" y="392" font-size="20" text-anchor="middle" font-weight="800">(cuticle) comes off</text>
+<text x="190" y="442" font-size="20" text-anchor="middle" font-weight="800">Kept at 45°F or below</text>
+<text x="190" y="468" font-size="20" text-anchor="middle" font-weight="800">from 36 hours after laying</text>
+<rect x="50" y="494" width="280" height="76" rx="12" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="190" y="526" font-size="20" text-anchor="middle" font-weight="900">Keep in the fridge</text>
+<text x="190" y="554" font-size="20" text-anchor="middle" font-weight="800">at home, 40°F or below</text>
+<rect x="370" y="70" width="320" height="520" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="530" y="110" font-size="26" text-anchor="middle" font-weight="900">European Union</text>
+<ellipse cx="530" cy="206" rx="54" ry="70" fill="none" stroke="#63BFB3" stroke-width="12"/><ellipse cx="530" cy="206" rx="46" ry="62" fill="#FBEFD5" stroke="#1E1716" stroke-width="4"/><ellipse cx="530" cy="206" rx="56" ry="72" fill="none" stroke="#1E1716" stroke-width="2" stroke-dasharray="4 7"/>
+<text x="530" y="320" font-size="21" text-anchor="middle" font-weight="900">Class A: not washed</text>
+<text x="530" y="366" font-size="20" text-anchor="middle" font-weight="800">Natural coating</text>
+<text x="530" y="392" font-size="20" text-anchor="middle" font-weight="800">(cuticle) stays on</text>
+<text x="530" y="442" font-size="20" text-anchor="middle" font-weight="800">Not chilled below</text>
+<text x="530" y="468" font-size="20" text-anchor="middle" font-weight="800">5°C (41°F) before sale</text>
+<rect x="390" y="494" width="280" height="76" rx="12" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="530" y="526" font-size="20" text-anchor="middle" font-weight="900">Pack advises: keep</text>
+<text x="530" y="554" font-size="20" text-anchor="middle" font-weight="800">chilled after buying</text>
+<text x="612" y="152" font-size="19" text-anchor="start" font-weight="800">Cuticle</text>
+<line x1="608" y1="160" x2="584" y2="176" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<text x="360" y="630" font-size="21" text-anchor="middle" font-weight="900">Either way: once eggs are cold, keep them cold.</text>
+</svg>
