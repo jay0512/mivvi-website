@@ -20,7 +20,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 12 | How do noise-canceling headphones erase sound? | They play the noise back, flipped upside down | Everyday | | published: /blog/how-noise-canceling-headphones-work/ |
 | 13 | Why can you tap your card without a PIN, and is it safe? | Tap limits and fraud checks | Money | bank-fraud-score, apple-pay-no-signal (reels) | published: /blog/tap-to-pay-without-pin-safe/ |
 | 14 | What is "System Data" eating your phone storage? | Caches and temporary files, and what's safe to clear | Phones | | published: /blog/phone-system-data-storage/ |
-| 15 | Why does your car key fob reach farther held to your chin? | Your head works as an antenna | Everyday | | todo (weakest sourcing; backup) |
+| 15 | Why does your car key fob reach farther held to your chin? | Your head works as an antenna | Everyday | | published: /blog/key-fob-range-hold-to-chin/ |
 
 ## How each post is written
 
