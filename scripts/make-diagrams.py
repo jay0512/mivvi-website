@@ -835,3 +835,23 @@ end=steps_list(b,steps,y0=378,h=54,gap=12,fs=20,colors=(Y,TEAL,WHITE,PINK,CREAM)
 b.append(T(40,end+38,'Fog on the outside (hot, humid days)? Use the wipers.',20,weight=900))
 svg('windshield-fog-fix',720,end+58,'Why a windshield fogs, and how to clear it',
  'A side view of a windshield. Inside the car, warm, damp air from breath and wet coats moves toward the glass. Outside, cold air chills the glass. Water condenses on the cold glass as fog. To clear it: 1, press the windshield defrost button. 2, turn the A/C on, because it dries the air. 3, set the temperature to warm, not cold. 4, turn off recirculation, because fresh air is drier. 5, if it is still foggy, crack a window. If the fog is on the outside, on hot, humid days, use the wipers.','\n'.join(b))
+
+# warm-up-car-30-seconds
+b=[T(40,44,'Warming up a car on a cold morning',28,weight=900)]
+for i,(c,l1,l2) in enumerate([(WHITE,'Start','the car'),(Y,'Wait about','30 seconds'),(TEAL,'Drive','gently')]):
+    x=40+i*226
+    b.append(box(x,84,188,130,c)); b.append(num(x+94,84,i+1,WHITE))
+    b.append(T(x+94,150,l1,22,'middle',900)); b.append(T(x+94,180,l2,22,'middle',900))
+    if i<2: b.append(arrow(x+192,149,x+222,149,4))
+b.append(T(40,256,'Clear snow and ice off the windows first.',21,weight=800))
+b.append(box(40,284,640,96,PINK))
+b.append(T(64,320,'Idling: 0 miles per gallon. 10 minutes wastes',21,weight=900))
+b.append(T(64,352,'over a quarter litre (over 1 cup) of fuel.',21,weight=800))
+b.append(box(40,398,640,96,TEAL))
+b.append(T(64,434,'Driving: the engine and the part that cleans',21,weight=900))
+b.append(T(64,466,'the exhaust warm up faster than at idle.',21,weight=800))
+b.append(box(40,516,640,96,CREAM))
+b.append(T(64,552,'Never run a car in a garage attached to the',21,weight=900))
+b.append(T(64,584,'house, even with the door open (CDC).',21,weight=900))
+svg('warm-up-car-30-seconds',720,632,'How long to warm up a car in winter',
+ 'Three steps: 1, start the car. 2, wait about 30 seconds. 3, drive gently. Clear snow and ice off the windows first. Idling gets 0 miles per gallon, and 10 minutes of idling wastes over a quarter litre, over 1 cup, of fuel. Driving warms up the engine and the part that cleans the exhaust faster than idling. Never run a car in a garage attached to the house, even with the door open, according to the CDC.','\n'.join(b))

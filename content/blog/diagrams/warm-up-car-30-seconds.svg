@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 632" role="img" aria-labelledby="warm-up-car-30-seconds-t warm-up-car-30-seconds-d" font-weight="700" fill="#1E1716">
+<title id="warm-up-car-30-seconds-t">How long to warm up a car in winter</title>
+<desc id="warm-up-car-30-seconds-d">Three steps: 1, start the car. 2, wait about 30 seconds. 3, drive gently. Clear snow and ice off the windows first. Idling gets 0 miles per gallon, and 10 minutes of idling wastes over a quarter litre, over 1 cup, of fuel. Driving warms up the engine and the part that cleans the exhaust faster than idling. Never run a car in a garage attached to the house, even with the door open, according to the CDC.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">Warming up a car on a cold morning</text>
+<rect x="40" y="84" width="188" height="130" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="134" cy="84" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="134" y="93" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="134" y="150" font-size="22" text-anchor="middle" font-weight="900">Start</text>
+<text x="134" y="180" font-size="22" text-anchor="middle" font-weight="900">the car</text>
+<line x1="232" y1="149" x2="244.0" y2="149.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M262,149 L244.0,160.0 L244.0,138.0 z" fill="#1E1716"/>
+<rect x="266" y="84" width="188" height="130" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="360" cy="84" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="360" y="93" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="360" y="150" font-size="22" text-anchor="middle" font-weight="900">Wait about</text>
+<text x="360" y="180" font-size="22" text-anchor="middle" font-weight="900">30 seconds</text>
+<line x1="458" y1="149" x2="470.0" y2="149.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M488,149 L470.0,160.0 L470.0,138.0 z" fill="#1E1716"/>
+<rect x="492" y="84" width="188" height="130" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="586" cy="84" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="586" y="93" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="586" y="150" font-size="22" text-anchor="middle" font-weight="900">Drive</text>
+<text x="586" y="180" font-size="22" text-anchor="middle" font-weight="900">gently</text>
+<text x="40" y="256" font-size="21" text-anchor="start" font-weight="800">Clear snow and ice off the windows first.</text>
+<rect x="40" y="284" width="640" height="96" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="320" font-size="21" text-anchor="start" font-weight="900">Idling: 0 miles per gallon. 10 minutes wastes</text>
+<text x="64" y="352" font-size="21" text-anchor="start" font-weight="800">over a quarter litre (over 1 cup) of fuel.</text>
+<rect x="40" y="398" width="640" height="96" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="434" font-size="21" text-anchor="start" font-weight="900">Driving: the engine and the part that cleans</text>
+<text x="64" y="466" font-size="21" text-anchor="start" font-weight="800">the exhaust warm up faster than at idle.</text>
+<rect x="40" y="516" width="640" height="96" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="552" font-size="21" text-anchor="start" font-weight="900">Never run a car in a garage attached to the</text>
+<text x="64" y="584" font-size="21" text-anchor="start" font-weight="900">house, even with the door open (CDC).</text>
+</svg>
