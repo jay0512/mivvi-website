@@ -74,7 +74,7 @@ Jay asked for the best 15 topics across many areas, researched and published ("m
 | 47 | Why do frozen pipes burst where there's no ice? | Ice squeezes trapped water to huge pressure | Home | | published: /blog/frozen-pipes-burst-where-no-ice/ |
 | 48 | Why does a smoke alarm chirp in the middle of the night? | Weak batteries fail when the house is coldest | Home | | published: /blog/smoke-alarm-chirps-at-night/ |
 | 49 | Why does the tire pressure light come on when it's cold? | About 1 psi lost per 10°F, no leak needed | Everyday | | published: /blog/tire-pressure-light-cold-weather/ |
-| 50 | Does alcohol cook off? | A lot stays in: USDA retention table | Home | | planned |
+| 50 | Does alcohol cook off? | A lot stays in: USDA retention table | Home | | published: /blog/does-alcohol-cook-off/ |
 | 51 | Why do Americans refrigerate eggs and Europeans don't? | US washing rules remove the egg's coating | Home | | planned |
 | 52 | Why doesn't the heart symbol look like a real heart? | Nobody is sure; seed pod and old anatomy theories | History | | planned |
 | 53 | Why does Lunar New Year move every year? | Second new moon after the winter solstice; Feb 6, 2027 | History | | published: /blog/why-lunar-new-year-date-changes/ |

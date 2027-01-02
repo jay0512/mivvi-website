@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 764" role="img" aria-labelledby="alcohol-cooking-retention-t alcohol-cooking-retention-d" font-weight="700" fill="#1E1716">
+<title id="alcohol-cooking-retention-t">How much alcohol stays in food after cooking</title>
+<desc id="alcohol-cooking-retention-d">A bar chart from the USDA Table of Nutrient Retention Factors showing the share of alcohol that stays in food. Added to a boiling liquid and then taken off the heat: 85 percent. Flamed: 75 percent. No heat, stored overnight: 70 percent. Baked 25 minutes, not stirred in: 45 percent. Baked or simmered with the alcohol stirred in: 40 percent after 15 minutes, 35 percent after 30 minutes, 25 percent after 1 hour, 20 percent after 1.5 hours, 10 percent after 2 hours and 5 percent after 2.5 hours. Even after 2.5 hours, 5 percent was still there.</desc>
+<text x="40" y="44" font-size="28" text-anchor="start" font-weight="900">How much alcohol stays in the food</text>
+<text x="40" y="74" font-size="19" text-anchor="start" font-weight="700" fill="#5c4c45">USDA Table of Nutrient Retention Factors</text>
+<text x="40" y="115" font-size="19" text-anchor="start" font-weight="800">Added to boiling liquid, off the heat</text>
+<rect x="40" y="124" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="124" width="374.0" height="28" rx="8" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="146" font-size="22" text-anchor="start" font-weight="900">85%</text>
+<text x="40" y="175" font-size="19" text-anchor="start" font-weight="800">Flamed</text>
+<rect x="40" y="184" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="184" width="330.0" height="28" rx="8" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="206" font-size="22" text-anchor="start" font-weight="900">75%</text>
+<text x="40" y="235" font-size="19" text-anchor="start" font-weight="800">No heat, overnight</text>
+<rect x="40" y="244" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="244" width="308.0" height="28" rx="8" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="266" font-size="22" text-anchor="start" font-weight="900">70%</text>
+<text x="40" y="295" font-size="19" text-anchor="start" font-weight="800">Baked 25 min, not stirred in</text>
+<rect x="40" y="304" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="304" width="198.0" height="28" rx="8" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="326" font-size="22" text-anchor="start" font-weight="900">45%</text>
+<text x="40" y="355" font-size="19" text-anchor="start" font-weight="800">Stirred in, 15 min</text>
+<rect x="40" y="364" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="364" width="176.0" height="28" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="386" font-size="22" text-anchor="start" font-weight="900">40%</text>
+<text x="40" y="415" font-size="19" text-anchor="start" font-weight="800">30 min</text>
+<rect x="40" y="424" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="424" width="154.0" height="28" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="446" font-size="22" text-anchor="start" font-weight="900">35%</text>
+<text x="40" y="475" font-size="19" text-anchor="start" font-weight="800">1 hour</text>
+<rect x="40" y="484" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="484" width="110.0" height="28" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="506" font-size="22" text-anchor="start" font-weight="900">25%</text>
+<text x="40" y="535" font-size="19" text-anchor="start" font-weight="800">1.5 hours</text>
+<rect x="40" y="544" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="544" width="88.0" height="28" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="566" font-size="22" text-anchor="start" font-weight="900">20%</text>
+<text x="40" y="595" font-size="19" text-anchor="start" font-weight="800">2 hours</text>
+<rect x="40" y="604" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="604" width="44.0" height="28" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="626" font-size="22" text-anchor="start" font-weight="900">10%</text>
+<text x="40" y="655" font-size="19" text-anchor="start" font-weight="800">2.5 hours</text>
+<rect x="40" y="664" width="440" height="28" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<rect x="40" y="664" width="22.0" height="28" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<text x="496" y="686" font-size="22" text-anchor="start" font-weight="900">5%</text>
+<line x1="560" y1="338" x2="560" y2="694" stroke="#1E1716" stroke-width="3"/>
+<text x="576" y="490" font-size="19" text-anchor="start" font-weight="800">Baked or</text>
+<text x="576" y="514" font-size="19" text-anchor="start" font-weight="800">simmered,</text>
+<text x="576" y="538" font-size="19" text-anchor="start" font-weight="800">stirred in</text>
+<text x="40" y="740" font-size="21" text-anchor="start" font-weight="900">Even after 2.5 hours, 5% was still there.</text>
+</svg>
