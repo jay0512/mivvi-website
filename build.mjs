@@ -696,7 +696,6 @@ function postPage(p) {
       <h1>${esc(p.title)}</h1>
       <p class="lede post-lede">${esc(p.description)}</p>
       <p class="byline">By <a href="/about/">the Mivvi team</a> · <time datetime="${p.published}">${postDate(p.published)}</time>${p.updated ? ` · Updated <time datetime="${p.updated}">${postDate(p.updated)}</time>` : ''} · ${p.minutes} min read</p>
-      <p class="disclosure">Written by the Mivvi team with AI help.${p.sources.length ? ' Every fact is checked against the sources below.' : ''}</p>
     </div>
   </div>
   ${stepBar(p)}
@@ -724,6 +723,7 @@ function postPage(p) {
         ${p.faq.map((f, n) => `<div class="qa-item" id="q${n + 1}"><h3>${esc(f.q)}</h3><p class="qa-answer">${esc(f.a)}</p></div>`).join('')}
       </section>` : ''}
       ${reelsHere.length ? `<section class="flat" aria-labelledby="rr-title"><h2 id="rr-title">Watch the reels</h2><ul class="cards">${reelsHere.map(linkCard).join('')}</ul></section>` : ''}
+      <p class="disclosure">Written by the Mivvi team with AI help.${p.sources.length ? ' Every fact is checked against the sources below.' : ''}</p>
       ${p.sources.length ? `<section class="sources flat" aria-labelledby="src-title"><h2 id="src-title">Sources</h2><ul>${p.sources.map(x => `<li>${sourceItem(x)}</li>`).join('')}</ul></section>` : ''}
       ${p.updated ? `<p class="updated">Last updated <time datetime="${p.updated}">${postDate(p.updated)}</time>${p.updateNote ? `: ${esc(p.updateNote)}` : '.'}</p>` : ''}
     </div>

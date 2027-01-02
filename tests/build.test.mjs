@@ -396,3 +396,10 @@ test('plain-text copy turns stat and warning blocks into quotes', () => {
   const md = site.read('blog/full-post.md');
   assert.ok(!md.includes(':::'), md);
 });
+test('AI disclosure sits at the end, after the article, just above the sources', () => {
+  const h = site.read('blog/full-post/index.html');
+  const d = h.indexOf('class="disclosure"');
+  assert.ok(d > h.indexOf('<article class="post-body'), 'disclosure should come after the article');
+  assert.ok(d < h.indexOf('id="src-title"'), 'disclosure should come before the sources');
+  assert.ok(d > h.indexOf('</article>'));
+});

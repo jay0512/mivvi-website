@@ -470,7 +470,7 @@ html:has(.steps) { scroll-padding-top: 90px; }
 .toc { border-left: 6px solid var(--teal); padding-left: 18px; }
 .toc h2 { font-size: 1.2rem; margin-bottom: 8px; }
 .toc ol { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; font-weight: 600; }
-.disclosure { font-size: .95rem; font-weight: 600; background: var(--white); border: 2px solid var(--ink); border-radius: 12px; padding: 10px 14px; }
+.disclosure { font-size: .95rem; color: #5c4c45; margin: 8px 0 0; }
 .updated { font-size: .95rem; color: #5c4c45; }
 .sources a { font-weight: 700; }
 .guide-link { font-weight: 700; font-size: 1.1rem; background: var(--yellow); border: var(--line); border-radius: 14px; padding: 14px 18px; box-shadow: var(--pop-sm); }
