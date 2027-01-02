@@ -37,7 +37,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 24 | Why do mosquitoes bite some people more? | Your skin's smell (2022 Rockefeller study) | Everyday | | published: /blog/mosquitoes-bite-some-people-more/ |
 | 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | published: /blog/airplane-windows-round-tiny-hole/ |
 | 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | todo |
-| 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | todo |
+| 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | published: /blog/why-prices-end-in-99/ |
 | 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | todo |
 | 29 | Why does the new year start on January 1? | Roman politics; not everyone has always used it | History | | todo |
 | 30 | Why are school buses yellow? | A 1939 meeting picked the color to be easy to see | History | | todo |
