@@ -49,6 +49,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 
 - One specific question, answered in the first sentence under each `##` heading (headings are questions).
 - 1 to 4 tags from the fixed list in `src/blog.mjs` (food, health, science, myths, phones, tech, privacy, money, home, travel, family, cars, history, animals). The blog page filters by them. Add a new tag there only when several posts need it.
+- Diagrams: a `:::diagram <name>` block with a one-line caption puts content/blog/diagrams/<name>.svg in the page. Draw only what the post says, with a title and description for screen readers. The drawings are made by scripts/make-diagrams.py.
 - Facts only from sources read directly; official pages first. Anything unverifiable is cut.
 - About 900 to 1,400 words. A short checklist box, 3 quick answers, a sources list.
 - Instructions follow a light version of ASD-STE100 (Simplified Technical English): one instruction per sentence starting with the verb, steps under about 20 words, one name per thing, numbers instead of vague words, condition before action. The rest of the post keeps a warm, plain voice.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 620" role="img" aria-labelledby="elevator-buttons-t elevator-buttons-d" font-weight="700" fill="#1E1716">
+<title id="elevator-buttons-t">Which elevator button actually works</title>
+<desc id="elevator-buttons-d">Two elevator buttons. Left, the door-open button, with arrows pointing apart: it works and holds the doors for someone coming. Right, the door-close button, with arrows pointing together: in many US elevators it will not close the doors faster. Below: doors must stay fully open at least 3 seconds after a call from inside the car under the 2010 ADA Standards, and in firefighter mode the doors close only while a firefighter holds the close button.</desc>
+<rect x="40" y="30" width="300" height="420" rx="22" fill="#63BFB3" stroke="#1E1716" stroke-width="4"/>
+<circle cx="190" cy="150" r="78" fill="#FBEFD5" stroke="#1E1716" stroke-width="5"/>
+<line x1="190" y1="112" x2="190" y2="188" stroke="#1E1716" stroke-width="5"/>
+<path d="M148,150 l30,-22 v44 z M232,150 l-30,-22 v44 z" fill="#1E1716"/>
+<text x="190" y="280" font-size="30" text-anchor="middle" font-weight="900">Door open</text>
+<text x="190" y="320" font-size="24" text-anchor="middle" font-weight="700">Works. It holds</text>
+<text x="190" y="350" font-size="24" text-anchor="middle" font-weight="700">the doors for</text>
+<text x="190" y="380" font-size="24" text-anchor="middle" font-weight="700">someone coming.</text>
+<rect x="380" y="30" width="300" height="420" rx="22" fill="#D59BB4" stroke="#1E1716" stroke-width="4"/>
+<circle cx="530" cy="150" r="78" fill="#FBEFD5" stroke="#1E1716" stroke-width="5"/>
+<line x1="530" y1="112" x2="530" y2="188" stroke="#1E1716" stroke-width="5"/>
+<path d="M488,128 l30,22 l-30,22 z M572,128 l-30,22 l30,22 z" fill="#1E1716"/>
+<text x="530" y="280" font-size="30" text-anchor="middle" font-weight="900">Door close</text>
+<text x="530" y="320" font-size="24" text-anchor="middle" font-weight="700">In many US</text>
+<text x="530" y="350" font-size="24" text-anchor="middle" font-weight="700">elevators, it won't</text>
+<text x="530" y="380" font-size="24" text-anchor="middle" font-weight="700">close them faster.</text>
+<text x="40" y="500" font-size="23" text-anchor="start" font-weight="700">Doors must stay fully open at least 3 seconds</text>
+<text x="40" y="530" font-size="23" text-anchor="start" font-weight="700">after a call from inside the car (2010 ADA Standards).</text>
+<text x="40" y="570" font-size="23" text-anchor="start" font-weight="700">In firefighter mode, the doors close only while</text>
+<text x="40" y="600" font-size="23" text-anchor="start" font-weight="700">a firefighter holds the close button down.</text>
+</svg>

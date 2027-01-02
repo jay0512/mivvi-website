@@ -42,6 +42,10 @@ That one trick explains almost everything about how they behave: why they're so 
 
 They listen to the noise, then play its mirror image so the two cancel out. [Apple says](https://support.apple.com/en-us/108918) that on AirPods with Active Noise Cancellation, "an outward-facing microphone or microphones detect external sounds," and the earbuds then "counter with anti-noise, canceling the external sounds before you hear them."
 
+:::diagram noise-canceling-waves
+The headphones add a flipped copy of the noise. Where one wave goes up, the other goes down, so much of the sound cancels.
+:::
+
 Some models also listen from the inside. Apple says "an inward-facing microphone listens inside your ear for unwanted internal sounds," and the AirPods counter those too. [Bose describes](https://www.bose.co.uk/stories/what-is-active-noise-cancellation) the same basic idea: its headphones have microphones that "read and analyse the sounds around you and emit opposite signals." [Sony's help guide](https://helpguide.sony.net/mdr/wh1000xm4/v1/en/contents/TP0002752738.html) says the noise canceling circuit "senses outside noise with built-in microphones" and sends a canceling signal to the headset.
 
 It works because sound is a wave of air pressure, and opposite waves subtract. A sound wave is made of tiny areas of higher and lower air pressure moving past your ear. Physicists call it destructive interference when two waves are "out of phase" and subtract. Georgia State University's [HyperPhysics](https://hyperphysics.gsu.edu/hbase/Sound/interf.html) explains that this happens when "the high pressure part of one wave coincides with the low pressure part of the other."

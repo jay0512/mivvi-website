@@ -87,6 +87,10 @@ Getting on and off matters too. The area close to the bus is called the danger z
 
 [Georgia's commercial driver manual](https://dds.georgia.gov/section-10) gives the size. The danger zone "may extend as much as 30 feet from the front bumper with the first 10 feet being the most dangerous." It also covers 10 feet on the left and right sides and 10 feet behind the rear bumper. The left side is always dangerous because of passing cars.
 
+:::diagram school-bus-danger-zone
+The danger zone, using the distances in Georgia's driver manual and NHTSA's advice for kids. Rules and procedures can differ from state to state.
+:::
+
 **If you're driving**, [NHTSA says](https://webharvest.gov/congress115th/20181203191356/https://www.nhtsa.gov/road-safety/school-bus-safety):
 
 - **Flashing yellow lights:** slow down and get ready to stop.

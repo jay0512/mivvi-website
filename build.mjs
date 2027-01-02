@@ -20,6 +20,12 @@ const { reels } = loadReels(process.env.DATA_ROOT ? resolve(process.env.DATA_ROO
 const { posts, hubs } = loadBlog(contentDir, { reelSlugs: new Set(reels.map(r => r.slug)), includeDrafts: process.env.BLOG_DRAFTS === '1' });
 for (const p of posts) p.og = existsSync(join(contentDir, 'blog/og', `${p.slug}.png`)) ? `/blog/${p.slug}/og.png` : null;
 for (const p of posts) if (p.slug === 'index' || hubs.some(h => h.key === p.slug)) throw new Error(`${p.slug}.md: that name is taken by a hub or the blog index. Rename the file.`);
+// Diagrams are drawn in content/blog/diagrams/<name>.svg and placed in the page itself, so they use the site's fonts.
+for (const p of posts) p.html = p.html.replace(/<div class="diagram-art" data-diagram="([a-z0-9-]+)"><\/div>/g, (_, name) => {
+  const file = join(contentDir, 'blog/diagrams', `${name}.svg`);
+  if (!existsSync(file)) throw new Error(`${p.slug}.md: there's no drawing at content/blog/diagrams/${name}.svg.`);
+  return `<div class="diagram-art">${readFileSync(file, 'utf8').replace(/<\?xml[^>]*>\s*/, '').trim()}</div>`;
+});
 
 // ---------- Site settings ----------
 // The live address. On Vercel this follows the project's main domain automatically,
@@ -823,6 +829,15 @@ const postBodyText = (p, h) => {
   // Same line rules as the renderer: markers are matched after trimming, so stray spaces don't matter.
   const lines = p.body.trim().split('\n'), out = [];
   for (let i = 0; i < lines.length; i++) {
+    const d = lines[i].trim().match(/^:::diagram\s+[a-z0-9-]+$/);
+    if (d) {
+      // A drawing becomes its caption, so plain-text readers get what it shows.
+      const inner = [];
+      while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].trim());
+      const caption = inner.filter(Boolean).join(' ');
+      if (caption) out.push(`> **Diagram:** ${caption}`);
+      continue;
+    }
     const m = lines[i].trim().match(/^:::(tip|warning|stat)\s*(.*)$/);
     if (m) {
       // Callouts and number panels become quotes, so plain-text readers never see raw markers.

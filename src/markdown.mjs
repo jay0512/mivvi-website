@@ -1,6 +1,7 @@
 // A small Markdown renderer for blog posts. No dependencies.
 // Supports: ## and ### headings, paragraphs, **bold**, *italic*, [links](url),
-// - bulleted and 1. numbered lists, > quotes, :::tip / :::warning callouts, and :::prompt copy boxes.
+// - bulleted and 1. numbered lists, > quotes, :::tip / :::warning callouts, :::prompt copy boxes
+// and :::diagram <name> drawings (the lines inside are the caption).
 // Raw HTML is always escaped. Only http(s), mailto, / and # links are allowed.
 
 const escapeHtml = (s) => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -59,6 +60,15 @@ export function renderMarkdown(src) {
         const inner = [];
         while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i]);
         out.push(`<aside class="callout callout-${m[1]}">${blocks(inner.join('\n'), true)}</aside>`);
+        continue;
+      }
+      if ((m = line.match(/^:::diagram\s+([a-z0-9-]+)$/))) {
+        // The build swaps the placeholder for the drawing in content/blog/diagrams/<name>.svg.
+        flush();
+        const inner = [];
+        while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].trim());
+        const caption = inner.filter(Boolean).join(' ');
+        out.push(`<figure class="diagram"><div class="diagram-art" data-diagram="${m[1]}"></div>${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`);
         continue;
       }
       if ((m = line.match(/^:::stat\s+(\S.*)$/))) {

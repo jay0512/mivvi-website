@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, existsSync, cpSync, writeFileSync } from 'node:fs';
+import * as fsAll from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -450,4 +451,33 @@ test('blog filter script: reads the tag from the address and keeps it there', ()
   const js = site.read('app.js');
   assert.ok(js.includes('[data-blog-filter]') && js.includes("addEventListener('hashchange', fromHash)"));
   assert.ok(js.includes("history.replaceState(history.state, '', tag ? `#${tag}`"));
+});
+
+test('diagrams: the drawing goes into the page itself, with its caption, and the Markdown copy gets the caption', () => {
+  const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
+  fsAll.cpSync('tests/fixtures/content', content, { recursive: true });
+  fsAll.mkdirSync(join(content, 'blog/diagrams'));
+  fsAll.writeFileSync(join(content, 'blog/diagrams/waves.svg'), '<?xml version="1.0"?>\n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" role="img" aria-labelledby="w-t"><title id="w-t">Two waves</title></svg>\n');
+  fsAll.writeFileSync(join(content, 'blog/drawn.md'), ['---','title: Drawn','description: A post with a diagram.','published: 2026-01-01','topic: AI','tags:','  - science','---','Intro.','',':::diagram waves','Two waves **cancel** out.',':::',''].join('\n'));
+  execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' });
+  const h = fsAll.readFileSync(join(out, 'blog/drawn/index.html'), 'utf8');
+  assert.match(h, /<figure class="diagram"><div class="diagram-art"><svg [^>]*role="img"[^>]*><title id="w-t">Two waves<\/title><\/svg><\/div><figcaption>Two waves <strong>cancel<\/strong> out\.<\/figcaption><\/figure>/);
+  assert.ok(!h.includes('<?xml') && !h.includes('data-diagram'));
+  assert.ok(fsAll.readFileSync(join(out, 'blog/drawn.md'), 'utf8').includes('> **Diagram:** Two waves **cancel** out.'));
+});
+test('diagrams: a missing drawing stops the build and names the file', () => {
+  const content = mkdtempSync(join(tmpdir(), 'mivvi-c-')), out = mkdtempSync(join(tmpdir(), 'mivvi-o-'));
+  fsAll.cpSync('tests/fixtures/content', content, { recursive: true });
+  fsAll.writeFileSync(join(content, 'blog/undrawn.md'), ['---','title: Undrawn','description: D.','published: 2026-01-01','topic: AI','tags:','  - science','---',':::diagram nope',':::',''].join('\n'));
+  assert.throws(() => execFileSync('node', ['build.mjs'], { env: { ...process.env, CONTENT_DIR: content, OUT_DIR: out }, stdio: 'pipe' }), (e) => String(e.stderr).includes('content/blog/diagrams/nope.svg'));
+});
+test('diagrams: every drawing used by a real post exists and is labeled for screen readers', () => {
+  const dir = 'content/blog/diagrams';
+  for (const f of fsAll.readdirSync(dir)) {
+    const svg = fsAll.readFileSync(join(dir, f), 'utf8');
+    assert.match(svg, /role="img"/, f); assert.match(svg, /<title id=/, f); assert.match(svg, /<desc id=/, f);
+  }
+  const used = fsAll.readdirSync('content/blog').filter(f => f.endsWith('.md')).flatMap(f => [...fsAll.readFileSync(join('content/blog', f), 'utf8').matchAll(/^:::diagram\s+(\S+)/gm)].map(m => m[1]));
+  assert.equal(used.length, 5);
+  for (const n of used) assert.ok(fsAll.existsSync(join(dir, `${n}.svg`)), n);
 });

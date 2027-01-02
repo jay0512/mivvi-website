@@ -44,6 +44,10 @@ The same goes for a lot of crosswalk buttons in big cities. People call these pl
 
 Often not, at least not for you. [CBS Boston reported](https://www.cbsnews.com/boston/news/door-close-elevator-button-dont-work-placebo) that working close-door buttons "have been phased out" since the Americans with Disabilities Act of 1990. Karen Penafiel, who heads the trade group National Elevator Industry, told the station: "The riding public would not be able to make those doors close any faster."
 
+:::diagram elevator-buttons
+The door-open button is the one that reliably works. The close button is still there for firefighters.
+:::
+
 An elevator technician with almost 50 years of experience in New York City was blunter. "The door close button will not close the doors no matter how many times you push it," he said in a NOVA film, [as PBS NOVA reported](https://www.pbs.org/wgbh/nova/insidenova/2010/11/door-close-button.html). NOVA also quoted a 2008 New Yorker story: "In most elevators, at least in any built or installed since the early nineties, the door-close button doesn't work."
 
 It isn't always a fake, though. Penafiel told [ABC7 in San Francisco](https://abc7news.com/technology/does-the-elevator-close-door-button-really-work/3187917/): "People think it is merely a placebo button and it's not." In her telling, the doors must first stay open for a set time, and "once that waiting time is over, the close button will have full functionality." So on some elevators it can shave off a moment at the end. On many others, it's switched off for regular riders. From inside the car, you can't tell which kind you're in.

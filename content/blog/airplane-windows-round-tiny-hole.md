@@ -37,6 +37,10 @@ That tiny hole in the window is part of the same story. It makes sure the right 
 
 Airplane windows are round because a sharp corner concentrates stress in one small spot, and a curve spreads it out. The FAA explains that a stress concentration is "a very localized area of much higher stress than the surrounding area." With modern windows, [the FAA says](https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV), "the stress flows freely around the curved edges with minimal build up." With a squarish window, it "cannot smoothly flow around the abrupt corners."
 
+:::diagram airplane-window-corners-panes
+Sharp corners concentrate stress; curves spread it. The tiny hole in the middle pane means the outer pane carries the cabin pressure.
+:::
+
 This matters because a jet's cabin is pressurized. The air inside pushes outward on the skin every flight, then the pressure drops after landing. Each cycle flexes the metal a little. Where stress is concentrated, those small flexes can start a crack.
 
 The sharper the corner, the worse it gets. A [University of Cambridge teaching page](https://doitpoms.ac.uk/tlplib/brittle_fracture/crack_tip_stress.php) on cracks puts it plainly: for a sharp crack, "the stress would be much greater at the crack tip."

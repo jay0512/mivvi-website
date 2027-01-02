@@ -51,6 +51,10 @@ Their experiments show where the line falls:
 - **$3.59 vs. $3.60:** the first digit stays the same, and the 9 ending made no real difference.
 - **Far-away comparisons:** when students compared a $3.99 or $4.00 pen to another pen $1 away, the 9 ending felt lower. At a $2 gap, the difference went away.
 
+:::diagram prices-left-digit
+From Thomas and Morwitz's pen experiments: the 9 ending mattered when it changed the first digit.
+:::
+
 So the trick works best when you compare two close prices, like two brands side by side on a shelf.
 
 ## Do .99 prices actually make people buy more?

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 820" role="img" aria-labelledby="airplane-window-corners-panes-t airplane-window-corners-panes-d" font-weight="700" fill="#1E1716">
+<title id="airplane-window-corners-panes-t">Why airplane windows are round, and what the tiny hole does</title>
+<desc id="airplane-window-corners-panes-d">Top: a square window with stress bursts at all four sharp corners, next to a rounded window with lines flowing smoothly around its curved edge. Bottom: a side view of the three panes, from the cabin outward. The inner scratch pane is nearest the cabin, the middle pane has a tiny breather hole, and the outer pane takes the pressure. An arrow shows the air between the panes, at cabin pressure, passing through the hole to the outer pane.</desc>
+<text x="40" y="44" font-size="30" text-anchor="start" font-weight="900">Why round?</text>
+<rect x="70" y="110" width="220" height="170" fill="#63BFB3" stroke="#1E1716" stroke-width="5"/>
+<circle cx="70" cy="110" r="22" fill="#FF4D4D" fill-opacity=".55"/>
+<line x1="98.0" y1="110.0" x2="110.0" y2="110.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="89.8" y1="129.8" x2="98.3" y2="138.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="70.0" y1="138.0" x2="70.0" y2="150.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="50.2" y1="129.8" x2="41.7" y2="138.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="42.0" y1="110.0" x2="30.0" y2="110.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="50.2" y1="90.2" x2="41.7" y2="81.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="70.0" y1="82.0" x2="70.0" y2="70.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="89.8" y1="90.2" x2="98.3" y2="81.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="290" cy="110" r="22" fill="#FF4D4D" fill-opacity=".55"/>
+<line x1="318.0" y1="110.0" x2="330.0" y2="110.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="309.8" y1="129.8" x2="318.3" y2="138.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="290.0" y1="138.0" x2="290.0" y2="150.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="270.2" y1="129.8" x2="261.7" y2="138.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="262.0" y1="110.0" x2="250.0" y2="110.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="270.2" y1="90.2" x2="261.7" y2="81.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="290.0" y1="82.0" x2="290.0" y2="70.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="309.8" y1="90.2" x2="318.3" y2="81.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="70" cy="280" r="22" fill="#FF4D4D" fill-opacity=".55"/>
+<line x1="98.0" y1="280.0" x2="110.0" y2="280.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="89.8" y1="299.8" x2="98.3" y2="308.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="70.0" y1="308.0" x2="70.0" y2="320.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="50.2" y1="299.8" x2="41.7" y2="308.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="42.0" y1="280.0" x2="30.0" y2="280.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="50.2" y1="260.2" x2="41.7" y2="251.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="70.0" y1="252.0" x2="70.0" y2="240.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="89.8" y1="260.2" x2="98.3" y2="251.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="290" cy="280" r="22" fill="#FF4D4D" fill-opacity=".55"/>
+<line x1="318.0" y1="280.0" x2="330.0" y2="280.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="309.8" y1="299.8" x2="318.3" y2="308.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="290.0" y1="308.0" x2="290.0" y2="320.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="270.2" y1="299.8" x2="261.7" y2="308.3" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="262.0" y1="280.0" x2="250.0" y2="280.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="270.2" y1="260.2" x2="261.7" y2="251.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="290.0" y1="252.0" x2="290.0" y2="240.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<line x1="309.8" y1="260.2" x2="318.3" y2="251.7" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<text x="180.0" y="352" font-size="24" text-anchor="middle" font-weight="900">Sharp corners:</text>
+<text x="180.0" y="382" font-size="22" text-anchor="middle" font-weight="700">stress piles up in one spot</text>
+<rect x="460" y="110" width="200" height="170" rx="66" fill="#63BFB3" stroke="#1E1716" stroke-width="5"/>
+<rect x="442" y="92" width="236" height="206" rx="84" fill="none" stroke="#FFC400" stroke-width="6"/>
+<rect x="442" y="92" width="236" height="206" rx="84" fill="none" stroke="#1E1716" stroke-width="1.5" stroke-dasharray="3 9"/>
+<rect x="426" y="76" width="268" height="238" rx="100" fill="none" stroke="#FFC400" stroke-width="6"/>
+<rect x="426" y="76" width="268" height="238" rx="100" fill="none" stroke="#1E1716" stroke-width="1.5" stroke-dasharray="3 9"/>
+<text x="560.0" y="352" font-size="24" text-anchor="middle" font-weight="900">Curves:</text>
+<text x="560.0" y="382" font-size="22" text-anchor="middle" font-weight="700">stress flows around the edge</text>
+<line x1="40" y1="420" x2="680" y2="420" stroke="#1E1716" stroke-width="2" stroke-dasharray="4 8"/>
+<text x="40" y="470" font-size="30" text-anchor="start" font-weight="900">The three panes, seen from the side</text>
+<text x="40" y="520" font-size="24" text-anchor="start" font-weight="900">Cabin</text>
+<text x="680" y="520" font-size="24" text-anchor="end" font-weight="900">Outside</text>
+<rect x="140" y="540" width="22" height="200" rx="8" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<rect x="350" y="540" width="30" height="86.0" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="350" y="654.0" width="30" height="86.0" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="560" y="540" width="46" height="200" rx="8" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<path d="M190,640.0 H546" fill="none" stroke="#1E1716" stroke-width="5" stroke-linecap="round"/>
+<path d="M550,640.0 l-18,-11 v22 z" fill="#1E1716"/>
+<text x="182" y="676.0" font-size="20" text-anchor="start" font-weight="800">Air at</text>
+<text x="182" y="700.0" font-size="20" text-anchor="start" font-weight="800">cabin pressure</text>
+<text x="151" y="780" font-size="22" text-anchor="middle" font-weight="900">Inner</text>
+<text x="151" y="806" font-size="20" text-anchor="middle" font-weight="700">scratch pane</text>
+<text x="365" y="780" font-size="22" text-anchor="middle" font-weight="900">Middle</text>
+<text x="365" y="806" font-size="20" text-anchor="middle" font-weight="700">tiny breather hole</text>
+<text x="583" y="780" font-size="22" text-anchor="middle" font-weight="900">Outer</text>
+<text x="583" y="806" font-size="20" text-anchor="middle" font-weight="700">takes the pressure</text>
+</svg>

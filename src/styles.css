@@ -541,3 +541,16 @@ html:has(.steps) { scroll-padding-top: 90px; }
   .blog-tags::-webkit-scrollbar { display: none; }
   .blog-tags .chip-btn { flex: none; }
 }
+
+/* ---------- Diagrams in posts ---------- */
+.diagram { margin: .4em 0; display: grid; gap: 12px; }
+.diagram-art { border: var(--line); border-radius: var(--radius); background: var(--white); box-shadow: var(--pop); padding: clamp(8px, 2vw, 18px); }
+.diagram-art svg { display: block; width: 100%; height: auto; }
+.diagram figcaption { font-size: 1rem; line-height: 1.5; font-weight: 600; }
+@media (max-width: 600px) {
+  /* Edge to edge on phones, so the labels inside stay readable. */
+  .diagram-art { margin-inline: calc(var(--gutter) * -1); border-inline: 0; border-radius: 0; box-shadow: none; padding: 4px; }
+  /* Inside a numbered step, also reach back under the step number. */
+  .step-text > .diagram .diagram-art { margin-left: calc(var(--gutter) * -1 - 52px); }
+  .diagram figcaption { padding-inline: 2px; }
+}
