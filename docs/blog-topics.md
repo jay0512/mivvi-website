@@ -35,7 +35,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 22 | Is cracking your knuckles bad for you? | One doctor cracked one hand for decades to find out | Everyday | | published: /blog/is-cracking-knuckles-bad-for-you/ |
 | 23 | Why do you jerk awake just as you fall asleep? | A "hypnic jerk", and most people get them | Everyday | | published: /blog/hypnic-jerk-falling-asleep/ |
 | 24 | Why do mosquitoes bite some people more? | Your skin's smell (2022 Rockefeller study) | Everyday | | published: /blog/mosquitoes-bite-some-people-more/ |
-| 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | todo |
+| 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | published: /blog/airplane-windows-round-tiny-hole/ |
 | 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | todo |
 | 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | todo |
 | 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | todo |
