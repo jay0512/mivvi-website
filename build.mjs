@@ -484,12 +484,15 @@ function topicPage(t) {
 // ---------- Quick answers hub ----------
 // Every question, grouped by topic, in the plain question-and-answer shape people type into ChatGPT or Google.
 function answersPage() {
-  const all = newest.flatMap(r => faqOf(r).map(f => ({ ...f, r })));
+  const all = [
+    ...newest.flatMap(r => faqOf(r).map(f => ({ ...f, topic: r.topic, href: url(r), more: `Watch the reel: ${r.title}` }))),
+    ...posts.flatMap(p => p.faq.map(f => ({ ...f, topic: p.topic, href: postUrl(p), more: `Read the post: ${p.title}` }))),
+  ];
   const jsonld = [ORG, breadcrumbs([['Mivvi', '/'], ['Quick answers', '/answers/']]), faqLd(all)];
-  const groups = usedTopics.map(t => [t, all.filter(x => x.r.topic === t)]).filter(([, l]) => l.length);
+  const groups = usedTopics.map(t => [t, all.filter(x => x.topic === t)]).filter(([, l]) => l.length);
   return head({
     title: 'Quick answers about everyday tech | Mivvi',
-    description: `${all.length} short, sourced answers about how phones, AI, chips, card payments and everyday things really work. Each one links to a short animated reel.`,
+    description: `${all.length} short, sourced answers about how phones, AI, chips, card payments and everyday things really work. Each one links to a short animated reel or a longer guide.`,
     path: '/answers/', jsonld,
   }) + siteHeader() + `
 <main id="main">
@@ -508,7 +511,7 @@ function answersPage() {
         ${list.map(x => `<div class="qa-item" data-q>
           <h3>${esc(x.q)}</h3>
           <p class="qa-answer">${esc(x.a)}</p>
-          <a class="qa-more" href="${url(x.r)}">Watch the reel: ${esc(x.r.title)}</a>
+          <a class="qa-more" href="${x.href}">${esc(x.more)}</a>
         </div>`).join('')}
       </section>`).join('')}
     </div>
@@ -598,10 +601,10 @@ Every reel has a page with the full script, short question-and-answer pairs and 
 ## Reels
 ${newest.map(r => `- [${r.title}](${abs(`/reels/${r.slug}.md`)}): ${r.description}`).join('\n')}
 
-${posts.length ? `## Guides
-${posts.map(p => `- [${p.title}](${abs(`/blog/${p.slug}.md`)}): ${p.description}`).join('\n')}
+${usedTopics.map(t => [t, posts.filter(p => p.topic === t)]).filter(([, l]) => l.length).map(([t, l]) => `## Guides: ${t}
+${l.map(p => `- [${p.title}](${abs(`/blog/${p.slug}.md`)}): ${p.description}`).join('\n')}
 
-` : ''}## Topics
+`).join('')}## Topics
 ${usedTopics.map(t => `- [${TOPICS[t].heading}](${abs(topicUrl(t))}): ${TOPICS[t].intro}`).join('\n')}
 
 ## Optional
@@ -673,7 +676,9 @@ function postPage(p) {
   const hub = hubOf(p);
   const crumbs = [['Mivvi', '/'], ['Blog', '/blog/'], ...(hub ? [[hub.title, hubUrl(hub)]] : []), [p.title, postUrl(p)]];
   const siblings = posts.filter(x => p.translationOf && x.translationOf === p.translationOf);
-  const more = hub ? hub.posts.filter(x => x !== p).slice(0, 3) : [];
+  // Hub posts first; otherwise posts on the same topic, topped up with the newest, so every post links onward.
+  const more = hub ? hub.posts.filter(x => x !== p).slice(0, 3)
+    : [...posts.filter(x => x !== p && x.topic === p.topic), ...posts.filter(x => x !== p && x.topic !== p.topic)].slice(0, 3);
   const reelsHere = p.relatedReels.map(slug => reels.find(r => r.slug === slug));
   const jsonld = [breadcrumbs(crumbs), blogPostingLd(p), ...(p.faq.length ? [faqLd(p.faq)] : [])];
   return head({
@@ -725,7 +730,7 @@ function postPage(p) {
   </div>
   ${more.length ? `<section class="related" aria-labelledby="more-title">
     <div class="wrap">
-      <div class="section-head"><h2 id="more-title">More in ${esc(hub.title)}</h2></div>
+      <div class="section-head"><h2 id="more-title">${hub ? `More in ${esc(hub.title)}` : 'Keep reading'}</h2></div>
       <ul class="cards">${more.map(postCard).join('')}</ul>
     </div>
   </section>` : ''}
@@ -796,6 +801,15 @@ const postBodyText = (p, h) => {
   // Same line rules as the renderer: markers are matched after trimming, so stray spaces don't matter.
   const lines = p.body.trim().split('\n'), out = [];
   for (let i = 0; i < lines.length; i++) {
+    const m = lines[i].trim().match(/^:::(tip|warning|stat)\s*(.*)$/);
+    if (m) {
+      // Callouts and number panels become quotes, so plain-text readers never see raw markers.
+      const inner = [];
+      while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].replace(/\s+$/, ''));
+      const label = m[1] === 'stat' ? m[2].trim() : { tip: 'Quick tip', warning: 'Watch out' }[m[1]];
+      out.push(...inner.join('\n').trim().split('\n').map((l, n) => `> ${n ? '' : m[1] === 'stat' ? `**${label}** ` : `**${label}:** `}${l}`));
+      continue;
+    }
     if (lines[i].trim() !== ':::prompt') { out.push(lines[i]); continue; }
     const inner = [];
     while (++i < lines.length && lines[i].trim() !== ':::') inner.push(lines[i].replace(/\s+$/, ''));

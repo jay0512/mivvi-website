@@ -125,7 +125,8 @@ test('markdown copy tolerates stray spaces around prompt markers', async () => {
   const md = fs.readFileSync(join(out, 'blog/loose-prompt.md'), 'utf8');
   assert.ok(md.includes('```text\nSay hello.\n```'), md);
   assert.ok(!md.includes(':::prompt'));
-  assert.ok(md.includes(':::tip\nKeep this tip.'));
+  assert.ok(md.includes('> **Quick tip:** Keep this tip.'), md);
+  assert.ok(!md.includes(':::'), 'no raw block markers in the plain-text copy');
 });
 test('checklist box heading can be set per post, default stays "For your parents"', async () => {
   const fs = await import('node:fs');
@@ -372,4 +373,26 @@ test('Facebook Page and contact email appear in the footer, about page and brand
   assert.equal(org.email, 'watchmivvi@gmail.com');
   const md = site.read('about.md');
   assert.ok(md.includes(fb) && md.includes('watchmivvi@gmail.com'), 'plain-text about lists both');
+});
+
+test('posts outside a hub link to other posts under "Keep reading"', () => {
+  const h = site.read('blog/minimal-post/index.html');
+  const more = h.slice(h.indexOf('id="more-title"'));
+  assert.ok(h.includes('<h2 id="more-title">Keep reading</h2>'), 'section shown');
+  assert.ok(more.includes('href="/blog/full-post/"'), 'links a same-topic post');
+  assert.ok(!more.includes('href="/blog/minimal-post/"'), 'never links itself');
+});
+test('quick answers page includes the blog posts\' answers', () => {
+  const h = site.read('answers/index.html');
+  assert.ok(h.includes('Can scammers clone a voice?'));
+  assert.ok(h.includes('href="/blog/full-post/"'), 'links the post');
+  const faq = jsonld(h).find(j => j['@type'] === 'FAQPage');
+  assert.ok(faq.mainEntity.some(q => q.name === 'Can scammers clone a voice?'));
+});
+test('llms.txt groups guides by topic', () => {
+  assert.match(site.read('llms.txt'), /## Guides: AI\n[\s\S]*blog\/full-post\.md/);
+});
+test('plain-text copy turns stat and warning blocks into quotes', () => {
+  const md = site.read('blog/full-post.md');
+  assert.ok(!md.includes(':::'), md);
 });
