@@ -17,7 +17,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 9 | Why does your phone battery die in the cold, then come back? | The battery is fine; the chemistry slows down | Phones | | published: /blog/phone-battery-dies-in-cold/ |
 | 10 | Why do flights still ask for airplane mode? | Radio noise in pilots' headsets, not a falling plane | Phones | | todo |
 | 11 | Does a charger left plugged in use power? | A little; which devices use the most standby power | Home | | todo |
-| 12 | How do noise-canceling headphones erase sound? | They play the noise back, flipped upside down | Everyday | | todo |
+| 12 | How do noise-canceling headphones erase sound? | They play the noise back, flipped upside down | Everyday | | published: /blog/how-noise-canceling-headphones-work/ |
 | 13 | Why can you tap your card without a PIN, and is it safe? | Tap limits and fraud checks | Money | bank-fraud-score, apple-pay-no-signal (reels) | todo |
 | 14 | What is "System Data" eating your phone storage? | Caches and temporary files, and what's safe to clear | Phones | | todo |
 | 15 | Why does your car key fob reach farther held to your chin? | Your head works as an antenna | Everyday | | todo (weakest sourcing; backup) |
