@@ -69,7 +69,7 @@ Jay asked for the best 15 topics across many areas, researched and published ("m
 | # | Post (working title) | The surprise | Topic | Links to | Status |
 |---|---|---|---|---|---|
 | 44 | How accurate is Punxsutawney Phil? | NOAA scores him at roughly a third right | History | | published: /blog/how-accurate-is-punxsutawney-phil/ |
-| 45 | Do bears poop while they hibernate? | No: they form a fecal plug | Everyday | | planned |
+| 45 | Do bears poop while they hibernate? | No: they form a fecal plug | Everyday | | published: /blog/do-bears-poop-while-hibernating/ |
 | 46 | Why don't birds' feet freeze on ice? | A heat swap in their legs keeps feet just above freezing | Everyday | | planned |
 | 47 | Why do frozen pipes burst where there's no ice? | Ice squeezes trapped water to huge pressure | Home | | planned |
 | 48 | Why does a smoke alarm chirp in the middle of the night? | Weak batteries fail when the house is coldest | Home | | planned |
