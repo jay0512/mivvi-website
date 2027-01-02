@@ -42,6 +42,10 @@ Your phone is probably part of it too. Here's how it works, how one artist foole
 
 Much of it comes from phones with location turned on. Google explained the idea in a [2009 blog post](https://googleblog.blogspot.com/2009/08/bright-side-of-sitting-in-traffic.html), when it expanded its traffic map to all US highways and main roads. When you turn on location in Google Maps, Google wrote, "your phone sends anonymous bits of data back to Google describing how fast you're moving."
 
+:::diagram maps-traffic-colors
+Speeds from many phones color the map. Past patterns for that road turn them into an arrival time.
+:::
+
 One phone doesn't tell Google much. But Google said that when it combines your speed "with the speed of other phones on the road, across thousands of phones moving around a city at any given time," it gets "a pretty good picture of live traffic conditions." So if hundreds of phones on a highway are suddenly moving at walking pace, that stretch of road shows up as a jam.
 
 In its [2020 explainer](https://blog.google/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/), Google describes the same idea more briefly: "aggregate location data can be used to understand traffic conditions on roads all over the world." Aggregate means the data from many phones pooled together.

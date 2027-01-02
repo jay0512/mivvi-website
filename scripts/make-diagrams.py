@@ -417,3 +417,154 @@ for i,t in enumerate(['Viewing Information','Live Plus','Viewing Data','ACR']):
 svg('smart-tv-acr',720,590,'How smart TV tracking, called ACR, works',
  'A TV takes small samples of the picture and sends them off, where they are matched against a database of shows, movies and ads, and used for ads and recommendations. Some TVs capture up to 7,200 images an hour, according to The Markup, and it also sees what comes from your cable box, antenna and game console. To turn it off, look in settings for Viewing Information, Live Plus, Viewing Data or ACR.','\n'.join(b))
 print('batch 2 done')
+
+# ---------- shared helpers for later batches ----------
+def steps_list(b,items,y0=80,h=64,gap=18,fs=22,colors=(WHITE,TEAL,PINK,Y)):
+    for i,t in enumerate(items):
+        y=y0+i*(h+gap); c=colors[i%len(colors)]
+        b.append(box(40,y,640,h,c)); b.append(num(84,y+h/2,i+1,WHITE)); b.append(T(124,y+h/2+8,t,fs,weight=800))
+        if i<len(items)-1: b.append(arrow(360,y+h+1,360,y+h+gap-1,3))
+    return y0+len(items)*(h+gap)-gap
+def phone(x,y,w=60,h=104,fill=TEAL):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="12" fill="{INK}"/><rect x="{x+6}" y="{y+10}" width="{w-12}" height="{h-24}" rx="4" fill="{fill}"/>'
+def waves_from(cx,cy,n=3,r0=18,step=14,ang=0,spread=50):
+    o=[]
+    for k in range(n):
+        r=r0+k*step; a1=math.radians(ang-spread); a2=math.radians(ang+spread)
+        o.append(f'<path d="M{cx+r*math.cos(a1):.1f},{cy+r*math.sin(a1):.1f} A{r},{r} 0 0 1 {cx+r*math.cos(a2):.1f},{cy+r*math.sin(a2):.1f}" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>')
+    return ''.join(o)
+GREY='#5c4c45'
+
+# ---------- Batch 3: phones ----------
+# 1. Find My offline
+b=[T(40,44,'How a lost phone with no signal gets found',26,weight=900)]
+b.append(phone(60,110,fill=PINK)); b.append(waves_from(124,160,ang=0))
+b.append(T(90,250,'Your lost phone',19,'middle',900)); b.append(T(90,274,'sends a Bluetooth',18,'middle',700)); b.append(T(90,296,'signal',18,'middle',700))
+b.append(phone(270,110)); b.append(T(300,250,"A stranger's",19,'middle',900)); b.append(T(300,274,'Apple device nearby',18,'middle',700))
+b.append(arrow(340,160,440,160,4)); b.append(T(390,140,'encrypted',17,'middle',800))
+b.append(f'<path d="M470,190 a30,30 0 0 1 20,-52 a38,38 0 0 1 72,-6 a30,30 0 0 1 28,58 z" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(530,230,"Apple's servers",19,'middle',900))
+b.append(arrow(530,245,530,300,4))
+b.append(box(430,310,250,60,Y)); b.append(T(555,348,'Only you can see it',20,'middle',900))
+b.append(box(40,400,640,120,CREAM))
+b.append(T(64,438,'The stranger never sees your location, and',21,weight=800)); b.append(T(64,466,'the signal changes about every 15 minutes.',21,weight=800))
+b.append(T(64,500,'Some iPhones: found for up to 24 hours after turning off.',20,weight=700))
+svg('find-my-offline',720,540,'How Find My locates a phone with no signal',
+ "Your lost phone sends a short-range Bluetooth signal. A stranger's Apple device nearby picks it up and sends its location, encrypted, to Apple's servers, and only you can see it. The stranger never sees your location, and the signal changes about every 15 minutes. Some iPhones can be found for up to 24 hours after being turned off.",'\n'.join(b))
+
+# 2. Indoor location
+b=[T(40,44,'Indoors, your phone listens for other signals',26,weight=900)]
+b.append(f'<circle cx="620" cy="100" r="26" fill="{Y}" stroke="{INK}" stroke-width="3"/><rect x="580" y="92" width="80" height="16" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+b.append(T(570,106,'GPS satellite',18,'end',800))
+b.append(f'<path d="M585,125 L470,200" stroke="{INK}" stroke-width="3" stroke-dasharray="6 6"/>')
+b.append(f'<path d="M456,186 l28,28 M484,186 l-28,28" stroke="{RED}" stroke-width="6" stroke-linecap="round"/>')
+b.append(T(490,250,'Blocked by the roof',18,weight=800))
+b.append(f'<path d="M60,230 L250,140 L440,230 z" fill="{PINK}" stroke="{INK}" stroke-width="4"/><rect x="80" y="230" width="340" height="200" fill="{WHITE}" stroke="{INK}" stroke-width="4"/>')
+b.append(phone(220,300))
+b.append(f'<path d="M110,270 q20,-20 40,0 M120,282 q10,-10 20,0" fill="none" stroke="{INK}" stroke-width="3" stroke-linecap="round"/><circle cx="130" cy="294" r="4" fill="{INK}"/>')
+b.append(T(130,330,'Wi-Fi',19,'middle',900))
+b.append(f'<rect x="340" y="280" width="30" height="40" rx="6" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>'); b.append(T(355,350,'Bluetooth',17,'middle',900)); b.append(T(355,370,'beacon',17,'middle',900))
+b.append(f'<path d="M560,430 L600,300 L640,430 M572,390 h56 M585,345 h30" fill="none" stroke="{INK}" stroke-width="4"/>'); b.append(T(600,290,'Cell tower',18,'middle',900))
+b.append(T(40,480,'Outdoors, GPS is good to about 16 feet (4.9 m).',21,weight=900))
+b.append(T(40,512,'Indoors, Wi-Fi, cell towers and Bluetooth fill in.',21,weight=800))
+svg('indoor-location-signals',720,532,'How your phone finds you indoors without GPS',
+ "A GPS satellite's signal is blocked by a house roof. Inside, the phone uses Wi-Fi, a Bluetooth beacon and a cell tower nearby. Outdoors, GPS on a phone is good to about 16 feet, 4.9 meters. Indoors, Wi-Fi, cell towers and Bluetooth fill in.",'\n'.join(b))
+
+# 3. Maps traffic
+b=[T(40,44,'How Google Maps colors the road',26,weight=900)]
+segs=[(40,260,'#6fbf6f','Moving'),(260,480,'#f5a623','Slower'),(480,680,RED,'Stopped')]
+for x1,x2,c,l in segs:
+    b.append(f'<rect x="{x1}" y="170" width="{x2-x1}" height="40" fill="{c}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T((x1+x2)/2,244,l,20,'middle',900))
+for i,x in enumerate([90,190,320,390,430,520,570,620,660]):
+    gap=70 if x<260 else (40 if x<480 else 22)
+    b.append(phone(x-14,100,28,48))
+    b.append(f'<line x1="{x}" y1="150" x2="{x}" y2="168" stroke="{INK}" stroke-width="2" stroke-dasharray="3 3"/>')
+b.append(T(40,88,'Phones with location on send anonymous speed data',19,weight=800))
+b.append(box(40,280,310,110,WHITE)); b.append(T(195,322,'Live speeds',21,'middle',900)); b.append(T(195,352,'right now',21,'middle',900))
+b.append(box(370,280,310,110,WHITE)); b.append(T(525,322,'plus what this road',21,'middle',900)); b.append(T(525,352,'usually does then',21,'middle',900))
+b.append(arrow(360,394,360,432,4))
+b.append(box(40,440,640,66,Y)); b.append(T(360,481,'Your predicted arrival time',22,'middle',900))
+b.append(T(40,540,'Drivers add what phones can\'t: crashes, closed lanes.',20,weight=800))
+svg('maps-traffic-colors',720,560,'How Google Maps knows about traffic',
+ "Phones with location turned on send anonymous speed data. A road is colored green where traffic is moving, orange where it is slower and red where it has stopped. Live speeds are combined with what the road usually does at that time to predict your arrival time. Drivers add what phones can't, such as crashes and closed lanes.",'\n'.join(b))
+
+# 4. Battery in the cold
+b=[T(40,44,'Why a cold phone shuts off early',26,weight=900)]
+def batt(x,label,fill,dots,slow):
+    o=[f'<rect x="{x}" y="90" width="290" height="150" rx="16" fill="{fill}" stroke="{INK}" stroke-width="4"/>',f'<rect x="{x+290}" y="140" width="14" height="50" rx="4" fill="{INK}"/>']
+    for k,(dx,dy) in enumerate(dots):
+        o.append(f'<circle cx="{x+dx}" cy="{90+dy}" r="11" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+        if not slow: o.append(f'<path d="M{x+dx+16},{90+dy} h26" stroke="{INK}" stroke-width="3" stroke-linecap="round"/><path d="M{x+dx+46},{90+dy} l-8,-6 v12 z" fill="{INK}"/>')
+    o.append(T(x+145,278,label,22,'middle',900)); return ''.join(o)
+b.append(batt(40,'Warm: charge flows fast',TEAL,[(40,40),(80,100),(140,60),(190,110),(220,40)],False))
+b.append(batt(370,'Cold: charge moves slowly',CREAM,[(40,40),(80,100),(140,60),(190,110),(220,40)],True))
+for (x,y) in [(410,110),(610,120),(500,215)]: b.append(f'<path d="M{x},{y-12} v24 M{x-10},{y-6} l20,12 M{x-10},{y+6} l20,-12" stroke="{INK}" stroke-width="2.5" stroke-linecap="round"/>')
+b.append(box(40,310,640,110,WHITE))
+b.append(T(64,348,'A phone needs bursts of power right away. A cold',21,weight=800)); b.append(T(64,376,'battery can\'t keep up, so it can shut off at 40%.',21,weight=800))
+b.append(T(64,404,'Warm it up and the charge comes back.',21,weight=900))
+b.append(box(40,440,640,70,Y)); b.append(T(64,484,'Made for 32°F to 95°F (0°C to 35°C).',22,weight=900))
+svg('battery-cold',720,530,'Why a phone battery dies early in the cold',
+ "Two batteries. Warm: the charge flows fast. Cold: the charge moves slowly. A phone needs bursts of power right away, and a cold battery can't keep up, so the phone can shut off while it still shows 40%. Warm it up and the charge comes back. Phones are made for 32 to 95 degrees Fahrenheit, 0 to 35 Celsius.",'\n'.join(b))
+
+# 5. System Data
+b=[T(40,44,'What is in System Data?',26,weight=900)]
+parts=[('Apps',150,TEAL),('Photos',170,PINK),('Messages',90,Y),('System',100,WHITE),('System Data',130,CREAM)]
+x=40
+for lab,w,c in parts:
+    b.append(f'<rect x="{x}" y="90" width="{w}" height="60" fill="{c}" stroke="{INK}" stroke-width="3"/>')
+    b.append(T(x+w/2,176,lab,17 if len(lab)>8 else 18,'middle',900)); x+=w
+b.append(f'<rect x="{x-130}" y="84" width="130" height="72" fill="none" stroke="{INK}" stroke-width="6"/>')
+b.append(f'<path d="M{x-65},190 L{x-65},220 L520,220" fill="none" stroke="{INK}" stroke-width="3"/>')
+items=[('Built-in extras','Siri voices, fonts, dictionaries'),('Logs and caches','so apps and photos load faster'),('The Spotlight index','so search is quick'),('System files','like the Keychain, where passwords live')]
+for i,(h,s_) in enumerate(items):
+    y=240+i*72
+    b.append(box(40,y,640,60,WHITE if i%2 else CREAM)); b.append(T(64,y+38,h,21,weight=900)); b.append(T(300,y+38,s_,19,weight=700))
+b.append(box(40,540,640,70,Y)); b.append(T(64,570,"There's no button to clear it. Your iPhone",20,weight=900)); b.append(T(64,596,'clears caches on its own when it needs space.',20,weight=800))
+svg('system-data-storage',720,630,'What is inside System Data on an iPhone',
+ "A storage bar split into Apps, Photos, Messages, System and System Data, with System Data highlighted. Inside it: built-in extras like Siri voices, fonts and dictionaries; logs and caches, so apps and photos load faster; the Spotlight index, so search is quick; and system files like the Keychain, where passwords live. There's no button to clear it; your iPhone clears caches on its own when it needs space.",'\n'.join(b))
+
+# 6. Shazam
+b=[T(40,44,'How Shazam matches a song',26,weight=900)]
+import random; random.seed(7)
+b.append(T(40,96,'1. Keep only the loudest points of the sound',21,weight=900))
+b.append(f'<rect x="40" y="110" width="640" height="120" rx="10" fill="{INK}"/>')
+pts=[(random.randint(60,660),random.randint(125,215)) for _ in range(34)]
+for (x,y) in pts: b.append(f'<circle cx="{x}" cy="{y}" r="5" fill="{Y}"/>')
+b.append(T(40,254,'time →',17,weight=700,fill=GREY)); b.append(T(680,254,'a "constellation" of dots',17,'end',700,fill=GREY))
+b.append(T(40,306,'2. Slide your clip along each song until the dots line up',21,weight=900))
+b.append(f'<rect x="40" y="322" width="640" height="100" rx="10" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+song=[(x,y) for (x,y) in pts]
+sy=lambda y: 335+(y-125)*0.85
+for (x,y) in song: b.append(f'<circle cx="{x}" cy="{sy(y):.0f}" r="5" fill="{INK}"/>')
+cx0,cx1=300,460
+b.append(f'<rect x="{cx0}" y="314" width="{cx1-cx0}" height="116" rx="10" fill="{TEAL}" fill-opacity=".35" stroke="{INK}" stroke-width="4"/>')
+for (x,y) in song:
+    if cx0<x<cx1: b.append(f'<circle cx="{x}" cy="{sy(y):.0f}" r="11" fill="none" stroke="{RED}" stroke-width="3"/>')
+b.append(T(380,456,'Your clip: a few seconds',18,'middle',900))
+b.append(box(40,480,640,80,Y)); b.append(T(64,514,'Match! Noise adds dots but doesn\'t move the song\'s.',20,weight=900)); b.append(T(64,542,'Live versions and humming won\'t line up.',19,weight=700))
+svg('shazam-fingerprint',720,580,'How Shazam recognizes a song',
+ "Step 1: keep only the loudest points of the sound, shown as a constellation of dots over time. Step 2: slide your clip of a few seconds along each song until the dots line up. When they do, it's a match. Noise adds dots but doesn't move the song's dots. Live versions and humming won't line up.",'\n'.join(b))
+
+# 7. Airplane mode
+b=[T(40,44,'Why phones are off in the air',26,weight=900)]
+b.append(f'<path d="M300,100 h140 l30,-24 h16 l-14,30 h40 l10,-10 h12 l-6,20 l6,20 h-12 l-10,-10 h-40 l14,30 h-16 l-30,-24 h-140 q-14,-8 0,-16 z" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(phone(356,88,18,28,PINK))
+for tx in (80,240,400,560,660):
+    b.append(f'<path d="M{tx-22},360 L{tx},270 L{tx+22},360 M{tx-14},330 h28" fill="none" stroke="{INK}" stroke-width="4"/>')
+    b.append(f'<line x1="365" y1="120" x2="{tx}" y2="268" stroke="{RED}" stroke-width="2.5" stroke-dasharray="6 6"/>')
+b.append(f'<line x1="30" y1="362" x2="690" y2="362" stroke="{INK}" stroke-width="3"/>')
+b.append(T(40,96,'From high up, one phone',19,weight=900)); b.append(T(40,120,'reaches many towers',19,weight=800)); b.append(T(40,144,'at once',19,weight=800))
+b.append(box(40,392,640,120,CREAM))
+b.append(T(64,430,'US rule (FCC): phones off once the plane leaves',21,weight=900)); b.append(T(64,458,'the ground, to protect networks below.',21,weight=800))
+b.append(T(64,492,'Pilots sometimes hear a buzz in their headsets too.',20,weight=700))
+svg('airplane-mode-towers',720,532,'Why airlines still ask for airplane mode',
+ "A plane in the sky with a phone inside. Dashed lines run from the phone to five cell towers on the ground: from high up, one phone reaches many towers at once. The US FCC rule says phones must be off once the plane leaves the ground, to protect networks below. Pilots sometimes hear a buzz in their headsets too.",'\n'.join(b))
+
+# 8. Selling your old phone
+b=[T(40,44,'Before you sell your old phone, in this order',26,weight=900)]
+end=steps_list(b,['Keep the old phone for a few days','Check everything arrived on the new one','Move login codes and WhatsApp chats yourself','Sign out of your Apple or Google account','Erase it from Settings','Take out the SIM and any memory card'],h=58,gap=16,fs=21,colors=(WHITE,TEAL,PINK,Y,CREAM,TEAL))
+b.append(box(40,end+24,640,66,RED)); b.append(T(64,end+66,'Never give a buyer a code texted to your phone.',21,weight=900,fill=INK))
+svg('sell-phone-steps',720,end+110,'Steps before you sell your old phone',
+ 'Six steps in order: keep the old phone for a few days; check everything arrived on the new one; move login codes and WhatsApp chats yourself; sign out of your Apple or Google account; erase it from Settings; take out the SIM and any memory card. And never give a buyer a code texted to your phone.','\n'.join(b))
+print('batch 3 done')

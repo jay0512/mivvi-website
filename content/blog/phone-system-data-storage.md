@@ -39,6 +39,10 @@ Much of it isn't permanent. Apple says your iPhone removes cached and temporary 
 
 It's the space your iPhone uses for things that aren't your apps, photos, mail or messages. You may see it called System Data or Other, depending on where you look. [Apple's storage page](https://support.apple.com/en-us/108429) calls the category Other, and says it holds:
 
+:::diagram system-data-storage
+System Data is mostly caches and built-in extras. Your iPhone clears it on its own when space runs low.
+:::
+
 - **Built-in extras:** "Siri voices, fonts, dictionaries".
 - **Logs and caches:** files that apps and the system keep to work faster.
 - **The Spotlight index:** the list your phone keeps so search is quick.

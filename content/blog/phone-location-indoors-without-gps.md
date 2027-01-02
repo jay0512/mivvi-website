@@ -51,6 +51,10 @@ Its list of the most common reasons GPS accuracy gets worse includes:
 
 It uses the radio signals that are already all around you: Wi-Fi networks, cell towers and, in some places, Bluetooth.
 
+:::diagram indoor-location-signals
+Walls and roofs block GPS, so indoors your phone works out where it is from Wi-Fi, cell towers and Bluetooth.
+:::
+
 [Apple says](https://support.apple.com/en-us/102515) Location Services uses "information from cellular, Wi-Fi, Global Positioning System (GPS) networks, and Bluetooth to determine your location." For Bluetooth, Apple says it "interacts with iBeacons," small beacons that can mark out an area. On another page, Apple says Location Services combines GPS and Bluetooth with "crowd-sourced Wi-Fi hotspots and cellular towers" to work out where your device is.
 
 [Google says](https://support.google.com/android/answer/3467281) the same about Android. Its Location Accuracy feature "uses information from wireless signals, such as Wi-Fi access points, cellular network towers, and GPS," along with the phone's own sensors: the accelerometer, barometer and gyroscope. Google says this matters most "in areas where GPS may be unavailable or obscured, such as indoors or near large buildings."

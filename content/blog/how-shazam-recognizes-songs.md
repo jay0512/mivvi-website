@@ -42,6 +42,10 @@ That's why a noisy bar barely bothers it. The chatter adds extra dots, but the s
 
 It makes a fingerprint of the sound and looks it up. The method was described in 2003 by Avery Li-Chun Wang of Shazam in a paper called [An Industrial-Strength Audio Search Algorithm](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf).
 
+:::diagram shazam-fingerprint
+Shazam keeps only the loudest points and looks for the one recording where they line up.
+:::
+
 First, the sound becomes a spectrogram: a chart with time along the bottom and pitch up the side, where louder sounds show up brighter. Shazam keeps only the peaks, the points louder than everything around them. The paper explains that the loudest peaks "are most likely to survive" noise and a phone's poor microphone. Everything else is thrown away, even how loud each peak was.
 
 What's left is a sparse set of dots. Wang called these "constellation maps", because the plots "often resemble a star field."

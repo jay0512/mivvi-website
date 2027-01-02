@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 618" role="img" aria-labelledby="sell-phone-steps-t sell-phone-steps-d" font-weight="700" fill="#1E1716">
+<title id="sell-phone-steps-t">Steps before you sell your old phone</title>
+<desc id="sell-phone-steps-d">Six steps in order: keep the old phone for a few days; check everything arrived on the new one; move login codes and WhatsApp chats yourself; sign out of your Apple or Google account; erase it from Settings; take out the SIM and any memory card. And never give a buyer a code texted to your phone.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Before you sell your old phone, in this order</text>
+<rect x="40" y="80" width="640" height="58" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="109.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="118.0" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="117.0" font-size="21" text-anchor="start" font-weight="800">Keep the old phone for a few days</text>
+<line x1="360" y1="139" x2="360.0" y2="135.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,153 L349.0,135.0 L371.0,135.0 z" fill="#1E1716"/>
+<rect x="40" y="154" width="640" height="58" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="183.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="192.0" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="191.0" font-size="21" text-anchor="start" font-weight="800">Check everything arrived on the new one</text>
+<line x1="360" y1="213" x2="360.0" y2="209.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,227 L349.0,209.0 L371.0,209.0 z" fill="#1E1716"/>
+<rect x="40" y="228" width="640" height="58" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="257.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="266.0" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="265.0" font-size="21" text-anchor="start" font-weight="800">Move login codes and WhatsApp chats yourself</text>
+<line x1="360" y1="287" x2="360.0" y2="283.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,301 L349.0,283.0 L371.0,283.0 z" fill="#1E1716"/>
+<rect x="40" y="302" width="640" height="58" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="331.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="340.0" font-size="24" text-anchor="middle" font-weight="900">4</text>
+<text x="124" y="339.0" font-size="21" text-anchor="start" font-weight="800">Sign out of your Apple or Google account</text>
+<line x1="360" y1="361" x2="360.0" y2="357.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,375 L349.0,357.0 L371.0,357.0 z" fill="#1E1716"/>
+<rect x="40" y="376" width="640" height="58" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="405.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="414.0" font-size="24" text-anchor="middle" font-weight="900">5</text>
+<text x="124" y="413.0" font-size="21" text-anchor="start" font-weight="800">Erase it from Settings</text>
+<line x1="360" y1="435" x2="360.0" y2="431.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,449 L349.0,431.0 L371.0,431.0 z" fill="#1E1716"/>
+<rect x="40" y="450" width="640" height="58" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="479.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="488.0" font-size="24" text-anchor="middle" font-weight="900">6</text>
+<text x="124" y="487.0" font-size="21" text-anchor="start" font-weight="800">Take out the SIM and any memory card</text>
+<rect x="40" y="532" width="640" height="66" rx="18" fill="#FF4D4D" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="574" font-size="21" text-anchor="start" font-weight="900" fill="#1E1716">Never give a buyer a code texted to your phone.</text>
+</svg>

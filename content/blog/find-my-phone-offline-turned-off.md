@@ -41,6 +41,10 @@ Some iPhones keep doing this for hours after they've been switched off. It only 
 
 It asks the phones around it for help. [Apple's security guide](https://support.apple.com/guide/security/find-my-security-sec6cbc80fd0/web) says Find My "works offline by sending out short range Bluetooth signals from the missing device." Nearby Apple devices that detect the signal send the location they spotted it at to Apple's servers, using their own internet connection. You then see that location in the Find My app.
 
+:::diagram find-my-offline
+Nearby Apple devices relay your phone's Bluetooth signal, encrypted, so only you see where it is.
+:::
+
 This is the Find My network. [Apple describes it](https://support.apple.com/en-us/104978) as "a crowdsourced network of over a billion Apple devices." Apple says the same network helps you find AirTags and other Find My accessories.
 
 :::stat 1 billion+

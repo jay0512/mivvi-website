@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="shazam-fingerprint-t shazam-fingerprint-d" font-weight="700" fill="#1E1716">
+<title id="shazam-fingerprint-t">How Shazam recognizes a song</title>
+<desc id="shazam-fingerprint-d">Step 1: keep only the loudest points of the sound, shown as a constellation of dots over time. Step 2: slide your clip of a few seconds along each song until the dots line up. When they do, it's a match. Noise adds dots but doesn't move the song's dots. Live versions and humming won't line up.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">How Shazam matches a song</text>
+<text x="40" y="96" font-size="21" text-anchor="start" font-weight="900">1. Keep only the loudest points of the sound</text>
+<rect x="40" y="110" width="640" height="120" rx="10" fill="#1E1716"/>
+<circle cx="391" cy="144" r="5" fill="#FFC400"/>
+<circle cx="464" cy="208" r="5" fill="#FFC400"/>
+<circle cx="109" cy="134" r="5" fill="#FFC400"/>
+<circle cx="608" cy="137" r="5" fill="#FFC400"/>
+<circle cx="434" cy="199" r="5" fill="#FFC400"/>
+<circle cx="119" cy="189" r="5" fill="#FFC400"/>
+<circle cx="279" cy="129" r="5" fill="#FFC400"/>
+<circle cx="148" cy="180" r="5" fill="#FFC400"/>
+<circle cx="488" cy="133" r="5" fill="#FFC400"/>
+<circle cx="306" cy="136" r="5" fill="#FFC400"/>
+<circle cx="624" cy="179" r="5" fill="#FFC400"/>
+<circle cx="120" cy="197" r="5" fill="#FFC400"/>
+<circle cx="186" cy="153" r="5" fill="#FFC400"/>
+<circle cx="656" cy="132" r="5" fill="#FFC400"/>
+<circle cx="650" cy="199" r="5" fill="#FFC400"/>
+<circle cx="466" cy="131" r="5" fill="#FFC400"/>
+<circle cx="286" cy="130" r="5" fill="#FFC400"/>
+<circle cx="630" cy="142" r="5" fill="#FFC400"/>
+<circle cx="356" cy="178" r="5" fill="#FFC400"/>
+<circle cx="207" cy="194" r="5" fill="#FFC400"/>
+<circle cx="180" cy="198" r="5" fill="#FFC400"/>
+<circle cx="375" cy="196" r="5" fill="#FFC400"/>
+<circle cx="245" cy="138" r="5" fill="#FFC400"/>
+<circle cx="655" cy="198" r="5" fill="#FFC400"/>
+<circle cx="252" cy="172" r="5" fill="#FFC400"/>
+<circle cx="159" cy="195" r="5" fill="#FFC400"/>
+<circle cx="124" cy="197" r="5" fill="#FFC400"/>
+<circle cx="121" cy="204" r="5" fill="#FFC400"/>
+<circle cx="270" cy="188" r="5" fill="#FFC400"/>
+<circle cx="604" cy="179" r="5" fill="#FFC400"/>
+<circle cx="381" cy="184" r="5" fill="#FFC400"/>
+<circle cx="659" cy="183" r="5" fill="#FFC400"/>
+<circle cx="430" cy="163" r="5" fill="#FFC400"/>
+<circle cx="314" cy="148" r="5" fill="#FFC400"/>
+<text x="40" y="254" font-size="17" text-anchor="start" font-weight="700" fill="#5c4c45">time →</text>
+<text x="680" y="254" font-size="17" text-anchor="end" font-weight="700" fill="#5c4c45">a "constellation" of dots</text>
+<text x="40" y="306" font-size="21" text-anchor="start" font-weight="900">2. Slide your clip along each song until the dots line up</text>
+<rect x="40" y="322" width="640" height="100" rx="10" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="391" cy="351" r="5" fill="#1E1716"/>
+<circle cx="464" cy="406" r="5" fill="#1E1716"/>
+<circle cx="109" cy="343" r="5" fill="#1E1716"/>
+<circle cx="608" cy="345" r="5" fill="#1E1716"/>
+<circle cx="434" cy="398" r="5" fill="#1E1716"/>
+<circle cx="119" cy="389" r="5" fill="#1E1716"/>
+<circle cx="279" cy="338" r="5" fill="#1E1716"/>
+<circle cx="148" cy="382" r="5" fill="#1E1716"/>
+<circle cx="488" cy="342" r="5" fill="#1E1716"/>
+<circle cx="306" cy="344" r="5" fill="#1E1716"/>
+<circle cx="624" cy="381" r="5" fill="#1E1716"/>
+<circle cx="120" cy="396" r="5" fill="#1E1716"/>
+<circle cx="186" cy="359" r="5" fill="#1E1716"/>
+<circle cx="656" cy="341" r="5" fill="#1E1716"/>
+<circle cx="650" cy="398" r="5" fill="#1E1716"/>
+<circle cx="466" cy="340" r="5" fill="#1E1716"/>
+<circle cx="286" cy="339" r="5" fill="#1E1716"/>
+<circle cx="630" cy="349" r="5" fill="#1E1716"/>
+<circle cx="356" cy="380" r="5" fill="#1E1716"/>
+<circle cx="207" cy="394" r="5" fill="#1E1716"/>
+<circle cx="180" cy="397" r="5" fill="#1E1716"/>
+<circle cx="375" cy="395" r="5" fill="#1E1716"/>
+<circle cx="245" cy="346" r="5" fill="#1E1716"/>
+<circle cx="655" cy="397" r="5" fill="#1E1716"/>
+<circle cx="252" cy="375" r="5" fill="#1E1716"/>
+<circle cx="159" cy="394" r="5" fill="#1E1716"/>
+<circle cx="124" cy="396" r="5" fill="#1E1716"/>
+<circle cx="121" cy="402" r="5" fill="#1E1716"/>
+<circle cx="270" cy="389" r="5" fill="#1E1716"/>
+<circle cx="604" cy="381" r="5" fill="#1E1716"/>
+<circle cx="381" cy="385" r="5" fill="#1E1716"/>
+<circle cx="659" cy="384" r="5" fill="#1E1716"/>
+<circle cx="430" cy="367" r="5" fill="#1E1716"/>
+<circle cx="314" cy="355" r="5" fill="#1E1716"/>
+<rect x="300" y="314" width="160" height="116" rx="10" fill="#63BFB3" fill-opacity=".35" stroke="#1E1716" stroke-width="4"/>
+<circle cx="391" cy="351" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="434" cy="398" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="306" cy="344" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="356" cy="380" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="375" cy="395" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="381" cy="385" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="430" cy="367" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<circle cx="314" cy="355" r="11" fill="none" stroke="#FF4D4D" stroke-width="3"/>
+<text x="380" y="456" font-size="18" text-anchor="middle" font-weight="900">Your clip: a few seconds</text>
+<rect x="40" y="480" width="640" height="80" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="514" font-size="20" text-anchor="start" font-weight="900">Match! Noise adds dots but doesn't move the song's.</text>
+<text x="64" y="542" font-size="19" text-anchor="start" font-weight="700">Live versions and humming won't line up.</text>
+</svg>

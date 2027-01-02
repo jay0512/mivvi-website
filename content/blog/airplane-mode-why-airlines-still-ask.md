@@ -53,6 +53,10 @@ Safety on board is the job of a different agency, the Federal Aviation Administr
 
 Because from high up, a phone can reach a lot of towers at once. The FCC explained that a phone used on an airborne plane "would have greater range than a land-based handset", so its signal can hit several cell sites at the same time.
 
+:::diagram airplane-mode-towers
+The US rule is mainly about networks on the ground, not the plane's electronics.
+:::
+
 [AP's 2013 report](https://www.mprnews.org/story/2013/10/31/faa-gadgets-on-planes) describes the worry this way: phones on a plane would keep trying to connect to towers on the ground and could interfere with service for people down below.
 
 The rule itself, [47 CFR 22.925](https://www.law.cornell.edu/cfr/text/47/22.925), is short. Cellphones "must not be operated while such aircraft are airborne (not touching the ground)", and once the plane leaves the ground, "all cellular telephones on board that aircraft must be turned off." Airplane mode does that job without switching the whole phone off.

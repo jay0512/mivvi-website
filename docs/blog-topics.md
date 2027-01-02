@@ -75,14 +75,14 @@ One diagram per post, drawn only from what the post says, plus a 1200px PNG for 
 | 2 Food & home | turn-down-heat-at-night-save-money | 24-hour thermostat schedule with the 8-hour setback | done |
 | 2 Food & home | phone-charger-plugged-in-electricity | Small vs. big standby drains | done |
 | 2 Food & home | smart-tv-tracking-setting | What the TV sees, where it goes, and the switch to turn off | done |
-| 3 Phones | find-my-phone-offline-turned-off | Lost phone's signal, nearby strangers' devices, the map | todo |
-| 3 Phones | phone-location-indoors-without-gps | GPS blocked indoors; Wi-Fi, Bluetooth and cell fill in | todo |
-| 3 Phones | google-maps-traffic-how-it-knows | Many phones' speeds become green, orange and red roads | todo |
-| 3 Phones | phone-battery-dies-in-cold | Battery in the cold vs. warmed up | todo |
-| 3 Phones | phone-system-data-storage | The storage bar and what's inside System Data | todo |
-| 3 Phones | how-shazam-recognizes-songs | Song to fingerprint to match | todo |
-| 3 Phones | airplane-mode-why-airlines-still-ask | Phone searching for towers from the sky | todo |
-| 3 Phones | before-you-sell-your-old-phone | The order of the steps | todo |
+| 3 Phones | find-my-phone-offline-turned-off | Lost phone's signal, nearby strangers' devices, the map | done |
+| 3 Phones | phone-location-indoors-without-gps | GPS blocked indoors; Wi-Fi, Bluetooth and cell fill in | done |
+| 3 Phones | google-maps-traffic-how-it-knows | Many phones' speeds become green, orange and red roads | done |
+| 3 Phones | phone-battery-dies-in-cold | Battery in the cold vs. warmed up | done |
+| 3 Phones | phone-system-data-storage | The storage bar and what's inside System Data | done |
+| 3 Phones | how-shazam-recognizes-songs | Song to fingerprint to match | done |
+| 3 Phones | airplane-mode-why-airlines-still-ask | Phone searching for towers from the sky | done |
+| 3 Phones | before-you-sell-your-old-phone | The order of the steps | done |
 | 4 Money & safety | tap-to-pay-without-pin-safe | Card number vs. the stand-in number the shop sees | todo |
 | 4 Money & safety | qr-code-scan-when-damaged | Built-in spare data, and a fake sticker over a real code | todo |
 | 4 Money & safety | does-incognito-mode-hide-browsing | Who can still see what | todo |

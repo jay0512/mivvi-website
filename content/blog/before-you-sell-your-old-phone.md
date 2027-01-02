@@ -48,6 +48,10 @@ The order matters: move everything first, and erase last.
 
 Google puts it plainly: "You should only clear data after you've confirmed that all your data has been copied over to your new device." [Its switching guide](https://support.google.com/android/answer/6193424) says so, and [WhatsApp](https://faq.whatsapp.com/209942271778103/?cms_platform=iphone) says the same about chats: don't delete data, reset, or uninstall WhatsApp on the old phone until you're sure the move worked.
 
+:::diagram sell-phone-steps
+The order matters: check everything is on the new phone before you erase the old one.
+:::
+
 Use the new phone for a few days. Open your photos, your messages and the apps you log in to. If something's missing, it's still on the old phone.
 
 ## Move your stuff across

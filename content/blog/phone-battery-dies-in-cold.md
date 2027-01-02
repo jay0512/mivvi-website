@@ -56,6 +56,10 @@ In really deep cold, the liquid can start to freeze. Scientists at Argonne Natio
 
 Because your phone needs power quickly, not just power in the tank, and a cold battery can't keep up. Apple explains this on its [iPhone battery and performance page](https://support.apple.com/en-us/101575). A phone's electronics "must be able to draw upon instantaneous power from the battery," and one thing that affects that is the battery's impedance, which is its resistance to handing over power.
 
+:::diagram battery-cold
+The charge is still there. The cold slows it down, and warming the phone brings it back.
+:::
+
 Apple says "a battery's impedance will temporarily increase at a low state of charge and in a cold temperature environment." When the phone pulls power from a battery with higher impedance, "the battery's voltage will drop to a greater degree." If it drops too far, "the system will perform a shutdown to preserve these electronic components."
 
 So the sudden shutdown is the phone protecting itself. Apple notes that this shutdown "is intentional from the device perspective," even though it surprises you.
