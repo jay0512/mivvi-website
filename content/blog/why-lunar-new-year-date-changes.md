@@ -1,7 +1,7 @@
 ---
 title: Why does Lunar New Year move every year? It follows the Moon and the Sun
 seoTitle: "Why does Lunar New Year change dates every year?"
-description: Lunar New Year falls on the second new moon after the winter solstice, so its date moves each year. In 2027 it lands on Saturday, February 6, the start of the Year of the Goat.
+description: Lunar New Year falls on the second new moon after the winter solstice, so its date moves each year. In 2027 it's Saturday, February 6, the Year of the Goat.
 published: 2027-01-02
 topic: History
 tags:
@@ -12,7 +12,7 @@ forParents:
   - Find the date of the winter solstice in December.
   - Count two new moons after the solstice. The second one is Lunar New Year.
   - Check the Hong Kong Observatory's yearly conversion table to confirm the date.
-  - Look for the date between January 21 and February 20.
+  - Check that the date falls between January 21 and February 20.
 faq:
   - q: When is Lunar New Year in 2027?
     a: Saturday, February 6, 2027. The Hong Kong Observatory's conversion table for 2027 marks February 6 as the first day of the first lunar month, in the Ding-wei year of the Goat.
@@ -102,7 +102,7 @@ This post follows the Chinese calendar, as published by the Hong Kong Observator
 Start from the winter solstice and count two new moons. Follow these steps:
 
 - **Find the solstice.** Look up the December winter solstice for the year before. In 2026 it was December 22.
-- **Find the next two new moons.** Any Moon phase calendar will show them.
+- **Find the next two new moons.** Any Moon phase calendar will show them. US calendars can show a date one day earlier than Hong Kong's, because of the time difference.
 - **Pick the second one.** That date is Lunar New Year, unless a leap month falls in between.
 - **Check an official table.** The Hong Kong Observatory tables show the first day of each lunar month in gray, so you can confirm the date.
 

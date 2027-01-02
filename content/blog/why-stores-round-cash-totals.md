@@ -1,7 +1,7 @@
 ---
 title: Why are stores rounding cash totals now? The penny is gone, and a new law sets the rules
-seoTitle: "Why are stores rounding cash totals? The penny rounding rules"
-description: The US stopped making pennies in November 2025. A federal law signed November 20, 2026 now lets stores round cash totals to the nearest 5 cents. Cards still pay the exact cent.
+seoTitle: "Why are stores rounding cash totals? The new penny rules"
+description: The US stopped making pennies in 2025. A law signed November 20, 2026 lets stores round cash totals to the nearest 5 cents. Card payments stay exact.
 published: 2027-01-02
 topic: Money
 tags:
@@ -38,7 +38,7 @@ Stores round cash totals because they're running short of pennies to give as cha
 
 No new pennies means the supply slowly shrinks. Treasury's [penny FAQ](https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs) says the Federal Reserve will recirculate "the roughly 114 billion pennies currently in existence for as long as possible." But it adds that "how long existing pennies remain in circulation depends largely on consumer behavior." In the St. Louis Fed's January 2026 update, none of its district's coin terminals were filling penny orders "due to insufficient inventory."
 
-At first, there was no national rule. On that day, the AP also noted that the phase-out "came with no government guidance on how to handle transactions." Some retailers rounded down so shoppers wouldn't lose out. Others asked customers for exact change.
+At first, there was no national rule. When the last pennies were struck, the AP noted that the phase-out "came with no government guidance on how to handle transactions." Some retailers rounded down so shoppers wouldn't lose out. Others asked customers for exact change.
 
 ## Why did the US stop making pennies?
 
@@ -89,7 +89,7 @@ Treasury [recommends](https://home.treasury.gov/news/featured-stories/penny-prod
 
 Not on average, according to Treasury. It [says](https://home.treasury.gov/news/featured-stories/penny-production-cessation-faqs) cash totals "will be rounded down just as often as they will be rounded up, so there should be no overall effect on consumer prices." You can see why in the rule itself. Endings of 1, 2, 6 and 7 round down. Endings of 3, 4, 8 and 9 round up. Each trip moves at most 2 cents.
 
-Prices on the shelf can still end in any cent. That's why so many tags still say $2.99, a habit with its own psychology. We explain it in [why prices end in .99](/blog/why-prices-end-in-99/).
+Prices on the shelf can still end in any cent, so tags like $2.99 aren't going away. That habit has its own psychology, which we explain in [why prices end in .99](/blog/why-prices-end-in-99/).
 
 ## What should I do with my pennies?
 

@@ -1,7 +1,7 @@
 ---
 title: Why are some tax refunds held until late February? Blame a 2015 anti-fraud law
 seoTitle: "Why is my tax refund held until late February? The PATH Act"
-description: If you claim the Earned Income Tax Credit or the Additional Child Tax Credit, a 2015 law called the PATH Act bars the IRS from sending your refund before mid-February, however early you file.
+description: If you claim the EITC or the Additional Child Tax Credit, a 2015 law, the PATH Act, bars the IRS from sending your refund before mid-February.
 published: 2027-01-02
 topic: Money
 tags:
@@ -13,7 +13,7 @@ forParents:
   - Don't count on your refund before the end of February.
   - Check Where's My Refund on IRS.gov in late February for your refund date.
   - Don't plan a big purchase around a refund date that isn't confirmed.
-  - Ask a qualified tax professional or the Taxpayer Advocate Service if your refund is stuck.
+  - If your refund is stuck, ask a qualified tax professional or the Taxpayer Advocate Service.
 faq:
   - q: Why is my refund on hold until February?
     a: If your return claims the Earned Income Tax Credit (EITC) or the Additional Child Tax Credit (ACTC), the law doesn't let the IRS issue your refund before mid-February. The Taxpayer Advocate Service says this is "due to the 2015 PATH Act," to give the IRS time to check those refunds and protect against identity theft and refund fraud.
@@ -64,7 +64,7 @@ If your return claims either one, the whole refund waits. It's not only the cred
 
 ## When will 2027 refunds with EITC or ACTC arrive?
 
-The IRS hasn't given an exact date for 2027 yet. As of January 2, 2027, it hadn't announced when the 2027 filing season opens. Its November 2026 release, [IR-2026-140](https://www.irs.gov/node/167781), only encouraged people "to begin preparing now for the 2027 filing season." For comparison, the 2026 season opened on Monday, January 26, 2026, [the IRS announced](https://www.irs.gov/newsroom/irs-announces-first-day-of-2026-filing-season-online-tools-and-resources-help-with-tax-filing) on January 8, 2026.
+The IRS hasn't given an exact date for 2027 yet. As of January 2, 2027, it hadn't announced when the 2027 filing season opens. Its November 2026 release, [IR-2026-140](https://www.irs.gov/node/167781), only encouraged people "to begin preparing now for the 2027 filing season." For comparison, [the IRS announced](https://www.irs.gov/newsroom/irs-announces-first-day-of-2026-filing-season-online-tools-and-resources-help-with-tax-filing) on January 8, 2026, that the 2026 season would open on Monday, January 26, 2026.
 
 :::diagram path-act-refund-hold
 How the PATH Act hold works for a refund that claims the EITC or ACTC. The IRS hasn't announced the 2027 opening date.
@@ -84,7 +84,7 @@ Last year gives a rough idea, but not a promise. For the 2026 season, the Taxpay
 
 Your bank and the calendar can add days. The IRS [notes](https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit) that "your financial institution may need time to accept your direct deposit or issue a debit card." It adds that many banks "don't process payments on weekends or holidays."
 
-That matters this year. February 15, 2027 is a Monday and a federal holiday, Washington's Birthday, [per the Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
+That matters this year. February 15, 2027, is a Monday and a federal holiday, Washington's Birthday, [per the Office of Personnel Management](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
 
 A paper return is also slower to show up in the system. [Where's My Refund](https://www.irs.gov/wheres-my-refund) says your status is available "24 hours after you e-file a current year return," but "4 weeks after you file a paper return."
 
