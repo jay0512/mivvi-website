@@ -38,7 +38,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 25 | Why are airplane windows round, with a tiny hole? | Square windows played a part in 1950s crashes | History | | published: /blog/airplane-windows-round-tiny-hole/ |
 | 26 | Does turning the heat down at night save money? | Energy Saver: yes, up to about 10% a year | Home | | published: /blog/turn-down-heat-at-night-save-money/ |
 | 27 | Why do prices end in .99? | Shoppers read the left digit first | Money | | published: /blog/why-prices-end-in-99/ |
-| 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | todo |
+| 28 | Why do pen caps have a hole in the top? | So a swallowed cap doesn't block breathing | Everyday | | published: /blog/pen-cap-hole-why/ |
 | 29 | Why does the new year start on January 1? | Roman politics; not everyone has always used it | History | | published: /blog/why-new-year-starts-january-1/ |
 | 30 | Why are school buses yellow? | A 1939 meeting picked the color to be easy to see | History | | published: /blog/why-school-buses-are-yellow/ |
 | 31 | Why does airplane food taste bland? | Dry, low-pressure cabins dull taste and smell | Everyday | | published: /blog/airplane-food-tastes-bland/ |
