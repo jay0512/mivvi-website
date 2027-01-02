@@ -7,7 +7,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | # | Post (working title) | The surprise | Topic | Links to | Status |
 |---|---|---|---|---|---|
 | 1 | Does incognito mode actually hide what you do? | Your internet provider, school or work can still see it; Google settled a lawsuit over it in 2024 | Computers | | todo |
-| 2 | How does Find My find a phone that's switched off? | Other people's phones nearby quietly help | Phones | | todo |
+| 2 | How does Find My find a phone that's switched off? | Other people's phones nearby quietly help | Phones | | published: /blog/find-my-phone-offline-turned-off/ |
 | 3 | Does the elevator "close door" button do anything? | Often it only works for firefighters; many crosswalk buttons don't either | Everyday | | todo |
 | 4 | Why does a QR code still scan when part of it is torn? | Up to about 30% of it is spare copies of the data | Everyday | | todo |
 | 5 | Why do CAPTCHAs make you click on traffic lights? | Your clicks have helped train Google's systems | AI | | todo |
