@@ -14,7 +14,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 6 | How does Shazam know a song in 3 seconds? | A song "fingerprint" | Phones | smart-tv-tracking-setting (post) | published: /blog/how-shazam-recognizes-songs/ |
 | 7 | How does your phone know where you are indoors, with no GPS? | Nearby Wi-Fi networks act like street signs | Phones | | published: /blog/phone-location-indoors-without-gps/ |
 | 8 | How does Google Maps know there's traffic ahead? | The phones in the other cars tell it | Phones | | published: /blog/google-maps-traffic-how-it-knows/ |
-| 9 | Why does your phone battery die in the cold, then come back? | The battery is fine; the chemistry slows down | Phones | | todo |
+| 9 | Why does your phone battery die in the cold, then come back? | The battery is fine; the chemistry slows down | Phones | | published: /blog/phone-battery-dies-in-cold/ |
 | 10 | Why do flights still ask for airplane mode? | Radio noise in pilots' headsets, not a falling plane | Phones | | todo |
 | 11 | Does a charger left plugged in use power? | A little; which devices use the most standby power | Home | | todo |
 | 12 | How do noise-canceling headphones erase sound? | They play the noise back, flipped upside down | Everyday | | todo |
