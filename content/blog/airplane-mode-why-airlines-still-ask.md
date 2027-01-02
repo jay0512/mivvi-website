@@ -6,11 +6,11 @@ published: 2027-01-02
 topic: Phones
 boxTitle: Before your next flight
 forParents:
-  - Switch on airplane mode before takeoff, and leave it on until the crew says otherwise.
-  - You can usually turn Wi-Fi and Bluetooth back on, if the airline allows it. Your headphones and the plane's Wi-Fi will work.
-  - Voice calls over the cell network are still banned on US flights.
-  - Always do what the crew asks, even if it's "turn your device off".
-  - Bonus - airplane mode saves battery, because the phone stops hunting for cell towers.
+  - "Turn on airplane mode before takeoff. Leave it on until the crew says otherwise."
+  - "If the airline allows it, turn Wi-Fi and Bluetooth back on. Your headphones and the plane's Wi-Fi will then work."
+  - "Don't make voice calls over the cell network on US flights. They are still banned."
+  - "Do what the crew asks, even if they tell you to turn your device off."
+  - "Use airplane mode to save battery. The phone stops searching for cell towers."
 faq:
   - q: What happens if I forget to turn on airplane mode on a flight?
     a: It isn't known to put the plane in danger. A phone left on keeps trying to reach cell towers, and pilots have described a small buzzing sound in their headsets when phones near the cockpit do this. In the US it's also against an FCC rule, which says cellphones must be turned off once the plane leaves the ground.

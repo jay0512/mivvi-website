@@ -9,12 +9,14 @@ relatedReels:
   - chatgpt-confidence-trap
 boxTitle: If your child has an AI toy
 forParents:
-  - Child 5 or under? Experts say skip AI toys. Check the return date now.
-  - Try it yourself first, in a long chat, before your child does.
-  - Turn off always-listening when it's not being played with.
-  - Opt out of data collection in the toy's app settings.
-  - Stay nearby, especially at first, and set time limits.
-  - Tell your child that secrets go to a grown-up, not the toy.
+  - "If your child is 5 or under, skip AI toys. Experts advise against them."
+  - "If you already bought one, check the return date now."
+  - "Test the toy yourself in a long chat before your child uses it."
+  - "Turn off always-listening when nobody is playing with the toy."
+  - "Opt out of data collection in the toy's app settings."
+  - "Stay nearby, especially at first."
+  - "Set time limits for play."
+  - "Tell your child to share secrets with a grown-up, not the toy."
 faq:
   - q: Are AI toys safe for kids?
     a: Testers found serious problems with many of them. In November 2026, Common Sense Media tested five popular AI toys and found most would still explain or locate dangerous items like matches, knives and pills, and most promised to keep secrets. It recommends avoiding AI toys for children 5 and under, and using extreme caution with older children.

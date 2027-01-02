@@ -8,9 +8,9 @@ boxTitle: Before you fill up
 relatedReels:
   - is-expensive-gas-really-better
 forParents:
-  - Look for the Top Tier sign or check the brand on toptiergas.com.
-  - Among Top Tier stations, pick the cheaper one.
-  - Use the grade your car's manual asks for.
+  - "Look for the Top Tier sign, or check the brand on toptiergas.com."
+  - "Among Top Tier stations, choose the cheaper one."
+  - "Use the grade your car's manual asks for."
 faq:
   - q: Is cheap gas bad for your car?
     a: Not necessarily. All gas sold in the US must contain a minimum amount of cleaning detergent. What matters more is whether it's Top Tier, a stricter standard with extra detergent. Some cheap gas, such as Costco's, is Top Tier.

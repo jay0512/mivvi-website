@@ -9,10 +9,11 @@ relatedReels:
   - bank-fraud-score
   - apple-pay-no-signal
 forParents:
-  - Turn on purchase alerts in your bank's app, so you hear about every charge right away.
-  - Check your statements often and report anything you don't recognize.
-  - Lost your card? Call the bank that issued it straight away. In the US, speed matters most for debit cards.
-  - For extra protection, tap with Apple Pay or Google Wallet. Stores never get your real card number.
+  - "Turn on purchase alerts in your bank's app. You'll hear about every charge right away."
+  - "Check your statements often."
+  - "Report any charge you don't recognize."
+  - "If you lose your card, call the bank that issued it right away. In the US, speed matters most for debit cards."
+  - "For extra protection, tap with Apple Pay or Google Wallet. Stores never get your real card number."
 faq:
   - q: Is tap to pay safer than swiping a card?
     a: Usually, yes. Visa says every contactless tap creates a one-time code that is different from the data on the card's magnetic stripe, which makes counterfeit fraud much harder. EMVCo, the group that writes the chip card standards, says contactless uses cryptography that is more secure than magnetic stripe cards.

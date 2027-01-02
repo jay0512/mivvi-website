@@ -6,11 +6,11 @@ published: 2027-01-02
 topic: Everyday
 boxTitle: Which buttons are worth pressing
 forParents:
-  - In the elevator, press the door-open button if someone is coming. It's the one that reliably works.
-  - Don't bother mashing the close-door button. In many US elevators it won't close the doors any faster.
-  - At a crosswalk with a button, press it once. Where the signal is push-button controlled, you may not get a walk light at all without it.
-  - If a crosswalk button talks, beeps or has a raised arrow, it's an accessible signal. The arrow vibrates when it's time to walk.
-  - If nothing happens after a couple of full light cycles, the button may be broken. Report it to your city.
+  - "If someone is coming, press the door-open button. It is the button that reliably works."
+  - "Don't press the close-door button again and again. In many US elevators it won't close the doors faster."
+  - "At a crosswalk with a button, press it once. Some push-button signals give no walk light without it."
+  - "If a crosswalk button talks, beeps or has a raised arrow, put your hand on the arrow. It vibrates when it's time to walk."
+  - "If nothing happens after 2 full light cycles, report the button to your city. It may be broken."
 faq:
   - q: Does the close door button on an elevator work?
     a: Often not for regular riders in the US. The industry group National Elevator Industry told CBS Boston that "the riding public would not be able to make those doors close any faster" since the Americans with Disabilities Act of 1990. The button is still required in firefighters' mode, where the doors close only while a firefighter holds it down.

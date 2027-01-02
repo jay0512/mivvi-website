@@ -8,11 +8,12 @@ boxTitle: Better indoor location, less oversharing
 relatedReels:
   - which-way-is-up
 forParents:
-  - Leave Wi-Fi on when you need a good location indoors. Your phone uses the networks around you, not only the one you're on.
-  - "On Android, check Settings > Location > Location Services: Google Location Accuracy, Wi-Fi scanning and Bluetooth scanning all help indoors."
-  - Give your exact location only to apps that need it, like maps, ride-hailing and delivery. Weather and shopping apps can get by with an approximate one.
-  - Choose "While Using the App" (iPhone) or "Allow only while using the app" (Android) instead of "Always" for most apps.
-  - Both iPhone and Android can still share your location with emergency services when you call for help, even if Location is off.
+  - "When you need a good location indoors, leave Wi-Fi on. Your phone uses nearby networks, not only the one you're on."
+  - "On Android, go to Settings > Location > Location Services. Turn on Google Location Accuracy, Wi-Fi scanning and Bluetooth scanning."
+  - "Give your exact location only to apps that need it, like maps, ride-hailing and delivery."
+  - "For weather and shopping apps, choose approximate location."
+  - "For most apps, choose \"While Using the App\" (iPhone) or \"Allow only while using the app\" (Android), not \"Always\"."
+  - "In an emergency, call for help even if Location is off. iPhone and Android can still share your location with emergency services."
 faq:
   - q: How does my phone know where I am without GPS?
     a: It uses the wireless signals around you as landmarks. Apple says Location Services uses information from cellular, Wi-Fi, GPS and Bluetooth, and Google says Android's Location Accuracy uses Wi-Fi access points, cell towers and GPS, plus sensors like the accelerometer. Your phone sees which networks are nearby and checks them against a crowd-sourced database of where those networks are.

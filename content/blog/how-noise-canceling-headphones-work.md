@@ -6,10 +6,10 @@ published: 2027-01-02
 topic: Everyday
 boxTitle: Getting the most from noise canceling
 forParents:
-  - Use noise canceling for steady noise like planes, trains, buses and air conditioners.
-  - Switch to transparency (or "aware" or "ambient") mode when walking near traffic or when you need to hear people around you.
-  - With the noise gone, turn the volume down. You rarely need it as loud.
-  - Get a snug fit. Try the different ear tip sizes in the box, because noise canceling works best when the seal is good.
+  - "Use noise canceling for steady noise like planes, trains, buses and air conditioners."
+  - "When you walk near traffic or need to hear people, switch to transparency mode. Some brands call it \"aware\" or \"ambient\"."
+  - "With noise canceling on, turn the volume down. You rarely need it as loud."
+  - "Try each ear tip size in the box. Noise canceling works best with a snug seal."
 faq:
   - q: How do noise-canceling headphones work?
     a: Small microphones on the headphones pick up the sound around you. The headphones then play a sound wave that is the mirror image of that noise, so its highs line up with the noise's lows and the two largely cancel out. Apple calls this extra sound "anti-noise."

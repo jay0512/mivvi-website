@@ -6,11 +6,11 @@ published: 2027-01-02
 topic: Everyday
 boxTitle: Before you scan a QR code
 forParents:
-  - Look at the web address your phone shows before you tap it. Check for misspellings or switched letters.
-  - Don't scan a code that's a sticker stuck over another code, or looks tampered with.
-  - To pay for parking, use the parking company's app from your phone's app store, or type its web address yourself.
-  - Don't scan a QR code in an email or text you weren't expecting, especially one that says to act now.
-  - Use your phone's built-in camera to scan. You don't need a separate scanner app.
+  - "Before you tap the web address your phone shows, read it. Check for misspellings or switched letters."
+  - "Don't scan a code that is a sticker over another code or looks tampered with."
+  - "To pay for parking, use the parking company's app from your app store, or type its web address yourself."
+  - "Don't scan a QR code in an email or text you weren't expecting, especially one that says to act now."
+  - "Scan with your phone's built-in camera. You don't need a separate scanner app."
 faq:
   - q: How much of a QR code can be covered and still scan?
     a: It depends on the error correction level chosen when the code was made. There are four levels, L, M, Q and H, which can recover roughly 7%, 15%, 25% and 30% of the code. Level M, at 15%, is the one most often used, according to Denso Wave, the company that invented the QR code.

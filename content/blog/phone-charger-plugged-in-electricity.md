@@ -6,11 +6,12 @@ published: 2027-01-02
 topic: Home
 boxTitle: Where your standby power really goes
 forParents:
-  - An empty phone charger costs pennies a year. Don't lose sleep over it.
-  - Cable and satellite boxes, game consoles and other always-ready gadgets are the bigger drains.
-  - Switch your game console from "Instant On" to its energy-saving mode.
-  - A smart power strip can cut power to a TV's extras when the TV goes off.
-  - Unplug damaged or cheap no-name chargers, and never charge under a pillow or blanket.
+  - "Don't worry about an empty phone charger. It costs pennies a year."
+  - "Look at bigger drains first: cable and satellite boxes, game consoles and other always-ready gadgets."
+  - "Switch your game console from \"Instant On\" to its energy-saving mode."
+  - "Use a smart power strip to cut power to a TV's extras when the TV goes off."
+  - "Unplug damaged or cheap no-name chargers."
+  - "Never charge a phone under a pillow or blanket."
 faq:
   - q: How much electricity does a phone charger use with nothing plugged in?
     a: Very little. Since February 10, 2016, US federal rules have limited a typical phone charger (rated up to 49 watts) to 0.100 watt or less when nothing is attached. Left plugged in all year, that is at most about 0.9 kilowatt-hours, or roughly 16 cents at the US average home electricity price of 18.64 cents per kWh that the EIA reported for October 2026.

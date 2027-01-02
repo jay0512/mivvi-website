@@ -6,10 +6,10 @@ published: 2027-01-02
 topic: Phones
 boxTitle: Traffic on your phone, in 4 steps
 forParents:
-  - "To see traffic: in Google Maps, tap the layers button and turn on Traffic. Green means no delays, orange some traffic, red delays."
-  - "To warn other drivers: while navigating, tap the + sign, then Add a report, to flag a crash, speed trap, slowdown or lane closure."
-  - "To stop sharing on Android: Settings > Location, then turn Use location off, or turn off Improve Location Accuracy."
-  - "To stop sharing with Apple Maps: Settings > Privacy & Security > Location Services > System Services, and turn off Routing & Traffic."
+  - "To see traffic, tap the layers button in Google Maps and turn on Traffic. Green means no delays, orange some traffic, red delays."
+  - "To warn other drivers while navigating, tap the + sign, then Add a report. Flag a crash, speed trap, slowdown or lane closure."
+  - "To stop sharing on Android, go to Settings > Location. Turn off Use location, or turn off Improve Location Accuracy."
+  - "To stop sharing with Apple Maps, go to Settings > Privacy & Security > Location Services > System Services. Turn off Routing & Traffic."
 faq:
   - q: How does Google Maps get its traffic information?
     a: Much of it comes from phones. Google has said that when people turn on location in Google Maps, their phones send "anonymous bits of data" about how fast they're moving, and combining thousands of phones gives a picture of live traffic. Google mixes this with historical traffic patterns for each road and with incident reports from drivers.

@@ -8,11 +8,12 @@ hub: ai-safety
 relatedReels:
   - chatgpt-confidence-trap
 forParents:
-  - Cover your name, ID and address before you share a report. Or just type the test names and numbers.
-  - Ask it to explain the words, not to tell you what's wrong with you.
-  - Trust the normal range printed on your own report.
-  - Write down your questions and take them to your doctor.
-  - If a result is marked urgent or you feel unwell, call your doctor, not the chatbot.
+  - "Cover your name, ID and address before you share a report."
+  - "To share less, type only the test names and numbers."
+  - "Ask the chatbot to explain the words, not to tell you what's wrong with you."
+  - "Use the normal range printed on your own report."
+  - "Write down your questions and take them to your doctor."
+  - "If a result is marked urgent or you feel unwell, call your doctor, not the chatbot."
 faq:
   - q: Can ChatGPT read and explain my blood test report?
     a: It can explain what each test measures and what a result above or below the range generally means, in plain language. It can't tell you what your results mean for you, because it doesn't know your health history or anything else your doctor knows about you. Use it to prepare questions for your doctor.

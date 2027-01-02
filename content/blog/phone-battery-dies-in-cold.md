@@ -6,11 +6,11 @@ published: 2027-01-02
 topic: Phones
 boxTitle: Keeping your phone alive in the cold
 forParents:
-  - A phone that dies in the cold usually hasn't lost its charge. Warm it up and the battery life comes back.
-  - Keep your phone in an inside pocket, close to your body, not in an outer pocket or bag.
-  - Don't leave a phone in a parked car in winter or summer.
-  - Let a cold phone warm up slowly at room temperature before you charge it.
-  - Turn on Low Power Mode (iPhone) or Battery Saver (Android) when you'll be out in the cold.
+  - "If your phone dies in the cold, warm it up. The charge usually comes back."
+  - "Keep your phone in an inside pocket, close to your body, not in an outer pocket or bag."
+  - "Don't leave a phone in a parked car in winter or summer."
+  - "Before you charge a cold phone, let it warm up slowly at room temperature."
+  - "When you'll be out in the cold, turn on Low Power Mode (iPhone) or Battery Saver (Android)."
 faq:
   - q: Why does my phone shut off in the cold when it still shows battery left?
     a: Cold makes it harder for the battery to hand over power quickly. Apple says a battery's impedance, its resistance to delivering power, goes up in the cold, so the voltage drops more when the phone asks for power. When the voltage drops too far, the phone shuts itself down to protect its electronics.

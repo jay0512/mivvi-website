@@ -8,11 +8,11 @@ boxTitle: Freeing up phone storage safely
 relatedReels:
   - electron-prison
 forParents:
-  - Don't panic about the grey slice. Apple says the phone removes cached and temporary files itself when it needs space.
-  - Start with the suggestions in Settings, under General, then iPhone Storage (or Storage on Android).
-  - Go after the big things first, like old videos, message attachments and apps you never open.
-  - Turn on Offload Unused Apps on iPhone, or automatic app archiving on Android. Your data stays.
-  - Skip "cleaner" apps. The tools you need are already on the phone.
+  - "Don't panic about the grey System Data slice. Apple says the phone removes cached and temporary files itself when it needs space."
+  - "Start with the suggestions in Settings > General > iPhone Storage (or Storage on Android)."
+  - "Delete the big things first, like old videos, message attachments and apps you never open."
+  - "Turn on Offload Unused Apps on iPhone, or automatic app archiving on Android. Your data stays."
+  - "Skip \"cleaner\" apps. The tools you need are already on the phone."
 faq:
   - q: What is System Data or Other on an iPhone?
     a: It's storage your iPhone uses for things that aren't your apps, photos or messages. Apple's storage page lists Siri voices, fonts, dictionaries, logs and caches, the Spotlight search index, and system data such as the Keychain. Apple lists the operating system itself as a separate "System" category.

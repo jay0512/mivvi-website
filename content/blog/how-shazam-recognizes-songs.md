@@ -6,11 +6,11 @@ published: 2027-01-02
 topic: Phones
 boxTitle: Three quick ways to name that song
 forParents:
-  - "On iPhone, add Recognize Music to Control Center once. After that, it's one tap."
-  - Ask Siri "what is this song?" You don't need the Shazam app for this.
-  - "Long-press the Shazam button in the Shazam app to turn on Auto Shazam. Tap the button again to stop it."
-  - "No signal? The Shazam app remembers the request and names the song once you're back online."
-  - Song still stuck in your head? Hum it to the Google app instead.
+  - "On iPhone, add Recognize Music to Control Center once. After that, one tap names the song."
+  - "Ask Siri \"What is this song?\" You don't need the Shazam app for this."
+  - "To turn on Auto Shazam, long-press the Shazam button in the Shazam app. Tap the button again to stop it."
+  - "If you have no signal, tap the Shazam button anyway. The app names the song once you're back online."
+  - "If a song is stuck in your head, hum it to the Google app."
 faq:
   - q: How does Shazam work?
     a: Shazam turns a few seconds of sound into a fingerprint. It keeps only the loudest points in time and pitch, which its inventor called a constellation map, and links them in pairs. Each pair becomes a short code that is looked up in a database of fingerprints made the same way from millions of songs. If many codes line up at the same point in one song, that's the match.

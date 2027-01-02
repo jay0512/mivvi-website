@@ -6,11 +6,11 @@ published: 2027-01-02
 topic: Computers
 boxTitle: What private mode does and doesn't hide
 forParents:
-  - Private mode hides your browsing from the next person who uses the same computer or phone. That's all it's built for.
-  - Websites, Google, your internet provider and your school or work network can still see what you do.
-  - Files you download and bookmarks you save stay on the device after you close the window.
-  - Close every private window when you're done. In Chrome, the session only ends when all of them are closed.
-  - On a work or school computer, assume your employer or school can see your browsing, private window or not.
+  - "Use private mode to hide your browsing from the next person on the same device. That is all it is built for."
+  - "Assume websites, Google, your internet provider and your school or work network can still see what you do."
+  - "If you download files or save bookmarks, delete them yourself. They stay on the device after you close the window."
+  - "When you're done, close every private window. In Chrome, the session ends only when all of them are closed."
+  - "On a work or school computer, assume your employer or school can see your browsing, even in a private window."
 faq:
   - q: Can my internet provider see what I do in incognito mode?
     a: Yes. Google's Chrome help page says organizations that manage your network, "like your school, employer, or internet service provider", may be able to observe your activity in Incognito. Private mode only changes what your browser saves on your own device. It doesn't hide your traffic from the network it travels over.

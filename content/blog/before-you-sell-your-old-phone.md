@@ -9,11 +9,13 @@ relatedReels:
   - tsmc-iphone-chip
   - touchscreen-glove-sausage
 forParents:
-  - Keep the old phone for a few days, until you've checked that everything arrived on the new one.
-  - Move login code apps and WhatsApp chats yourself. They may not come across on their own.
-  - Sign out of your Apple or Google account on the old phone, then erase it from Settings.
-  - Take out the SIM card and any memory card.
-  - Never give a buyer a code that was texted to your phone.
+  - "Keep the old phone for a few days after you switch."
+  - "Check that everything arrived on the new phone before you erase the old one."
+  - "Move login code apps and WhatsApp chats yourself. They may not move on their own."
+  - "Sign out of your Apple or Google account on the old phone."
+  - "Erase the old phone from Settings."
+  - "Remove the SIM card and any memory card."
+  - "Never give a buyer a code that was texted to your phone."
 faq:
   - q: Is deleting my photos and apps enough before I sell my phone?
     a: No. Use the phone's own erase option instead. On an iPhone, Apple warns that deleting items by hand while you're signed in to iCloud removes them from iCloud and all your other devices too. Erasing the phone from Settings leaves your iCloud copy alone.

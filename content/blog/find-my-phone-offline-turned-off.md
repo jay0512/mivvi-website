@@ -7,10 +7,11 @@ topic: Phones
 boxTitle: Set this up before you lose your phone
 forParents:
   - "On an iPhone, go to Settings, tap your name, then Find My, then Find My iPhone. Turn on Find My iPhone, Find My network and Send Last Location."
-  - "On Android, open Settings and make sure Find Hub's \"Allow device to be located\" is on, then set \"Find your offline devices\" to use the network."
-  - Set a screen lock PIN or passcode. Android's offline network needs one, and it protects your phone if it's lost.
-  - If your phone goes missing, mark it as lost right away. Erase it only when you've given up on finding it.
-  - If you think it was stolen, report it to the police and your carrier. Don't go after it yourself.
+  - "On Android, open Settings and turn on Find Hub's \"Allow device to be located\". Set \"Find your offline devices\" to use the network."
+  - "Set a screen lock PIN or passcode. Android's offline network needs one."
+  - "If your phone goes missing, mark it as lost right away."
+  - "Erase the phone only when you've given up on finding it."
+  - "If you think it was stolen, report it to the police and your carrier. Don't go after it yourself."
 faq:
   - q: Can Find My locate an iPhone that's turned off?
     a: Often, yes, if you set it up beforehand. Apple says that when Find My iPhone is on, the phone "may be found through the Find My network for up to 24 hours after it has been powered off or disconnected from the internet." You need Find My iPhone and Find My network turned on in Settings.

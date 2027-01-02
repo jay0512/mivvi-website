@@ -9,11 +9,11 @@ relatedReels:
   - chatgpt-confidence-trap
   - bank-fraud-score
 forParents:
-  - Let the AI search and compare. Tap "buy" yourself.
-  - Go to the shop yourself. Don't click the AI's links to pay.
-  - Check the shop's web address before you pay.
-  - Give it one clear job, never "do whatever is needed".
-  - Turn off saved cards in any browser an AI agent uses.
+  - "Let the AI search and compare. Tap \"buy\" yourself."
+  - "Go to the shop yourself to pay. Don't use the AI's links."
+  - "Before you pay, check the shop's web address."
+  - "Give the AI one clear job. Never tell it to \"do whatever is needed\"."
+  - "In any browser an AI agent uses, turn off saved cards."
 faq:
   - q: Is it safe to let an AI agent buy things for me?
     a: It's safest to let the agent search and compare, then make the purchase yourself. In 2025 security tests, one AI browser (Perplexity's Comet) sometimes bought from a fake shop and filled in saved card details without asking. If you do let an agent buy, check the shop's web address and read any confirmation screen carefully.

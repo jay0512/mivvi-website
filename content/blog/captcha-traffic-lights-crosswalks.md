@@ -6,10 +6,12 @@ published: 2027-01-02
 topic: AI
 boxTitle: Getting past "I'm not a robot"
 forParents:
-  - Stuck on a hard picture? Click the reload arrow to get a new one. There's also an audio challenge.
-  - Keep your browser up to date and JavaScript turned on. Google says both matter.
-  - A VPN or a busy shared network can make you look like a bot. Try again without it.
-  - A real CAPTCHA never asks you to press keys, open a Run box or paste a command. If one does, close the page.
+  - "If a picture is hard, click the reload arrow to get a new one."
+  - "If pictures don't work for you, choose the audio challenge."
+  - "Keep your browser up to date. Google says it matters."
+  - "Keep JavaScript turned on."
+  - "If you use a VPN or a busy shared network, try again without it. Both can make you look like a bot."
+  - "If a CAPTCHA tells you to press keys, open a Run box or paste a command, close the page. A real one never does."
 faq:
   - q: Did CAPTCHAs really help digitize old books?
     a: Yes. The original reCAPTCHA, built at Carnegie Mellon University, showed people two words. One was already known and checked that you were human. The other came from a scanned book or newspaper that a computer couldn't read, and your answer helped transcribe it. A 2008 paper in Science says it transcribed over 440 million words in its first year.

@@ -9,11 +9,11 @@ relatedReels:
   - chatgpt-confidence-trap
   - bank-fraud-score
 forParents:
-  - If a family member calls in a panic asking for money, hang up.
-  - Call them back on the number you already have saved.
-  - Ask for the family code word. The real person will know it.
-  - Never pay because a caller says "don't tell anyone."
-  - Not sure? Call another family member before you do anything.
+  - "If a family member calls in a panic asking for money, hang up."
+  - "Call them back on the number you already have saved."
+  - "Ask for the family code word. The real person will know it."
+  - "If a caller says \"don't tell anyone,\" don't pay."
+  - "If you're not sure, call another family member before you do anything."
 faq:
   - q: Can scammers really clone someone's voice from a short clip?
     a: Yes. Researchers at the security company McAfee found that about three seconds of audio was enough to make a voice clone that matched the original 85% of the time, using free tools. A short video posted online can be enough.

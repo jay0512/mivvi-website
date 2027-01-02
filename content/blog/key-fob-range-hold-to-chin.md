@@ -6,10 +6,11 @@ published: 2027-01-02
 topic: Everyday
 boxTitle: Next time the car won't answer
 forParents:
-  - Press the key fob against your chin or the side of your head, then press the button.
-  - Try turning the fob a little. Simulations found the boost depends on which way it faces.
-  - Don't expect a miracle. One test found at least 20 meters of extra range, not a whole parking lot.
-  - If your car unlocks without a button press, keep the key away from your front door and in a signal-blocking pouch at night.
+  - "Hold the key fob against your chin or the side of your head. Then press the button."
+  - "If the car doesn't respond, turn the fob a little and try again. Simulations found the boost depends on which way it faces."
+  - "Expect a small gain. One test found at least 20 meters (about 65 feet) of extra range."
+  - "If your car unlocks without a button press, keep the key away from your front door."
+  - "At night, keep that key in a signal-blocking pouch."
 faq:
   - q: Does holding a car key to your head really increase its range?
     a: Often, yes, though by a modest amount. CarsGuide tested it on several cars and found it added at least 20 meters of range, and an electromagnetic simulation published on Siemens' Simcenter blog found the head raised the signal strength toward the car in certain orientations. A Keysight engineer who measured it found the chin mainly helps aim the signal rather than adding raw range.

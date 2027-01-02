@@ -6,10 +6,10 @@ published: 2027-01-02
 topic: Home
 boxTitle: Before you settle in with the new TV
 forParents:
-  - Find the setting called something like "Viewing Information", "Live Plus", "Viewing Data" or "ACR", and turn it off.
-  - Turn off personalized or interest-based ads as well. It's a separate switch.
-  - Your channels, apps and game console keep working the same.
-  - Can't find it? Search your TV brand's help site for "ACR".
+  - "Find the setting called something like \"Viewing Information\", \"Live Plus\", \"Viewing Data\" or \"ACR\". Turn it off."
+  - "Also turn off personalized or interest-based ads. It is a separate switch."
+  - "Don't worry about your channels, apps or game console. They keep working the same."
+  - "If you can't find the setting, search your TV brand's help site for \"ACR\"."
 faq:
   - q: What is ACR on a smart TV?
     a: ACR stands for automatic content recognition. The TV takes small samples of what's on the screen and matches them against a database of shows, movies and ads, so it knows what you're watching, even from a cable box or game console. The Markup reported that some TVs can identify up to 7,200 images an hour. The data is used for recommendations and ads.
