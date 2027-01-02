@@ -43,7 +43,7 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 30 | Why are school buses yellow? | A 1939 meeting picked the color to be easy to see | History | | published: /blog/why-school-buses-are-yellow/ |
 | 31 | Why does airplane food taste bland? | Dry, low-pressure cabins dull taste and smell | Everyday | | published: /blog/airplane-food-tastes-bland/ |
 | 32 | Why does cold weather make your nose run? | Your nose warms and wets the air, and overdoes it | Everyday | | published: /blog/cold-weather-runny-nose/ |
-| 33 | Why do cats knead? | A kitten habit from nursing | Everyday | | todo |
+| 33 | Why do cats knead? | A kitten habit from nursing | Everyday | | published: /blog/why-cats-knead/ |
 
 ## How each post is written
 
