@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 672" role="img" aria-labelledby="wet-phone-steps-t wet-phone-steps-d" font-weight="700" fill="#1E1716">
+<title id="wet-phone-steps-t">What to do with a wet phone, and what to skip</title>
+<desc id="wet-phone-steps-d">Do: 1. Unplug every cable and charger. 2. Tap out the water with the charging port facing down. 3. Leave the phone in a dry place with moving air. 4. For an iPhone, wait at least 5 hours before charging it with a cable. Don't: put it in rice, use heat like a hair dryer, use compressed air, or poke the port; Apple says no cotton swabs. Samsung says to have a wet Galaxy phone checked at a service center.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">What to do with a wet phone</text>
+<text x="40" y="90" font-size="24" text-anchor="start" font-weight="900">Do</text>
+<rect x="40" y="106" width="640" height="60" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="136.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="145.0" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="144.0" font-size="21" text-anchor="start" font-weight="800">Unplug every cable and charger.</text>
+<line x1="360" y1="167" x2="360.0" y2="163.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,181 L349.0,163.0 L371.0,163.0 z" fill="#1E1716"/>
+<rect x="40" y="182" width="640" height="60" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="212.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="221.0" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="220.0" font-size="21" text-anchor="start" font-weight="800">Tap out water, charging port down.</text>
+<line x1="360" y1="243" x2="360.0" y2="239.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,257 L349.0,239.0 L371.0,239.0 z" fill="#1E1716"/>
+<rect x="40" y="258" width="640" height="60" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="288.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="297.0" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="296.0" font-size="21" text-anchor="start" font-weight="800">Leave it in a dry place with moving air.</text>
+<line x1="360" y1="319" x2="360.0" y2="315.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,333 L349.0,315.0 L371.0,315.0 z" fill="#1E1716"/>
+<rect x="40" y="334" width="640" height="60" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="364.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="373.0" font-size="24" text-anchor="middle" font-weight="900">4</text>
+<text x="124" y="372.0" font-size="21" text-anchor="start" font-weight="800">iPhone: wait at least 5 hours to charge.</text>
+<text x="40" y="444" font-size="24" text-anchor="start" font-weight="900">Don't</text>
+<rect x="40" y="460" width="310" height="76" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><circle cx="76" cy="498" r="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><path d="M68,490 l16,16 M84,490 l-16,16" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><text x="106" y="505" font-size="20" text-anchor="start" font-weight="900">Put it in rice</text>
+<rect x="370" y="460" width="310" height="76" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><circle cx="406" cy="498" r="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><path d="M398,490 l16,16 M414,490 l-16,16" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><text x="436" y="494" font-size="20" text-anchor="start" font-weight="900">Use heat</text><text x="436" y="520" font-size="18" text-anchor="start" font-weight="700">like a hair dryer</text>
+<rect x="40" y="552" width="310" height="76" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><circle cx="76" cy="590" r="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><path d="M68,582 l16,16 M84,582 l-16,16" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><text x="106" y="597" font-size="20" text-anchor="start" font-weight="900">Use compressed air</text>
+<rect x="370" y="552" width="310" height="76" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><circle cx="406" cy="590" r="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><path d="M398,582 l16,16 M414,582 l-16,16" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><text x="436" y="586" font-size="20" text-anchor="start" font-weight="900">Poke the port</text><text x="436" y="612" font-size="18" text-anchor="start" font-weight="700">Apple: no cotton swabs</text>
+<text x="40" y="652" font-size="18" text-anchor="start" font-weight="700" fill="#5c4c45">Samsung: have a wet Galaxy checked at a service center.</text>
+</svg>
