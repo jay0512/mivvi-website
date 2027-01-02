@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 754" role="img" aria-labelledby="windshield-fog-fix-t windshield-fog-fix-d" font-weight="700" fill="#1E1716">
+<title id="windshield-fog-fix-t">Why a windshield fogs, and how to clear it</title>
+<desc id="windshield-fog-fix-d">A side view of a windshield. Inside the car, warm, damp air from breath and wet coats moves toward the glass. Outside, cold air chills the glass. Water condenses on the cold glass as fog. To clear it: 1, press the windshield defrost button. 2, turn the A/C on, because it dries the air. 3, set the temperature to warm, not cold. 4, turn off recirculation, because fresh air is drier. 5, if it is still foggy, crack a window. If the fog is on the outside, on hot, humid days, use the wipers.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Why a windshield fogs, and how to clear it</text>
+<rect x="40" y="76" width="640" height="250" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<path d="M58,76 H453 V326 H58 A18,18 0 0 1 40,308 V94 A18,18 0 0 1 58,76 z" fill="#FBEFD5"/>
+<rect x="440" y="92" width="26" height="218" rx="6" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<rect x="40" y="76" width="640" height="250" rx="18" fill="none" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="116" font-size="22" text-anchor="start" font-weight="900">Inside the car</text>
+<text x="656" y="116" font-size="22" text-anchor="end" font-weight="900">Outside</text>
+<text x="64" y="150" font-size="20" text-anchor="start" font-weight="800">Warm, damp air</text>
+<text x="64" y="176" font-size="20" text-anchor="start" font-weight="700" fill="#5c4c45">(breath, wet coats)</text>
+<path d="M120,218 C 129,230 128,239 120,239 C 112,239 111,230 120,218 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M190,198 C 199,210 198,219 190,219 C 182,219 181,210 190,198 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M260,238 C 269,250 268,259 260,259 C 252,259 251,250 260,238 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M330,208 C 339,220 338,229 330,229 C 322,229 321,220 330,208 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M380,258 C 389,270 388,279 380,279 C 372,279 371,270 380,258 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<line x1="300" y1="180" x2="410.0" y2="180.0" stroke="#1E1716" stroke-width="4" stroke-linecap="round"/><path d="M428,180 L410.0,191.0 L410.0,169.0 z" fill="#1E1716"/>
+<circle cx="432" cy="140" r="6" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<circle cx="432" cy="200" r="6" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<circle cx="432" cy="250" r="6" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<circle cx="432" cy="290" r="6" fill="#FFFBF0" stroke="#1E1716" stroke-width="2"/>
+<text x="560" y="176" font-size="20" text-anchor="middle" font-weight="800">Cold air</text>
+<text x="560" y="202" font-size="20" text-anchor="middle" font-weight="800">chills the glass</text>
+<text x="453" y="350" font-size="20" text-anchor="middle" font-weight="900">Water condenses on the cold glass: fog</text>
+<rect x="40" y="378" width="640" height="54" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="405.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="414.0" font-size="24" text-anchor="middle" font-weight="900">1</text>
+<text x="124" y="413.0" font-size="20" text-anchor="start" font-weight="800">Press the windshield defrost button</text>
+<line x1="360" y1="433" x2="360.0" y2="425.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,443 L349.0,425.0 L371.0,425.0 z" fill="#1E1716"/>
+<rect x="40" y="444" width="640" height="54" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="471.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="480.0" font-size="24" text-anchor="middle" font-weight="900">2</text>
+<text x="124" y="479.0" font-size="20" text-anchor="start" font-weight="800">Turn the A/C on: it dries the air</text>
+<line x1="360" y1="499" x2="360.0" y2="491.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,509 L349.0,491.0 L371.0,491.0 z" fill="#1E1716"/>
+<rect x="40" y="510" width="640" height="54" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="537.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="546.0" font-size="24" text-anchor="middle" font-weight="900">3</text>
+<text x="124" y="545.0" font-size="20" text-anchor="start" font-weight="800">Set the temperature to warm, not cold</text>
+<line x1="360" y1="565" x2="360.0" y2="557.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,575 L349.0,557.0 L371.0,557.0 z" fill="#1E1716"/>
+<rect x="40" y="576" width="640" height="54" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="603.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="612.0" font-size="24" text-anchor="middle" font-weight="900">4</text>
+<text x="124" y="611.0" font-size="20" text-anchor="start" font-weight="800">Turn off recirculation: fresh air is drier</text>
+<line x1="360" y1="631" x2="360.0" y2="623.0" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/><path d="M360,641 L349.0,623.0 L371.0,623.0 z" fill="#1E1716"/>
+<rect x="40" y="642" width="640" height="54" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<circle cx="84" cy="669.0" r="22" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/><text x="84" y="678.0" font-size="24" text-anchor="middle" font-weight="900">5</text>
+<text x="124" y="677.0" font-size="20" text-anchor="start" font-weight="800">Still foggy? Crack a window</text>
+<text x="40" y="734" font-size="20" text-anchor="start" font-weight="900">Fog on the outside (hot, humid days)? Use the wipers.</text>
+</svg>

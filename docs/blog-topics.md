@@ -56,7 +56,7 @@ Jay approved publishing all 10 one by one, each with a diagram. #34 first (Quitt
 | 36 | Should you warm up your car before driving in winter? | Modern cars need about 30 seconds; long idling wastes fuel | Everyday | | planned |
 | 37 | Is it safe to leave a space heater on overnight? | What fire safety agencies say, and the rule people break most | Home | | planned |
 | 38 | Why do you get more static shocks in winter? | Dry air lets charge build up on you | Everyday | | published: /blog/static-shocks-winter-why/ |
-| 39 | What's the fastest way to clear a foggy windshield? | Turn on the A/C, even with the heat on | Everyday | | planned |
+| 39 | What's the fastest way to clear a foggy windshield? | Turn on the A/C, even with the heat on | Everyday | | published: /blog/clear-foggy-windshield-fast/ |
 | 40 | Should you put a wet phone in rice? | Apple says don't, and says what to do instead | Phones | | planned |
 | 41 | Does hot water freeze faster than cold? | A real, disputed effect that began with a student's question in the 1960s | Everyday | | planned |
 | 42 | Why is ice so slippery, especially near 32°F? | Scientists still argue about why ice is slippery at all | Everyday | | planned |

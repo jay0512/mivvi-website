@@ -814,3 +814,24 @@ b.append(T(64,646,'Touch metal with a key or knuckle. Run a humidifier.',20,weig
 b.append(T(64,674,'EPA: keep indoor humidity at 50% or lower.',20,weight=800))
 svg('static-winter-dry-air',720,708,'Why winter air gives you more static shocks',
  'Two panels. In humid air, a person carries only a little extra charge, because water droplets in the air carry the charge away. In dry winter air, charge builds up on the person until it jumps to a metal doorknob as a spark. Heated winter air gets very dry: in one home, air at 57 percent relative humidity outside at minus 9 degrees Celsius, 16 degrees Fahrenheit, became about 7 percent inside at 20 degrees Celsius, 68 degrees Fahrenheit. Rubbing socks on carpet adds charge. For fewer zaps, touch metal with a key or a knuckle and run a humidifier. The EPA says to keep indoor humidity at 50 percent or lower.','\n'.join(b))
+
+# windshield-fog-fix
+b=[T(40,44,'Why a windshield fogs, and how to clear it',26,weight=900)]
+# side view: cabin | glass | outside
+b.append(box(40,76,640,250,WHITE))
+b.append(f'<path d="M58,76 H453 V326 H58 A18,18 0 0 1 40,308 V94 A18,18 0 0 1 58,76 z" fill="{CREAM}"/>')
+b.append(f'<rect x="440" y="92" width="26" height="218" rx="6" fill="{TEAL}" stroke="{INK}" stroke-width="3"/>')
+b.append(box(40,76,640,250,'none'))
+b.append(T(64,116,'Inside the car',22,weight=900)); b.append(T(656,116,'Outside',22,'end',900))
+b.append(T(64,150,'Warm, damp air',20,weight=800)); b.append(T(64,176,'(breath, wet coats)',20,weight=700,fill=GREY))
+for (x,y) in [(120,230),(190,210),(260,250),(330,220),(380,270)]:
+    b.append(f'<path d="M{x},{y-12} C {x+9},{y} {x+8},{y+9} {x},{y+9} C {x-8},{y+9} {x-9},{y} {x},{y-12} z" fill="{TEAL}" stroke="{INK}" stroke-width="2.5"/>')
+b.append(arrow(300,180,428,180,4))
+for (x,y) in [(432,140),(432,200),(432,250),(432,290)]: b.append(f'<circle cx="{x}" cy="{y}" r="6" fill="{WHITE}" stroke="{INK}" stroke-width="2"/>')
+b.append(T(560,176,'Cold air',20,'middle',800)); b.append(T(560,202,'chills the glass',20,'middle',800))
+b.append(T(453,350,'Water condenses on the cold glass: fog',20,'middle',900))
+steps=['Press the windshield defrost button','Turn the A/C on: it dries the air','Set the temperature to warm, not cold','Turn off recirculation: fresh air is drier','Still foggy? Crack a window']
+end=steps_list(b,steps,y0=378,h=54,gap=12,fs=20,colors=(Y,TEAL,WHITE,PINK,CREAM))
+b.append(T(40,end+38,'Fog on the outside (hot, humid days)? Use the wipers.',20,weight=900))
+svg('windshield-fog-fix',720,end+58,'Why a windshield fogs, and how to clear it',
+ 'A side view of a windshield. Inside the car, warm, damp air from breath and wet coats moves toward the glass. Outside, cold air chills the glass. Water condenses on the cold glass as fog. To clear it: 1, press the windshield defrost button. 2, turn the A/C on, because it dries the air. 3, set the temperature to warm, not cold. 4, turn off recirculation, because fresh air is drier. 5, if it is still foggy, crack a window. If the fog is on the outside, on hot, humid days, use the wipers.','\n'.join(b))
