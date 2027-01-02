@@ -780,3 +780,37 @@ b.append(T(64,504,'Safety standard ISO 11540 asks for the vent.',19,weight=700))
 svg('pen-cap-vent',720,550,'Why pen caps have a hole',
  "A pen cap with a vent hole at the top. Next to it, a simple airway with a cap stuck where it branches: the vent can still let some air through. It is still an emergency: if someone can't breathe, talk or cough, call 911 and start choking first aid. The safety standard ISO 11540 asks for the vent.",'\n'.join(b))
 print('batch 5 done')
+
+# static-winter-dry-air
+b=[T(40,44,'Why winter air gives you more static shocks',26,weight=900)]
+def person(cx,top,fill):
+    return (f'<circle cx="{cx}" cy="{top+26}" r="24" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
+            f'<rect x="{cx-26}" y="{top+56}" width="52" height="88" rx="18" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
+            f'<rect x="{cx-22}" y="{top+140}" width="18" height="50" rx="6" fill="{fill}" stroke="{INK}" stroke-width="3"/>'
+            f'<rect x="{cx+4}" y="{top+140}" width="18" height="50" rx="6" fill="{fill}" stroke="{INK}" stroke-width="3"/>')
+def minus(x,y): return f'<circle cx="{x}" cy="{y}" r="11" fill="{Y}" stroke="{INK}" stroke-width="2.5"/><path d="M{x-6},{y} h12" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
+def drop(x,y): return f'<path d="M{x},{y-14} C {x+11},{y} {x+9},{y+10} {x},{y+10} C {x-9},{y+10} {x-11},{y} {x},{y-14} z" fill="{TEAL}" stroke="{INK}" stroke-width="2.5"/>'
+# panels
+b.append(box(40,76,310,330,WHITE)); b.append(box(370,76,310,330,CREAM))
+b.append(T(195,114,'Humid air',24,'middle',900)); b.append(T(525,114,'Dry winter air',24,'middle',900))
+b.append(person(150,150,TEAL)); b.append(person(480,150,PINK))
+for (x,y) in [(150,240),(138,200)]: b.append(minus(x,y))
+for (x,y) in [(230,170),(262,220),(228,270),(290,180),(300,300)]: b.append(drop(x,y))
+b.append(f'<path d="M180,225 C 205,215 215,205 222,190" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="5 6"/>')
+for (x,y) in [(468,200),(492,200),(468,230),(492,230),(480,260),(468,290),(492,290),(480,170)]: b.append(minus(x,y))
+# doorknob + spark
+b.append(f'<rect x="600" y="160" width="34" height="170" rx="4" fill="{WHITE}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<circle cx="590" cy="262" r="16" fill="{GREY}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<path d="M520,262 l14,-12 l6,14 l14,-14 l6,14 l14,-12" fill="none" stroke="{INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>')
+b.append(T(195,372,'Water carries charge away',20,'middle',800))
+b.append(T(525,372,'Charge builds, then zaps',20,'middle',800))
+b.append(box(40,426,640,132,Y))
+b.append(T(64,464,'Heated winter air gets very dry. In one home:',21,weight=900))
+b.append(T(64,496,'57% outside at -9°C (16°F) became about 7% inside',20,weight=800))
+b.append(T(64,526,'at 20°C (68°F). Rubbing socks on carpet adds charge.',20,weight=800))
+b.append(box(40,578,640,110,WHITE))
+b.append(T(64,614,'Fewer zaps:',21,weight=900))
+b.append(T(64,646,'Touch metal with a key or knuckle. Run a humidifier.',20,weight=800))
+b.append(T(64,674,'EPA: keep indoor humidity at 50% or lower.',20,weight=800))
+svg('static-winter-dry-air',720,708,'Why winter air gives you more static shocks',
+ 'Two panels. In humid air, a person carries only a little extra charge, because water droplets in the air carry the charge away. In dry winter air, charge builds up on the person until it jumps to a metal doorknob as a spark. Heated winter air gets very dry: in one home, air at 57 percent relative humidity outside at minus 9 degrees Celsius, 16 degrees Fahrenheit, became about 7 percent inside at 20 degrees Celsius, 68 degrees Fahrenheit. Rubbing socks on carpet adds charge. For fewer zaps, touch metal with a key or a knuckle and run a humidifier. The EPA says to keep indoor humidity at 50 percent or lower.','\n'.join(b))

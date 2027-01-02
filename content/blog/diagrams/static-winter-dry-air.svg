@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 708" role="img" aria-labelledby="static-winter-dry-air-t static-winter-dry-air-d" font-weight="700" fill="#1E1716">
+<title id="static-winter-dry-air-t">Why winter air gives you more static shocks</title>
+<desc id="static-winter-dry-air-d">Two panels. In humid air, a person carries only a little extra charge, because water droplets in the air carry the charge away. In dry winter air, charge builds up on the person until it jumps to a metal doorknob as a spark. Heated winter air gets very dry: in one home, air at 57 percent relative humidity outside at minus 9 degrees Celsius, 16 degrees Fahrenheit, became about 7 percent inside at 20 degrees Celsius, 68 degrees Fahrenheit. Rubbing socks on carpet adds charge. For fewer zaps, touch metal with a key or a knuckle and run a humidifier. The EPA says to keep indoor humidity at 50 percent or lower.</desc>
+<text x="40" y="44" font-size="26" text-anchor="start" font-weight="900">Why winter air gives you more static shocks</text>
+<rect x="40" y="76" width="310" height="330" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<rect x="370" y="76" width="310" height="330" rx="18" fill="#FBEFD5" stroke="#1E1716" stroke-width="3"/>
+<text x="195" y="114" font-size="24" text-anchor="middle" font-weight="900">Humid air</text>
+<text x="525" y="114" font-size="24" text-anchor="middle" font-weight="900">Dry winter air</text>
+<circle cx="150" cy="176" r="24" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/><rect x="124" y="206" width="52" height="88" rx="18" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/><rect x="128" y="290" width="18" height="50" rx="6" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/><rect x="154" y="290" width="18" height="50" rx="6" fill="#63BFB3" stroke="#1E1716" stroke-width="3"/>
+<circle cx="480" cy="176" r="24" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><rect x="454" y="206" width="52" height="88" rx="18" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><rect x="458" y="290" width="18" height="50" rx="6" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/><rect x="484" y="290" width="18" height="50" rx="6" fill="#D59BB4" stroke="#1E1716" stroke-width="3"/>
+<circle cx="150" cy="240" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M144,240 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="138" cy="200" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M132,200 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<path d="M230,156 C 241,170 239,180 230,180 C 221,180 219,170 230,156 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M262,206 C 273,220 271,230 262,230 C 253,230 251,220 262,206 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M228,256 C 239,270 237,280 228,280 C 219,280 217,270 228,256 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M290,166 C 301,180 299,190 290,190 C 281,190 279,180 290,166 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M300,286 C 311,300 309,310 300,310 C 291,310 289,300 300,286 z" fill="#63BFB3" stroke="#1E1716" stroke-width="2.5"/>
+<path d="M180,225 C 205,215 215,205 222,190" fill="none" stroke="#1E1716" stroke-width="3" stroke-dasharray="5 6"/>
+<circle cx="468" cy="200" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M462,200 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="492" cy="200" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M486,200 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="468" cy="230" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M462,230 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="492" cy="230" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M486,230 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="480" cy="260" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M474,260 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="468" cy="290" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M462,290 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="492" cy="290" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M486,290 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<circle cx="480" cy="170" r="11" fill="#FFC400" stroke="#1E1716" stroke-width="2.5"/><path d="M474,170 h12" stroke="#1E1716" stroke-width="3" stroke-linecap="round"/>
+<rect x="600" y="160" width="34" height="170" rx="4" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<circle cx="590" cy="262" r="16" fill="#5c4c45" stroke="#1E1716" stroke-width="3"/>
+<path d="M520,262 l14,-12 l6,14 l14,-14 l6,14 l14,-12" fill="none" stroke="#1E1716" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195" y="372" font-size="20" text-anchor="middle" font-weight="800">Water carries charge away</text>
+<text x="525" y="372" font-size="20" text-anchor="middle" font-weight="800">Charge builds, then zaps</text>
+<rect x="40" y="426" width="640" height="132" rx="18" fill="#FFC400" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="464" font-size="21" text-anchor="start" font-weight="900">Heated winter air gets very dry. In one home:</text>
+<text x="64" y="496" font-size="20" text-anchor="start" font-weight="800">57% outside at -9°C (16°F) became about 7% inside</text>
+<text x="64" y="526" font-size="20" text-anchor="start" font-weight="800">at 20°C (68°F). Rubbing socks on carpet adds charge.</text>
+<rect x="40" y="578" width="640" height="110" rx="18" fill="#FFFBF0" stroke="#1E1716" stroke-width="3"/>
+<text x="64" y="614" font-size="21" text-anchor="start" font-weight="900">Fewer zaps:</text>
+<text x="64" y="646" font-size="20" text-anchor="start" font-weight="800">Touch metal with a key or knuckle. Run a humidifier.</text>
+<text x="64" y="674" font-size="20" text-anchor="start" font-weight="800">EPA: keep indoor humidity at 50% or lower.</text>
+</svg>

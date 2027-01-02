@@ -45,6 +45,23 @@ Work through them in order. Publish each one when it's fact-checked (Jay approve
 | 32 | Why does cold weather make your nose run? | Your nose warms and wets the air, and overdoes it | Everyday | | published: /blog/cold-weather-runny-nose/ |
 | 33 | Why do cats knead? | A kitten habit from nursing | Everyday | | published: /blog/why-cats-knead/ |
 
+## Third batch: winter and New Year (approved 2027-01-02)
+
+Jay approved publishing all 10 one by one, each with a diagram. #34 first (Quitter's Day is Friday, Jan 8).
+
+| # | Post (working title) | The surprise | Topic | Links to | Status |
+|---|---|---|---|---|---|
+| 34 | Why do most New Year's resolutions fail by February? | Quitter's Day in early January; small, specific goals last longer | Everyday | | planned |
+| 35 | Does cold weather make you sick? | Viruses cause colds, but cold air may weaken the nose's defenses and winter crowds us indoors | Everyday | | planned |
+| 36 | Should you warm up your car before driving in winter? | Modern cars need about 30 seconds; long idling wastes fuel | Everyday | | planned |
+| 37 | Is it safe to leave a space heater on overnight? | What fire safety agencies say, and the rule people break most | Home | | planned |
+| 38 | Why do you get more static shocks in winter? | Dry air lets charge build up on you | Everyday | | published: /blog/static-shocks-winter-why/ |
+| 39 | What's the fastest way to clear a foggy windshield? | Turn on the A/C, even with the heat on | Everyday | | planned |
+| 40 | Should you put a wet phone in rice? | Apple says don't, and says what to do instead | Phones | | planned |
+| 41 | Does hot water freeze faster than cold? | A real, disputed effect that began with a student's question in the 1960s | Everyday | | planned |
+| 42 | Why is ice so slippery, especially near 32°F? | Scientists still argue about why ice is slippery at all | Everyday | | planned |
+| 43 | What causes brain freeze, and how do you stop it? | A blood-vessel reaction in your mouth, not your brain | Everyday | | planned |
+
 ## How each post is written
 
 - One specific question, answered in the first sentence under each `##` heading (headings are questions).
