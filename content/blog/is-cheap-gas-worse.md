@@ -5,6 +5,8 @@ description: Gas from different brands often travels through the same pipes. Wha
 published: 2026-12-31
 topic: Everyday
 boxTitle: Before you fill up
+relatedReels:
+  - is-expensive-gas-really-better
 forParents:
   - Look for the Top Tier sign or check the brand on toptiergas.com.
   - Among Top Tier stations, pick the cheaper one.

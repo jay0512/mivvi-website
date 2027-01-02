@@ -103,8 +103,8 @@ updated: 2027-01-15            # optional
 updateNote: Added Canada's reporting link.   # optional, shown as "Last updated"
 topic: AI                      # one of the site topics
 hub: ai-safety                 # optional, needs content/blog/_hubs/ai-safety.md
-relatedReels:
-  - bank-fraud-score
+relatedReels:                  # optional: reels on the same subject. The post shows them,
+  - bank-fraud-score           # and each reel's page links back to the post.
 forParents:
   - If a family member calls asking for money, hang up.
 faq:
