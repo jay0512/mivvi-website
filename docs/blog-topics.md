@@ -62,6 +62,28 @@ Jay approved publishing all 10 one by one, each with a diagram. #34 first (Quitt
 | 42 | Why is ice so slippery, especially near 32°F? | Scientists still argue about why ice is slippery at all | Everyday | | published: /blog/why-is-ice-slippery/ |
 | 43 | What causes brain freeze, and how do you stop it? | A blood-vessel reaction in your mouth, not your brain | Everyday | | published: /blog/what-causes-brain-freeze/ |
 
+## Fourth batch: mixed areas (approved 2027-01-02)
+
+Jay asked for the best 15 topics across many areas, researched and published ("make our list to 65").
+
+| # | Post (working title) | The surprise | Topic | Links to | Status |
+|---|---|---|---|---|---|
+| 44 | How accurate is Punxsutawney Phil? | NOAA scores him at roughly a third right | History | | planned |
+| 45 | Do bears poop while they hibernate? | No: they form a fecal plug | Everyday | | planned |
+| 46 | Why don't birds' feet freeze on ice? | A heat swap in their legs keeps feet just above freezing | Everyday | | planned |
+| 47 | Why do frozen pipes burst where there's no ice? | Ice squeezes trapped water to huge pressure | Home | | planned |
+| 48 | Why does a smoke alarm chirp in the middle of the night? | Weak batteries fail when the house is coldest | Home | | planned |
+| 49 | Why does the tire pressure light come on when it's cold? | About 1 psi lost per 10°F, no leak needed | Everyday | | planned |
+| 50 | Does alcohol cook off? | A lot stays in: USDA retention table | Home | | planned |
+| 51 | Why do Americans refrigerate eggs and Europeans don't? | US washing rules remove the egg's coating | Home | | planned |
+| 52 | Why doesn't the heart symbol look like a real heart? | Nobody is sure; seed pod and old anatomy theories | History | | planned |
+| 53 | Why does Lunar New Year move every year? | Second new moon after the winter solstice; Feb 6, 2027 | History | | published: /blog/why-lunar-new-year-date-changes/ |
+| 54 | Why are stores rounding cash totals now? | The penny stopped being made in 2025, with no federal rounding rule | Money | | planned |
+| 55 | Why are some tax refunds held until late February? | A 2015 anti-fraud law for EITC/ACTC claims | Money | | planned |
+| 56 | Why are planes sprayed orange and green in winter? | Orange removes ice, green stops new ice | Everyday | | planned |
+| 57 | Flight canceled in a snowstorm: are you owed a refund? | Yes, in cash, if you decline rebooking, even for weather | Money | | planned |
+| 58 | Why can't teenagers fall asleep early? | Puberty shifts the body clock later | Everyday | | planned |
+
 ## How each post is written
 
 - One specific question, answered in the first sentence under each `##` heading (headings are questions).

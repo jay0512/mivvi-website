@@ -1013,3 +1013,77 @@ yl=y0+4*(h+gap)
 b.append(T(40,yl+16,'The pain usually fades in a few seconds to 2 minutes.',20,weight=800))
 svg('brain-freeze-chain',720,yl+40,'How brain freeze happens',
  'Four steps. One: very cold food, drink or air touches the roof of your mouth. Two: blood vessels widen, and an artery at the front of the brain fills with blood. Three: pain shows up in your forehead or temples, through the trigeminal nerve. Four: warm the spot by pressing your tongue to the roof of your mouth or sipping a lukewarm drink. The pain usually fades in a few seconds to 2 minutes.','\n'.join(b))
+
+# lunar-new-year-2027-moons
+b=[T(40,46,'How Lunar New Year 2027 is found',28,weight=900)]
+x0,x1=110,610; ly=230
+def dx(day): return x0+(x1-x0)*day/46
+b.append(f'<line x1="{x0-40}" y1="{ly}" x2="{x1+50}" y2="{ly}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+# sun: winter solstice
+sx=dx(0)
+for k in range(8):
+    a=k*math.pi/4; b.append(f'<line x1="{sx+30*math.cos(a):.1f}" y1="{ly+30*math.sin(a):.1f}" x2="{sx+42*math.cos(a):.1f}" y2="{ly+42*math.sin(a):.1f}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
+b.append(f'<circle cx="{sx}" cy="{ly}" r="22" fill="{Y}" stroke="{INK}" stroke-width="3"/>')
+# new moons
+for d,fill in [(17,INK),(46,INK)]:
+    b.append(f'<circle cx="{dx(d):.1f}" cy="{ly}" r="24" fill="{fill}" stroke="{INK}" stroke-width="3"/>')
+b.append(f'<circle cx="{dx(46):.1f}" cy="{ly}" r="36" fill="none" stroke="{PINK}" stroke-width="7"/>')
+# labels above
+b.append(T(sx,130,'Dec. 22, 2026',22,'middle',900)); b.append(T(sx,160,'Winter solstice',20,'middle',700))
+b.append(T(dx(17),130,'Jan. 8, 2027',22,'middle',900)); b.append(T(dx(17),160,'New moon 1',20,'middle',700))
+b.append(T(dx(46),130,'Feb. 6, 2027',22,'middle',900)); b.append(T(dx(46),160,'New moon 2',20,'middle',700))
+# labels below
+b.append(T(dx(17),306,'12th lunar',20,'middle',700)); b.append(T(dx(17),332,'month starts',20,'middle',700))
+b.append(T(dx(46),306,'Lunar New Year:',20,'middle',900)); b.append(T(dx(46),332,'Year of the Goat',20,'middle',700))
+# year length bars
+b.append(f'<line x1="40" y1="372" x2="680" y2="372" stroke="{INK}" stroke-width="2" stroke-dasharray="4 8"/>')
+b.append(T(40,418,'Why the date moves: 12 Moon months are short',24,weight=900))
+L=450/365*1/0.86
+b.append(T(40,464,'Solar year',20,weight=800))
+b.append(box(230,440,round(365*L*0.86),36,TEAL,10))
+b.append(T(230+round(365*L*0.86)-12,465,'About 365 days',20,'end',800))
+b.append(T(40,520,'12 Moon months',20,weight=800))
+b.append(box(230,496,round(354*L*0.86),36,Y,10))
+b.append(T(230+round(354*L*0.86)-12,521,'About 354 days',20,'end',800))
+b.append(T(680,578,'More than 10 days short each year,',20,'end',700))
+b.append(T(680,606,'so leap months are added: 7 in 19 years.',20,'end',700))
+svg('lunar-new-year-2027-moons',720,632,'How the date of Lunar New Year 2027 is found',
+ 'A timeline. December 22, 2026 is the winter solstice. January 8, 2027 is the first new moon after it, and the 12th lunar month starts. February 6, 2027 is the second new moon, circled: Lunar New Year, the Year of the Goat. Below, two bars compare a solar year of about 365 days with 12 Moon months of about 354 days. The Moon months are more than 10 days short each year, so leap months are added: 7 in 19 years.','\n'.join(b))
+
+# cash-rounding-nickel
+b=[T(40,46,'How a cash total rounds to 5 cents',28,weight=900)]
+rows=[('1 or 2','Round down to 0','$4.92 → $4.90',WHITE),('3 or 4','Round up to 5','$4.93 → $4.95',TEAL),('6 or 7','Round down to 5','$4.97 → $4.95',WHITE),('8 or 9','Round up to next 10','$4.98 → $5.00',TEAL)]
+b.append(T(60,96,'Last digit',20,weight=800,fill=GREY)); b.append(T(230,96,'What happens',20,weight=800,fill=GREY)); b.append(T(660,96,'Example',20,'end',800,fill=GREY))
+for i,(d,rule,ex,c) in enumerate(rows):
+    y=112+i*78
+    b.append(box(40,y,640,64,c,14))
+    b.append(box(56,y+12,130,40,Y,10,3)); b.append(T(121,y+40,d,22,'middle',900))
+    b.append(T(230,y+41,rule,22,weight=800))
+    b.append(T(660,y+41,ex,22,'end',900))
+y=112+4*78+10
+b.append(box(40,y,640,96,CREAM,14))
+b.append(T(60,y+38,'Card, check or gift card: no rounding.',22,weight=900))
+b.append(T(60,y+72,'You pay the exact cent.',22,weight=700))
+b.append(T(40,y+140,'Rounding is allowed, not required. It uses the final',20,weight=700,fill=GREY))
+b.append(T(40,y+168,'total, including taxes.',20,weight=700,fill=GREY))
+svg('cash-rounding-nickel',720,y+190,'How a cash total rounds to the nearest 5 cents',
+ 'A table of the last digit of a cash total. 1 or 2: round down to 0, so $4.92 becomes $4.90. 3 or 4: round up to 5, so $4.93 becomes $4.95. 6 or 7: round down to 5, so $4.97 becomes $4.95. 8 or 9: round up to the next 10, so $4.98 becomes $5.00. Card, check or gift card payments have no rounding, and you pay the exact cent. Rounding is allowed, not required, and uses the final total, including taxes.','\n'.join(b))
+
+# path-act-refund-hold
+b=[T(40,46,'A refund that claims EITC or ACTC',28,weight=900)]
+items=[('Filing season opens','The IRS hasn\'t announced the 2027 date.',WHITE),
+ ('You file','File online and choose direct deposit.',TEAL),
+ ('The hold','The IRS can\'t send the whole refund yet.',PINK),
+ ('Feb. 15','Earliest date the law allows the refund.',Y),
+ ('Late February','Check Where\'s My Refund for your date.',TEAL),
+ ('Your bank','It may need time. Weekends and holidays add days.',WHITE)]
+x=150
+b.append(f'<line x1="{x}" y1="96" x2="{x}" y2="{96+(len(items)-1)*92}" stroke="{INK}" stroke-width="4"/>')
+for i,(d,t,c) in enumerate(items):
+    y=96+i*92
+    b.append(f'<circle cx="{x}" cy="{y}" r="14" fill="{c}" stroke="{INK}" stroke-width="3"/>')
+    b.append(box(180,y-34,500,68,c,14,3))
+    b.append(T(200,y-6,d,21,weight=900)); b.append(T(200,y+22,t,19,weight=700))
+    b.append(T(124,y+8,str(i+1),22,'end',900))
+svg('path-act-refund-hold',720,96+(len(items)-1)*92+58,'How the PATH Act hold works for an EITC or ACTC refund',
+ 'A timeline in six steps. 1: the filing season opens; the IRS has not announced the 2027 date. 2, you file online and choose direct deposit. 3, the hold: the IRS cannot send the whole refund yet. 4, February 15: the earliest date the law allows the refund. 5, late February: check Where\'s My Refund for your date. 6, your bank may need time, and weekends and holidays add days.','\n'.join(b))
